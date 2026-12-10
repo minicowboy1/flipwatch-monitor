@@ -1,0 +1,9 @@
+.env
+*.db
+.venv/
+__pycache__/
+config.yaml
+config.yaml.bak
+respuesta_ebay.txt
+descubrimiento.json
+cache_95gamecenter.json.gz*

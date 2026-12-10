@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ECEAE3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1412" media="(prefers-color-scheme: dark)">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>KartonBarato</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%222%22%20y%3D%226%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%224%22%20fill%3D%22%23F2C744%22%20transform%3D%22rotate%28-8%2013%2017%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%224%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%2317201C%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2215%22%20r%3D%224.5%22%20fill%3D%22none%22%20stroke%3D%22%2317201C%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
+<link rel="preload" href="/_fuentes/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Tipografías servidas por el propio sitio (licencia OFL, ver static/fuentes) */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url(/_fuentes/ibm-plex-sans-latin.woff2) format("woff2")}
+  @font-face{font-family:"Zilla Slab";font-style:normal;font-weight:600;font-display:swap;src:url(/_fuentes/zilla-slab-600-latin.woff2) format("woff2")}
+  @font-face{font-family:"Zilla Slab";font-style:normal;font-weight:700;font-display:swap;src:url(/_fuentes/zilla-slab-700-latin.woff2) format("woff2")}
+
+  /* Fichas de diseño de KartonBarato.
+     Forma: botones y campos 10px, tarjetas 14px, chips redondos, la etiqueta de precio 6px.
+     Un solo acento: el amarillo de la etiqueta de precio. Verde, ámbar y rojo solo dicen estados. */
+  :root{
+    --fondo:#ECEAE3; --sup:#FAF9F6; --sup-2:#F3F1EB; --hundido:#E5E2D9;
+    --tinta:#17201C; --tinta-2:#4B534E; --tinta-3:#626963;
+    --linea:#DCD8CE; --linea-2:#C6C1B3;
+    --etiqueta:#F2C744; --etiqueta-tinta:#17201C;
+    --ok:#1D6847; --ok-fondo:#DDEDE3; --mal:#AE3527; --mal-fondo:#F7E0DB; --ojo:#855000; --ojo-fondo:#F8E9C8;
+    --campo:#FFFFFF; --foco:#1D6847;
+    --sombra:0 1px 2px rgba(30,34,28,.06),0 6px 16px -8px rgba(30,34,28,.22);
+    --r-campo:10px; --r-tarjeta:14px; --r-precio:6px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --fondo:#0E1412; --sup:#161E1B; --sup-2:#1B2420; --hundido:#24302B;
+      --tinta:#ECEAE3; --tinta-2:#B6BDB8; --tinta-3:#949C97;
+      --linea:#29332F; --linea-2:#3B4742;
+      --ok:#62C697; --ok-fondo:#14302A; --mal:#F2907F; --mal-fondo:#3A1F1A; --ojo:#EDB65A; --ojo-fondo:#352812;
+      --campo:#0E1412; --foco:#62C697;
+      --sombra:0 1px 2px rgba(0,0,0,.45),0 8px 20px -10px rgba(0,0,0,.8);
+    }
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--fondo);color:var(--tinta);
+    font:15px/1.5 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  body.con-barra{padding-bottom:84px}
+  [hidden]{display:none!important}
+  h1,h2,h3,h4,p{margin:0}
+  a{color:inherit}
+  .sprite{position:absolute;width:0;height:0;overflow:hidden}
+  .ico{width:20px;height:20px;flex:none;fill:currentColor}
+  .ico.chico{width:14px;height:14px}
+  .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .contenedor{max-width:760px;margin:0 auto;padding:0 16px}
+  .slab{font-family:"Zilla Slab",Georgia,serif}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- botones ---------- */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:15px;
+    color:var(--tinta);background:var(--sup);border:1px solid var(--linea-2);border-radius:var(--r-campo);
+    padding:9px 14px;min-height:44px;cursor:pointer;text-decoration:none;white-space:nowrap;
+    transition:background .15s,border-color .15s,color .15s,transform .1s}
+  .btn:hover{background:var(--hundido);border-color:var(--tinta-3)}
+  .btn:active{transform:scale(.98)}
+  .btn:disabled{opacity:.55;cursor:progress}
+  .btn.primario{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+  .btn.primario:hover{background:var(--tinta-2);border-color:var(--tinta-2)}
+  .btn.chico{min-height:36px;padding:5px 11px;font-size:14px;font-weight:500}
+  .btn.fantasma{background:none;border-color:transparent;color:var(--tinta-2);font-weight:500}
+  .btn.fantasma:hover{background:var(--hundido);color:var(--tinta)}
+  .btn.peligro:hover{background:var(--mal-fondo);color:var(--mal);border-color:transparent}
+  .btn.icono{width:40px;min-height:40px;padding:0}
+  button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+  .carta-cab button:focus-visible,.persona>summary:focus-visible,.subasta a:focus-visible{outline-offset:-3px}
+
+  /* ---------- cabecera ---------- */
+  .cab{position:sticky;top:0;z-index:30;background:var(--fondo);background:color-mix(in srgb,var(--fondo) 90%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--linea)}
+  .cab-fila{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"marca . cuenta" "modos modos modos";
+    align-items:center;gap:10px 12px;padding-top:10px;padding-bottom:10px}
+  .marca{grid-area:marca;display:flex;align-items:center;gap:9px;font:700 21px/1 "Zilla Slab",Georgia,serif;text-decoration:none;color:var(--tinta)}
+  .marca svg{flex:none}
+  .cuenta-btn{grid-area:cuenta;display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:500;color:var(--tinta);
+    background:none;border:1px solid transparent;border-radius:999px;padding:4px 4px 4px 12px;min-height:44px;cursor:pointer}
+  .cuenta-btn:hover{background:var(--hundido)}
+  .cuenta-btn .inicial{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--tinta);color:var(--fondo);
+    font:600 15px/1 "IBM Plex Sans",sans-serif;text-transform:uppercase}
+  .modos{grid-area:modos;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:12px;background:var(--hundido)}
+  .modos button{display:flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:600;font-size:15px;color:var(--tinta-2);
+    background:none;border:0;border-radius:9px;min-height:40px;cursor:pointer}
+  .modos button:hover{color:var(--tinta)}
+  .modos button[aria-selected="true"]{background:var(--sup);color:var(--tinta);box-shadow:var(--sombra)}
+  .cab-estado{padding-bottom:9px;margin-top:-3px}
+  .pulso{display:flex;align-items:center;gap:8px;color:var(--tinta-3);font-size:13px;min-height:20px}
+  .punto{width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
+  .punto.vivo{animation:latido 1.4s ease-in-out infinite}
+  .punto.apagado{background:var(--linea-2)}
+  .punto.mal{background:var(--mal)}
+  @keyframes latido{50%{opacity:.35}}
+  .barra-progreso{height:4px;border-radius:2px;background:var(--hundido);overflow:hidden;flex:1 1 60px;max-width:140px}
+  .barra-progreso i{display:block;height:100%;background:var(--ok);transition:width .4s}
+  @media (min-width:720px){
+    .cab-fila{grid-template-columns:1fr auto 1fr;grid-template-areas:"marca modos cuenta"}
+    .modos{width:360px}
+    .cuenta-btn{justify-self:end}
+  }
+  @media (max-width:359px){.cuenta-nombre{display:none}}
+
+  /* ---------- estructura ---------- */
+  main{padding-top:16px;padding-bottom:40px}
+  #vista-subastas>.seccion-cab{margin-top:6px}
+  .tema-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+  .banner{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 14px;margin:0 0 16px;border-radius:var(--r-tarjeta);
+    background:var(--sup);border:1px solid var(--linea);font-size:14px}
+  .banner p{flex:1 1 220px}
+  .banner.mal{background:var(--mal-fondo);border-color:transparent;color:var(--mal)}
+  .banner .ico{color:var(--tinta-2)}
+  .pestanas{display:flex;gap:4px;border-bottom:1px solid var(--linea);margin:0 0 16px;overflow-x:auto;scrollbar-width:none}
+  .pestanas button{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:15px;color:var(--tinta-3);background:none;border:0;
+    border-bottom:2px solid transparent;margin-bottom:-1px;padding:10px 6px;min-height:46px;cursor:pointer;white-space:nowrap}
+  .pestanas button+button{margin-left:14px}
+  .pestanas button:hover{color:var(--tinta)}
+  .pestanas button[aria-selected="true"]{color:var(--tinta);border-bottom-color:var(--tinta)}
+  .pestanas .cuenta{font-weight:500;font-size:13px;color:var(--tinta-3);background:var(--hundido);border-radius:999px;padding:1px 8px}
+  .seccion-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 14px}
+  .seccion-cab h2{font:700 24px/1.15 "Zilla Slab",Georgia,serif}
+  .resumen{color:var(--tinta-3);font-size:14px;margin-top:2px}
+  .acciones{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .acciones-lista{display:grid;grid-template-columns:repeat(3,auto);gap:8px}
+  @media (max-width:479px){
+    .acciones-lista{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+    .acciones-lista .btn{padding:9px 6px}
+  }
+
+  /* ---------- paneles y formularios ---------- */
+  .panel{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-tarjeta);padding:16px;margin:0 0 16px;box-shadow:var(--sombra)}
+  .panel-cab{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px}
+  .panel-cab h3{font-size:17px;font-weight:600}
+  form{display:grid;gap:14px}
+  label{display:grid;gap:6px;font-size:14px;font-weight:500;color:var(--tinta-2)}
+  .ayuda{font-size:13px;font-weight:400;color:var(--tinta-3)}
+  input,select,textarea{font:inherit;font-size:16px;color:var(--tinta);background:var(--campo);border:1px solid var(--linea-2);
+    border-radius:var(--r-campo);padding:9px 12px;width:100%;min-height:46px}
+  input::placeholder,textarea::placeholder{color:var(--tinta-3);opacity:1}
+  input:hover,select:hover,textarea:hover{border-color:var(--tinta-3)}
+  textarea{min-height:160px;resize:vertical;font:15px/1.45 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (max-width:420px){.dos{grid-template-columns:1fr}}
+  .nota{font-size:13px;color:var(--tinta-3)}
+  .resultado{font-size:14px;color:var(--tinta-2);min-height:0}
+  .resultado:empty{display:none}
+  .resultado.mal{color:var(--mal)}
+  .resultado.bien{color:var(--ok)}
+  fieldset{border:0;padding:0;margin:0;display:grid;gap:8px;min-width:0}
+  legend{font-size:14px;font-weight:500;color:var(--tinta-2);padding:0;margin-bottom:6px}
+  .condiciones{display:flex;flex-wrap:wrap;gap:6px}
+  .condiciones label{display:inline-flex;position:relative}
+  .condiciones input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+  .condiciones span{display:inline-grid;place-items:center;min-width:52px;min-height:40px;padding:0 12px;border:1px solid var(--linea-2);
+    border-radius:999px;font-weight:600;font-size:14px;color:var(--tinta);background:var(--campo);cursor:pointer}
+  .condiciones input:checked+span{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+  .condiciones input:focus-visible+span{outline:3px solid var(--foco);outline-offset:2px}
+  .radios{display:flex;flex-wrap:wrap;gap:8px 18px}
+  .radios label,.linea-check{display:inline-flex;gap:10px;align-items:center;color:var(--tinta);font-size:15px;font-weight:400}
+  .radios input,.linea-check input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--ok)}
+  .mas-campos>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--tinta-2);padding:4px 0;list-style:none;display:inline-flex;align-items:center;gap:6px}
+  .mas-campos>summary::-webkit-details-marker{display:none}
+  .mas-campos>summary .ico{transition:transform .15s}
+  .mas-campos[open]>summary .ico{transform:rotate(180deg)}
+  .mas-campos>div{display:grid;gap:14px;margin-top:12px}
+
+  /* ---------- filtros ---------- */
+  .filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+  .chips-filtro{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 auto;padding:2px}
+  .chips-filtro button{font:inherit;font-size:14px;font-weight:500;color:var(--tinta-2);background:var(--sup);border:1px solid var(--linea);
+    border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer;white-space:nowrap}
+  .chips-filtro button[aria-pressed="true"]{background:var(--tinta);color:var(--fondo);border-color:var(--tinta)}
+  .buscar{position:relative;flex:1 1 220px}
+  .buscar .ico{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--tinta-3);pointer-events:none}
+  .buscar input{padding-left:40px;min-height:40px}
+
+  /* ---------- tarjetas de carta (Mi lista) ---------- */
+  .lista{display:grid;gap:10px}
+  .carta{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-tarjeta);box-shadow:var(--sombra);overflow:hidden}
+  .carta.atencion{border-color:var(--ojo)}
+  .carta.atencion-mal{border-color:var(--mal)}
+  .carta-cab{margin:0;font-size:15px;font-weight:400}
+  .carta-cab button{display:grid;grid-template-columns:48px minmax(0,1fr) auto;grid-template-areas:"mini texto lado" "mini chips chips";
+    gap:2px 12px;align-items:start;width:100%;font:inherit;text-align:left;color:inherit;background:none;border:0;padding:12px;cursor:pointer}
+  .carta-cab .mini{grid-area:mini}
+  .carta-cab .texto{grid-area:texto;min-width:0}
+  .carta-cab .chips{grid-area:chips}
+  .carta-cab button:hover{background:var(--sup-2)}
+  .mini{width:48px;height:67px;border-radius:5px;overflow:hidden;background:var(--hundido);display:grid;place-items:center;color:var(--tinta-3);
+    grid-row:span 2}
+  .mini img{width:100%;height:100%;object-fit:cover;display:block}
+  .carta-titulo{display:block;font-weight:600;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+  .carta-meta{display:block;font-size:13px;color:var(--tinta-3);line-height:1.4;overflow-wrap:anywhere}
+  .carta-lado{grid-area:lado;display:grid;grid-template-columns:auto 20px;column-gap:6px;row-gap:3px;justify-items:end;align-items:center}
+  .carta-lado>*{grid-column:1}
+  .carta-lado>.ico{grid-column:2;grid-row:1 / span 3;align-self:start;margin-top:3px}
+  .carta-lado .ico{color:var(--tinta-3);transition:transform .15s}
+  .carta-cab button[aria-expanded="true"] .carta-lado .ico{transform:rotate(180deg)}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;line-height:1;padding:5px 9px;border-radius:999px;
+    background:var(--hundido);color:var(--tinta);white-space:nowrap}
+  .chip.ok{background:var(--ok-fondo);color:var(--ok)}
+  .chip.mal{background:var(--mal-fondo);color:var(--mal)}
+  .chip.ojo{background:var(--ojo-fondo);color:var(--ojo)}
+  .chip.borde{background:none;border:1px solid var(--linea-2);color:var(--tinta-2);font-weight:500}
+  .chip.nuevo{background:none;border:1px solid var(--tinta);color:var(--tinta)}
+  .precio{display:inline-block;font:600 17px/1.15 "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums;padding:3px 8px;
+    background:var(--etiqueta);color:var(--etiqueta-tinta);border-radius:var(--r-precio);white-space:nowrap}
+  .precio.apagado{background:var(--hundido);color:var(--tinta)}
+  .desde{font-size:11px;color:var(--tinta-3);line-height:1}
+  .veredicto{font-size:12px;font-weight:600;line-height:1.2;text-align:right;white-space:nowrap}
+  .veredicto.ok{color:var(--ok)} .veredicto.ojo{color:var(--ojo)}
+
+  .carta-detalle{border-top:1px solid var(--linea);padding:12px;display:grid;gap:14px}
+  .bloque h4{font-size:13px;font-weight:600;color:var(--tinta-3);margin:0 0 8px}
+  .explica{font-size:14px;color:var(--tinta-2)}
+  .explica.mal{color:var(--mal)}
+  .copias{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .copia{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 12px;border-radius:10px;background:var(--sup-2);
+    border:1px solid transparent}
+  .copia.en-pedido{border-color:var(--ok);background:var(--ok-fondo)}
+  .copia.en-pedido.con-aviso{border-color:var(--ojo);background:var(--ojo-fondo)}
+  .copia.agotada{border-color:var(--mal);background:var(--mal-fondo)}
+  .copia-info{min-width:0;font-size:14px;line-height:1.35}
+  .copia-info b{font-weight:600}
+  .copia-info .det{display:block;color:var(--tinta-2);font-size:13px}
+  .copia-lado{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+  .copia .precio{font-size:18px;background:none;padding:0;color:var(--tinta)}
+  .copia.fuera .precio,.copia .precio.apagado{background:none;color:var(--tinta-2)}
+  .tope{display:block;font-size:12px;color:var(--ojo);font-weight:600}
+  /* ---------- Polar Jogos ---------- */
+  .bloque h4 a{color:inherit;font-weight:600}
+  .copia .brl{font-size:12px;color:var(--tinta-3);font-variant-numeric:tabular-nums}
+  .vs-scg{grid-column:1 / -1;font-size:13px;color:var(--tinta-2);border-top:1px solid var(--linea);padding-top:6px}
+  .vs-scg a{color:inherit}
+  .vs-scg b.ok{color:var(--ok)} .vs-scg b.ojo{color:var(--ojo)}
+  .nota-polar{font-size:12px;color:var(--tinta-3);margin:6px 0 0}
+  .nota-polar.vieja{color:var(--ojo);font-weight:600}
+  .nota-polar.vieja .ico{margin-right:4px;vertical-align:-2px}
+  .avisos-copia{grid-column:1 / -1;display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--ojo)}
+  .agotada .avisos-copia,.avisos-copia .mal{color:var(--mal)}
+  .avisos-copia p{display:flex;gap:6px;align-items:flex-start}
+  .avisos-copia .acciones{margin-top:2px}
+  .paso{display:inline-flex;align-items:center;border:1px solid var(--linea-2);border-radius:999px;background:var(--campo);overflow:hidden}
+  .paso button{display:grid;place-items:center;width:36px;height:34px;font:inherit;background:none;border:0;color:var(--tinta);cursor:pointer}
+  .paso button:hover{background:var(--hundido)}
+  .paso button:disabled{opacity:.35;cursor:not-allowed}
+  .paso output{min-width:22px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+  .mas-opciones>summary{cursor:pointer;font-size:14px;font-weight:600;color:var(--tinta-2);padding:8px 2px;min-height:40px;list-style:none;display:flex;align-items:center;gap:6px}
+  .mas-opciones>summary::-webkit-details-marker{display:none}
+  .mas-opciones[open]>summary .ico{transform:rotate(180deg)}
+  .carta-pie{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;border-top:1px solid var(--linea);padding-top:10px}
+  .editor{border:1px solid var(--linea-2);border-radius:12px;padding:14px;background:var(--sup-2)}
+
+  /* ---------- comparación de precios ---------- */
+  .cmp{border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:var(--sup);font-size:13px}
+  .cmp-fuentes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cmp-f{display:block;min-width:0;padding:8px 10px;border-right:1px solid var(--linea);color:inherit;text-decoration:none;line-height:1.3}
+  .cmp-f:last-child{border-right:0}
+  a.cmp-f:hover{background:var(--sup-2)}
+  .cmp-f small{display:block;font-size:11px;color:var(--tinta-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cmp-f b{display:block;font:600 16px/1.2 "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums}
+  .cmp-f.barata{background:var(--ok-fondo)}
+  .cmp-f.barata b,.cmp-f.barata small:first-child{color:var(--ok);font-weight:700}
+  .cmp-f.agotado b{color:var(--tinta-3)}
+  .cmp-res{padding:8px 10px;border-top:1px solid var(--linea);font-weight:600}
+  .cmp-res.ahorro{color:var(--ok)}
+  .cmp-res.caro{color:var(--ojo)}
+  .cmp-notas{padding:0 10px 8px;font-size:12px;color:var(--tinta-3)}
+  .cmp-fuentes+.cmp-notas{padding-top:8px;border-top:1px solid var(--linea)}
+  @media (max-width:480px){
+    .cmp-fuentes{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .cmp-f:nth-child(2n){border-right:0}
+    .cmp-f:nth-child(-n+2){border-bottom:1px solid var(--linea)}
+  }
+
+  /* ---------- vista previa de importación ---------- */
+  .previa{border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:var(--campo);max-height:420px;overflow-y:auto}
+  .previa-fila{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 10px;border-bottom:1px solid var(--linea)}
+  .previa-fila:last-child{border-bottom:0}
+  .previa-fila .n{font:600 15px "Zilla Slab",Georgia,serif;text-align:right}
+  .previa-fila.mal{background:var(--mal-fondo)}
+  .previa-fila.descartada{opacity:.5}
+  .previa-fila .corregir{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px}
+  .previa-fila .corregir input{min-height:40px}
+  .resumen-previa{font-size:14px}
+
+  /* ---------- pedido del grupo ---------- */
+  .total{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:16px;margin:0 0 12px;
+    background:var(--tinta);color:var(--fondo);border-radius:var(--r-tarjeta)}
+  .total span{font-size:14px;opacity:.85;display:block}
+  .total b{font:700 30px/1 "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums}
+  .admin-pedido{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+  .persona{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-tarjeta);box-shadow:var(--sombra);overflow:hidden;margin:0 0 10px}
+  .persona>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:14px}
+  .persona>summary::-webkit-details-marker{display:none}
+  .persona>summary:hover{background:var(--sup-2)}
+  .persona>summary>.ico{color:var(--tinta-3);transition:transform .15s;grid-row:span 2}
+  .persona[open]>summary>.ico{transform:rotate(180deg)}
+  .persona h3{font:700 19px/1.2 "Zilla Slab",Georgia,serif}
+  .persona .conteo{grid-column:2;font-size:13px;color:var(--tinta-3)}
+  .persona .precio{grid-row:span 2}
+  .renglon{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:2px 12px;padding:10px 14px;border-top:1px solid var(--linea);align-items:center}
+  .renglon .mini{width:32px;height:45px;border-radius:3px;grid-row:span 2}
+  .renglon .nombre{font-weight:600;font-size:15px;line-height:1.3}
+  .renglon .det{font-size:13px;color:var(--tinta-3);grid-column:2}
+  .renglon .derecha{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;grid-row:span 2}
+  .renglon .derecha b{font:600 16px "Zilla Slab",Georgia,serif;display:block}
+  .renglon .derecha span{font-size:13px;color:var(--tinta-3)}
+  .renglon .avisos-copia{grid-column:2 / -1}
+  .renglon.con-aviso{background:var(--ojo-fondo)}
+  .renglon.agotada{background:var(--mal-fondo)}
+  .compras{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .compras li{font-size:14px;color:var(--tinta-2)}
+
+  /* ---------- subastas ---------- */
+  .avisos-linea{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:12px 14px;margin:0 0 16px;background:var(--sup);
+    border:1px solid var(--linea);border-radius:var(--r-tarjeta)}
+  .avisos-linea p{flex:1 1 200px;font-size:14px;display:flex;gap:8px;align-items:center;min-width:0}
+  .avisos-linea p span{overflow-wrap:anywhere}
+  .pasos-ntfy{margin:0;padding-left:20px;display:grid;gap:4px;font-size:14px;color:var(--tinta-2)}
+  code{font:13px ui-monospace,"SF Mono",Menlo,Consolas,monospace;background:var(--hundido);padding:1px 5px;border-radius:5px}
+  .alerta{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-tarjeta);box-shadow:var(--sombra);overflow:hidden;margin:0 0 12px}
+  .alerta.pausada .alerta-cab h3,.alerta.pausada .subasta{opacity:.55}
+  .alerta-cab{display:grid;gap:4px;padding:14px}
+  .alerta-cab h3{font:700 19px/1.2 "Zilla Slab",Georgia,serif}
+  .alerta-cab .meta{font-size:13px;color:var(--tinta-3)}
+  .alerta-cab .acciones{gap:6px;margin-top:6px}
+  .alerta .error{display:flex;gap:8px;margin:0;padding:10px 14px;background:var(--mal-fondo);color:var(--mal);font-size:14px;border-top:1px solid var(--linea)}
+  .subasta{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:4px 12px;padding:12px 14px;border-top:1px solid var(--linea);align-items:start}
+  .subasta .mini{width:56px;height:56px;border-radius:8px;grid-row:span 3}
+  .subasta .titulo{font-weight:600;font-size:15px;line-height:1.3;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .subasta a.titulo:hover{text-decoration:underline}
+  .subasta .det{font-size:13px;color:var(--tinta-3);grid-column:2 / -1}
+  .subasta .chips{grid-column:2 / -1;margin-top:2px}
+  .subasta .precio{grid-column:3;grid-row:1}
+  .vacio{color:var(--tinta-3);padding:20px 16px;text-align:center;font-size:14px}
+
+  /* ---------- estados: vacío, carga ---------- */
+  .vacio-grande{background:var(--sup);border:1px dashed var(--linea-2);border-radius:var(--r-tarjeta);padding:28px 20px;text-align:center;display:grid;gap:10px;justify-items:center}
+  .vacio-grande h3{font:700 20px "Zilla Slab",Georgia,serif}
+  .vacio-grande p{color:var(--tinta-2);max-width:42ch;font-size:15px}
+  .esqueleto{background:var(--sup);border:1px solid var(--linea);border-radius:var(--r-tarjeta);padding:12px;display:grid;grid-template-columns:48px 1fr;gap:12px}
+  .esqueleto i{display:block;border-radius:6px;background:var(--hundido)}
+  .esqueleto i:first-child{height:67px;grid-row:span 3}
+  .esqueleto i:nth-child(2){height:16px;width:60%}
+  .esqueleto i:nth-child(3){height:12px;width:40%}
+  .esqueleto i:nth-child(4){height:20px;width:30%}
+  @media (prefers-reduced-motion:no-preference){.esqueleto i{animation:brillo 1.4s ease-in-out infinite}}
+  @keyframes brillo{50%{opacity:.5}}
+
+  /* ---------- barra de pedido y aviso flotante ---------- */
+  .barra-pedido{position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    background:var(--fondo);background:color-mix(in srgb,var(--fondo) 92%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--linea)}
+  .barra-pedido button{display:flex;align-items:center;gap:12px;width:100%;max-width:728px;margin:0 auto;font:inherit;color:var(--fondo);background:var(--tinta);
+    border:0;border-radius:12px;padding:10px 14px;min-height:52px;cursor:pointer;text-align:left}
+  .barra-pedido button:active{transform:scale(.99)}
+  .barra-pedido .que{flex:1;display:grid;line-height:1.25}
+  .barra-pedido .que small{font-size:13px;opacity:.8}
+  .barra-pedido b{font:700 20px "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums}
+  .toast{position:fixed;left:50%;bottom:24px;z-index:40;transform:translate(-50%,16px);opacity:0;pointer-events:none;
+    max-width:min(92vw,420px);padding:11px 16px;border-radius:12px;background:var(--tinta);color:var(--fondo);font-size:14px;font-weight:500;
+    box-shadow:0 10px 30px -10px rgba(0,0,0,.5);transition:opacity .2s,transform .2s}
+  .toast.visible{opacity:1;transform:translate(-50%,0)}
+  .toast.mal{background:var(--mal);color:#fff}
+  body.con-barra .toast{bottom:96px}
+
+  /* ---------- cuenta (hoja) ---------- */
+  dialog.hoja{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;max-height:92vh;border-radius:18px 18px 0 0;
+    background:var(--sup);color:var(--tinta);box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+  dialog.hoja::backdrop{background:rgba(10,14,12,.5)}
+  @media (min-width:600px){dialog.hoja{margin:auto;border-radius:18px}}
+  .hoja-cuerpo{padding:18px 18px calc(18px + env(safe-area-inset-bottom));display:grid;gap:14px}
+  .hoja-cab{display:flex;align-items:center;gap:12px}
+  .hoja-cab .inicial{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--tinta);color:var(--fondo);font-weight:600;font-size:18px;text-transform:uppercase}
+  .hoja-cab h2{font:700 21px/1.2 "Zilla Slab",Georgia,serif;flex:1}
+  .hoja-cab p{font-size:13px;color:var(--tinta-3)}
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<!-- Íconos: Phosphor Icons (regular), licencia MIT, https://phosphoricons.com -->
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+<symbol id="i-bell" viewBox="0 0 256 256"><path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"/></symbol>
+<symbol id="i-user-circle" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24ZM74.08,197.5a64,64,0,0,1,107.84,0,87.83,87.83,0,0,1-107.84,0ZM96,120a32,32,0,1,1,32,32A32,32,0,0,1,96,120Zm97.76,66.41a79.66,79.66,0,0,0-36.06-28.75,48,48,0,1,0-59.4,0,79.66,79.66,0,0,0-36.06,28.75,88,88,0,1,1,131.52,0Z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"/></symbol>
+<symbol id="i-upload-simple" viewBox="0 0 256 256"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0ZM93.66,77.66,120,51.31V144a8,8,0,0,0,16,0V51.31l26.34,26.35a8,8,0,0,0,11.32-11.32l-40-40a8,8,0,0,0-11.32,0l-40,40A8,8,0,0,0,93.66,77.66Z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 256 256"><path d="M216,32H88a8,8,0,0,0-8,8V80H40a8,8,0,0,0-8,8V216a8,8,0,0,0,8,8H168a8,8,0,0,0,8-8V176h40a8,8,0,0,0,8-8V40A8,8,0,0,0,216,32ZM160,208H48V96H160Zm48-48H176V88a8,8,0,0,0-8-8H96V48H208Z"/></symbol>
+<symbol id="i-caret-down" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-check" viewBox="0 0 256 256"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></symbol>
+<symbol id="i-warning" viewBox="0 0 256 256"><path d="M236.8,188.09,149.35,36.22h0a24.76,24.76,0,0,0-42.7,0L19.2,188.09a23.51,23.51,0,0,0,0,23.72A24.35,24.35,0,0,0,40.55,224h174.9a24.35,24.35,0,0,0,21.33-12.19A23.51,23.51,0,0,0,236.8,188.09ZM222.93,203.8a8.5,8.5,0,0,1-7.48,4.2H40.55a8.5,8.5,0,0,1-7.48-4.2,7.59,7.59,0,0,1,0-7.72L120.52,44.21a8.75,8.75,0,0,1,15,0l87.45,151.87A7.59,7.59,0,0,1,222.93,203.8ZM120,144V104a8,8,0,0,1,16,0v40a8,8,0,0,1-16,0Zm20,36a12,12,0,1,1-12-12A12,12,0,0,1,140,180Z"/></symbol>
+<symbol id="i-x" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"/></symbol>
+<symbol id="i-trash" viewBox="0 0 256 256"><path d="M216,48H176V40a24,24,0,0,0-24-24H104A24,24,0,0,0,80,40v8H40a8,8,0,0,0,0,16h8V208a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V64h8a8,8,0,0,0,0-16ZM96,40a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96Zm96,168H64V64H192ZM112,104v64a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm48,0v64a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Z"/></symbol>
+<symbol id="i-pencil-simple" viewBox="0 0 256 256"><path d="M227.31,73.37,182.63,28.68a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H92.69A15.86,15.86,0,0,0,104,219.31L227.31,96a16,16,0,0,0,0-22.63ZM92.69,208H48V163.31l88-88L180.69,120ZM192,108.68,147.31,64l24-24L216,84.68Z"/></symbol>
+<symbol id="i-minus" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
+<symbol id="i-gavel" viewBox="0 0 256 256"><path d="M243.32,116.69l-16-16a16,16,0,0,0-20.84-1.53L156.84,49.52a16,16,0,0,0-1.52-20.84l-16-16a16,16,0,0,0-22.63,0l-64,64a16,16,0,0,0,0,22.63l16,16a16,16,0,0,0,20.83,1.52L96.69,124,31.31,189.38A25,25,0,0,0,66.63,224.7L132,159.32l7.17,7.16a16,16,0,0,0,1.52,20.84l16,16a16,16,0,0,0,22.63,0l64-64A16,16,0,0,0,243.32,116.69ZM80,104,64,88l64-64,16,16ZM55.32,213.38a9,9,0,0,1-12.69,0,9,9,0,0,1,0-12.68L108,135.32,120.69,148ZM101,105.66,145.66,61,195,110.34,150.35,155ZM168,192l-16-16,4-4h0l56-56h0l4-4,16,16Z"/></symbol>
+<symbol id="i-magnifying-glass" viewBox="0 0 256 256"><path d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"/></symbol>
+<symbol id="i-shopping-cart" viewBox="0 0 256 256"><path d="M230.14,58.87A8,8,0,0,0,224,56H62.68L56.6,22.57A8,8,0,0,0,48.73,16H24a8,8,0,0,0,0,16h18L67.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,160,204a28,28,0,1,0,28-28H91.17a8,8,0,0,1-7.87-6.57L80.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,230.14,58.87ZM104,204a12,12,0,1,1-12-12A12,12,0,0,1,104,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,200,204Zm4-74.57A8,8,0,0,1,196.1,136H77.22L65.59,72H214.41Z"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
+<symbol id="i-sign-out" viewBox="0 0 256 256"><path d="M120,216a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V40a8,8,0,0,1,8-8h64a8,8,0,0,1,0,16H56V208h56A8,8,0,0,1,120,216Zm109.66-93.66-40-40a8,8,0,0,0-11.32,11.32L204.69,120H112a8,8,0,0,0,0,16h92.69l-26.35,26.34a8,8,0,0,0,11.32,11.32l40-40A8,8,0,0,0,229.66,122.34Z"/></symbol>
+<symbol id="i-paper-plane-tilt" viewBox="0 0 256 256"><path d="M227.32,28.68a16,16,0,0,0-15.66-4.08l-.15,0L19.57,82.84a16,16,0,0,0-2.49,29.8L102,154l41.3,84.87A15.86,15.86,0,0,0,157.74,248q.69,0,1.38-.06a15.88,15.88,0,0,0,14-11.51l58.2-191.94c0-.05,0-.1,0-.15A16,16,0,0,0,227.32,28.68ZM157.83,231.85l-.05.14,0-.07-40.06-82.3,48-48a8,8,0,0,0-11.31-11.31l-48,48L24.08,98.25l-.07,0,.14,0L216,40Z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 256 256"><path d="M200,32H160a16,16,0,0,0-16,16V208a16,16,0,0,0,16,16h40a16,16,0,0,0,16-16V48A16,16,0,0,0,200,32Zm0,176H160V48h40ZM96,32H56A16,16,0,0,0,40,48V208a16,16,0,0,0,16,16H96a16,16,0,0,0,16-16V48A16,16,0,0,0,96,32Zm0,176H56V48H96Z"/></symbol>
+<symbol id="i-play" viewBox="0 0 256 256"><path d="M232.4,114.49,88.32,26.35a16,16,0,0,0-16.2-.3A15.86,15.86,0,0,0,64,39.87V216.13A15.94,15.94,0,0,0,80,232a16.07,16.07,0,0,0,8.36-2.35L232.4,141.51a15.81,15.81,0,0,0,0-27ZM80,215.94V40l143.83,88Z"/></symbol>
+<symbol id="i-arrows-clockwise" viewBox="0 0 256 256"><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h28.69L182.06,73.37a79.56,79.56,0,0,0-56.13-23.43h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27a96,96,0,0,1,135,.79L208,76.69V48a8,8,0,0,1,16,0ZM186.41,183.29a80,80,0,0,1-112.47-.66L59.31,168H88a8,8,0,0,0,0-16H40a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V179.31l14.63,14.63A95.43,95.43,0,0,0,130,222.06h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
+<symbol id="i-storefront" viewBox="0 0 256 256"><path d="M232,96a7.89,7.89,0,0,0-.3-2.2L217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.8A7.89,7.89,0,0,0,24,96h0v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96ZM54,48H202l11.42,40H42.61Zm50,56h48v8a24,24,0,0,1-48,0Zm-16,0v8a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8ZM200,208H56V151.2a40.57,40.57,0,0,0,8,.8,40,40,0,0,0,32-16,40,40,0,0,0,64,0,40,40,0,0,0,32,16,40.57,40.57,0,0,0,8-.8Zm4.93-75.8a8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48v8A24,24,0,0,1,204.93,132.2Z"/></symbol>
+<symbol id="i-users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol>
+<symbol id="i-image" viewBox="0 0 256 256"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,16V158.75l-26.07-26.06a16,16,0,0,0-22.63,0l-20,20-44-44a16,16,0,0,0-22.62,0L40,149.37V56ZM40,172l52-52,80,80H40Zm176,28H194.63l-36-36,20-20L216,181.38V200ZM144,100a12,12,0,1,1,12,12A12,12,0,0,1,144,100Z"/></symbol>
+</svg>
+
+<header class="cab">
+  <div class="contenedor cab-fila">
+    <a class="marca" href="" aria-label="KartonBarato, recargar">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="22" height="22" rx="4" fill="#F2C744" transform="rotate(-8 13 17)"/><rect x="8" y="4" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="19" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      KartonBarato
+    </a>
+    <div class="modos" role="tablist" aria-label="Qué quieres ver">
+      <button type="button" role="tab" id="modo-stock" aria-selected="true" aria-controls="vista-stock">
+        <svg class="ico" aria-hidden="true"><use href="#i-storefront"/></svg>Stock USA</button>
+      <button type="button" role="tab" id="modo-subastas" aria-selected="false" aria-controls="vista-subastas" tabindex="-1">
+        <svg class="ico" aria-hidden="true"><use href="#i-gavel"/></svg>Subastas</button>
+    </div>
+    <button type="button" class="cuenta-btn" id="cuenta-btn" aria-haspopup="dialog" aria-controls="cuenta">
+      <span class="cuenta-nombre" id="saludo">Cargando…</span><span class="inicial" id="inicial" aria-hidden="true"></span>
+      <span class="sr">Tu cuenta</span>
+    </button>
+  </div>
+  <div class="contenedor cab-estado">
+    <p class="pulso" aria-live="polite"><span class="punto apagado" id="punto"></span><span id="pulso">Cargando…</span>
+      <span class="barra-progreso" id="barra" hidden><i id="barra-i" style="width:0"></i></span></p>
+  </div>
+</header>
+
+<main class="contenedor">
+  <div class="banner mal" id="sin-conexion" role="alert" hidden>
+    <p id="sin-conexion-texto">No hay conexión con KartonBarato. Lo intento de nuevo en unos segundos.</p>
+    <button type="button" class="btn chico" id="reintentar">Reintentar</button>
+  </div>
+  <div class="banner" id="banner-cuenta" hidden>
+    <svg class="ico" aria-hidden="true"><use href="#i-user-circle"/></svg>
+    <p>Crea tu usuario y contraseña para entrar desde cualquier teléfono o computadora.</p>
+    <button type="button" class="btn chico" id="banner-cuenta-btn">Crear usuario</button>
+    <button type="button" class="btn chico fantasma" id="banner-cuenta-no">Ahora no</button>
+  </div>
+
+  <!-- ================= stock USA (95 Game Center) ================= -->
+  <section id="vista-stock" role="tabpanel" aria-labelledby="modo-stock">
+    <div class="pestanas" role="tablist" aria-label="Stock USA">
+      <button type="button" role="tab" id="tab-lista" aria-selected="true" aria-controls="vista-lista">Mi lista <span class="cuenta" id="n-lista" hidden></span></button>
+      <button type="button" role="tab" id="tab-grupo" aria-selected="false" aria-controls="vista-grupo" tabindex="-1">Pedido del grupo <span class="cuenta" id="n-grupo" hidden></span></button>
+    </div>
+
+    <!-- ================= mi lista ================= -->
+    <section id="vista-lista" role="tabpanel" aria-labelledby="tab-lista">
+      <div class="seccion-cab">
+        <div>
+          <h2>Mi lista</h2>
+          <p class="resumen" id="resumen-lista">Las cartas que buscas en 95 Game Center.</p>
+        </div>
+        <div class="acciones-lista">
+          <button type="button" class="btn primario" id="abrir-alta" aria-expanded="false" aria-controls="panel-alta">
+            <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Agregar</button>
+          <button type="button" class="btn" id="abrir-importar" aria-expanded="false" aria-controls="panel-importar">
+            <svg class="ico" aria-hidden="true"><use href="#i-upload-simple"/></svg>Importar</button>
+          <button type="button" class="btn" id="abrir-exportar" aria-expanded="false" aria-controls="panel-exportar">
+            <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Exportar</button>
+        </div>
+      </div>
+
+      <div class="panel" id="panel-alta" hidden>
+        <div class="panel-cab"><h3>Agregar una carta</h3>
+          <button type="button" class="btn fantasma icono" data-cerrar-panel aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+        <form id="f-alta">
+          <label>Carta
+            <input name="carta" id="alta-carta" list="sugeridas" autocomplete="off" autocapitalize="words" placeholder="Sol Ring" required>
+            <datalist id="sugeridas"></datalist>
+          </label>
+          <div class="dos">
+            <label>Juego <select name="juego" class="juegos"></select></label>
+            <label>Cuántas quieres <input name="cantidad" type="number" min="1" max="99" value="1" inputmode="numeric"></label>
+          </div>
+          <label>Precio máximo por copia, USD <span class="ayuda">Opcional. Te digo cuando haya copias dentro de ese precio.</span>
+            <input name="precio_max" inputmode="decimal" placeholder="Sin tope">
+          </label>
+          <details class="mas-campos">
+            <summary>Ediciones y condiciones <svg class="ico chico" aria-hidden="true"><use href="#i-caret-down"/></svg></summary>
+            <div>
+              <label>Ediciones que aceptas <span class="ayuda">Separadas por coma. Vacío acepta cualquiera.</span>
+                <input name="ediciones" placeholder="Commander 2014, C16" autocomplete="off">
+              </label>
+              <fieldset><legend>Condiciones que aceptas <span class="ayuda">Ninguna marcada acepta cualquiera.</span></legend><div class="condiciones"></div></fieldset>
+            </div>
+          </details>
+          <div class="acciones"><button class="btn primario" type="submit">Agregar a mi lista</button></div>
+          <p class="resultado" id="alta-msg" role="status"></p>
+        </form>
+      </div>
+
+      <div class="panel" id="panel-importar" hidden>
+        <div class="panel-cab"><h3>Importar una lista</h3>
+          <button type="button" class="btn fantasma icono" data-cerrar-panel aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+        <form id="f-importar">
+          <label>Juego <select name="juego" class="juegos"></select></label>
+          <label>Pega tu lista de Moxfield o escribe una carta por renglón
+            <textarea name="texto" id="imp-texto" spellcheck="false" placeholder="1 Path to Exile&#10;1 Fíli and Kíli, Joyous&#10;1 Sol Ring (C14) 270"></textarea>
+          </label>
+          <p class="nota">Acepta "1 Nombre", "1x Nombre" y "1 Nombre (SET) 270". Si trae edición, solo se acepta esa. Los encabezados como Commander o Sideboard se ignoran.</p>
+          <div class="acciones"><button class="btn primario" type="submit" id="imp-revisar">Revisar lista</button></div>
+          <p class="resultado" id="imp-msg" role="status"></p>
+        </form>
+
+        <form id="f-guardar" hidden>
+          <p class="resumen-previa" id="imp-resumen"></p>
+          <div class="previa" id="imp-previa"></div>
+          <fieldset><legend>Condiciones para todo el lote <span class="ayuda">Ninguna marcada acepta cualquiera.</span></legend><div class="condiciones"></div></fieldset>
+          <label>Precio máximo por copia para todo el lote, USD
+            <input name="precio_max" inputmode="decimal" placeholder="Sin tope">
+          </label>
+          <fieldset><legend>¿Qué hago con tu lista actual?</legend>
+            <div class="radios">
+              <label><input type="radio" name="modo" value="agregar" checked> Agregar a lo que ya tengo</label>
+              <label><input type="radio" name="modo" value="reemplazar"> Reemplazarla</label>
+            </div>
+          </fieldset>
+          <div class="acciones">
+            <button class="btn primario" type="submit" id="imp-guardar">Guardar en mi lista</button>
+            <button class="btn" type="button" id="imp-cancelar">Volver</button>
+          </div>
+          <p class="resultado" id="guardar-msg" role="status"></p>
+        </form>
+      </div>
+
+      <div class="panel" id="panel-exportar" hidden>
+        <div class="panel-cab"><h3>Exportar lo disponible</h3>
+          <button type="button" class="btn fantasma icono" data-cerrar-panel aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+        <form>
+          <p class="nota">Las cartas de tu lista que hay en la tienda, en formato para pegar en Moxfield.</p>
+          <textarea id="exp-texto" readonly aria-label="Lista exportada"></textarea>
+          <div class="acciones">
+            <button class="btn primario" type="button" id="exp-copiar"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Copiar</button>
+            <button class="btn" type="button" id="exp-actualizar"><svg class="ico" aria-hidden="true"><use href="#i-arrows-clockwise"/></svg>Actualizar</button>
+          </div>
+          <p class="resultado" id="exp-msg" role="status"></p>
+        </form>
+      </div>
+
+      <div class="filtros" id="filtros" hidden>
+        <div class="chips-filtro" id="chips-filtro" role="group" aria-label="Filtrar mi lista"></div>
+        <label class="buscar" id="buscar-caja" hidden><span class="sr">Buscar en mi lista</span>
+          <svg class="ico" aria-hidden="true"><use href="#i-magnifying-glass"/></svg>
+          <input type="search" id="buscar" placeholder="Buscar en mi lista" autocomplete="off">
+        </label>
+      </div>
+
+      <div id="mi-lista" class="lista" aria-busy="true">
+        <div class="esqueleto" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="esqueleto" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="esqueleto" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <!-- ================= pedido del grupo ================= -->
+    <section id="vista-grupo" role="tabpanel" aria-labelledby="tab-grupo" hidden>
+      <div class="total"><div><span id="g-resumen">Total del grupo</span><b id="g-total">$0.00</b></div></div>
+      <div id="admin-pedido" hidden>
+        <div class="admin-pedido">
+          <button class="btn primario" type="button" id="copiar-pedido"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Copiar pedido</button>
+          <button class="btn" type="button" id="comprado"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Marcar como comprado</button>
+        </div>
+        <p class="resultado" id="admin-msg" role="status"></p>
+        <textarea id="pedido-texto" readonly aria-label="Pedido en texto" hidden></textarea>
+      </div>
+      <p class="nota" id="g-nota" style="margin:0 0 12px">Cada quien agrega sus cartas desde Mi lista. Todo lo que está aquí se da por listo para comprar.</p>
+      <div id="grupo"></div>
+      <section class="panel" id="compras" hidden style="margin-top:16px">
+        <div class="panel-cab"><h3>Compras anteriores</h3></div>
+        <ul class="compras" id="compras-lista"></ul>
+      </section>
+    </section>
+  </section>
+
+  <!-- ================= subastas ================= -->
+  <section id="vista-subastas" role="tabpanel" aria-labelledby="modo-subastas" hidden>
+    <div class="banner mal" id="sb-sin-ebay" hidden>
+      <svg class="ico" aria-hidden="true"><use href="#i-warning"/></svg>
+      <p>Las subastas todavía no están listas: falta que el administrador ponga las llaves de eBay.</p>
+    </div>
+
+    <div class="seccion-cab">
+      <div>
+        <h2>Tus alertas de eBay</h2>
+        <p class="resumen" id="sb-resumen">Te aviso al teléfono cuando aparece una subasta, cuando alguien puja y antes de que cierre.</p>
+      </div>
+      <button type="button" class="btn primario" id="abrir-subasta" aria-expanded="false" aria-controls="panel-subasta">
+        <svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Nueva alerta</button>
+    </div>
+
+    <div class="avisos-linea" id="sb-avisos-linea" hidden>
+      <p><svg class="ico" aria-hidden="true"><use href="#i-bell"/></svg><span>Los avisos llegan a ntfy, tema <b id="sb-tema-texto"></b></span></p>
+      <div class="acciones">
+        <button type="button" class="btn chico" id="sb-probar-2"><svg class="ico chico" aria-hidden="true"><use href="#i-paper-plane-tilt"/></svg>Probar</button>
+        <button type="button" class="btn chico fantasma" id="sb-cambiar-tema">Cambiar</button>
+      </div>
+    </div>
+
+    <div class="panel" id="sb-avisos" hidden>
+      <div class="panel-cab"><h3>Avisos a tu teléfono</h3>
+        <button type="button" class="btn fantasma icono" id="sb-avisos-cerrar" aria-label="Cerrar" hidden><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+      <form id="f-avisos">
+        <ol class="pasos-ntfy">
+          <li>Instala la app gratuita <b>ntfy</b> (App Store o Google Play).</li>
+          <li>Copia el tema de abajo (o inventa otro largo que nadie adivine) y en ntfy pulsa <b>+</b> para suscribirte a él.</li>
+          <li>Pulsa <b>Guardar</b> y luego <b>Enviar aviso de prueba</b>.</li>
+        </ol>
+        <div class="tema-fila">
+          <label>Tu tema de ntfy
+            <input name="tema" id="sb-tema" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="karton-tu-nombre-7k2p9">
+          </label>
+          <button class="btn" type="button" id="sb-copiar-tema"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg>Copiar</button>
+        </div>
+        <div class="acciones">
+          <button class="btn primario" type="submit">Guardar</button>
+          <button class="btn" type="button" id="sb-probar"><svg class="ico" aria-hidden="true"><use href="#i-paper-plane-tilt"/></svg>Enviar aviso de prueba</button>
+        </div>
+        <p class="resultado" id="sb-avisos-msg" role="status"></p>
+      </form>
+    </div>
+
+    <div class="panel" id="panel-subasta" hidden>
+      <div class="panel-cab"><h3>Nueva alerta <span class="ayuda" id="sb-cupo"></span></h3>
+        <button type="button" class="btn fantasma icono" data-cerrar-panel aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button></div>
+      <form id="f-subasta">
+        <label>Carta de Magic
+          <input name="carta" id="sb-carta" list="sb-sugeridas" autocomplete="off" autocapitalize="words" placeholder="Sword of Light and Shadow" required>
+          <datalist id="sb-sugeridas"></datalist>
+        </label>
+        <div class="dos">
+          <label>Precio máximo con envío, USD
+            <input name="precio_max" inputmode="decimal" placeholder="60">
+          </label>
+          <label>Avisar cuando falten (minutos)
+            <input name="aviso_min" inputmode="numeric" value="15">
+          </label>
+        </div>
+        <label>Descartar si el título trae <span class="ayuda">Separadas por coma.</span>
+          <input name="excluir" value="proxy, custom, altered, playtest, lot of" autocomplete="off">
+        </label>
+        <label class="linea-check"><input type="checkbox" name="solo_usa" checked> Solo artículos ubicados en Estados Unidos</label>
+        <p class="nota">eBay se revisa cada <span id="sb-intervalo">10</span> minutos.</p>
+        <div class="acciones"><button class="btn primario" type="submit">Crear alerta</button></div>
+        <p class="resultado" id="sb-alta-msg" role="status"></p>
+      </form>
+    </div>
+
+    <div id="sb-lista" aria-busy="true">
+      <div class="esqueleto" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+  </section>
+</main>
+
+<div class="barra-pedido" id="barra-pedido" hidden>
+  <button type="button" id="ver-pedido">
+    <svg class="ico" aria-hidden="true"><use href="#i-shopping-cart"/></svg>
+    <span class="que"><span>Tu pedido</span><small id="barra-pedido-detalle"></small></span>
+    <b id="barra-pedido-total"></b>
+    <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+  </button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog class="hoja" id="cuenta" aria-labelledby="cuenta-titulo">
+  <div class="hoja-cuerpo">
+    <div class="hoja-cab">
+      <span class="inicial" id="cuenta-inicial" aria-hidden="true"></span>
+      <div style="flex:1;min-width:0"><h2 id="cuenta-titulo">Tu cuenta</h2><p id="cuenta-sub"></p></div>
+      <button type="button" class="btn fantasma icono" id="cuenta-cerrar" aria-label="Cerrar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <form id="f-cuenta">
+      <p class="nota" id="cuenta-nota"></p>
+      <label>Usuario
+        <input name="usuario" autocomplete="username" autocapitalize="none" spellcheck="false" required minlength="3" maxlength="20" pattern="[A-Za-z0-9]+" placeholder="David">
+      </label>
+      <div class="dos">
+        <label>Contraseña<input name="clave" type="password" autocomplete="new-password" required minlength="6"></label>
+        <label>Repítela<input name="clave2" type="password" autocomplete="new-password" required minlength="6"></label>
+      </div>
+      <div class="acciones"><button class="btn primario" type="submit" id="cuenta-guardar">Guardar</button></div>
+      <p class="resultado" id="cuenta-msg" role="status"></p>
+    </form>
+    <button class="btn fantasma" type="button" id="salir" hidden><svg class="ico" aria-hidden="true"><use href="#i-sign-out"/></svg>Cerrar sesión en este dispositivo</button>
+  </div>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+const usd = (n) => n == null ? "" : `$${Number(n).toFixed(2)}`;
+const ico = (nombre, chico) => `<svg class="ico${chico ? " chico" : ""}" aria-hidden="true"><use href="#i-${nombre}"/></svg>`;
+const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const BASE = location.pathname.replace(/\/+$/, "");
+let DATOS = null, SB = null, MODO = "stock", PESTANA = "lista", EDITANDO = null, PREVIA = [];
+let FILTRO = "todas", BUSQUEDA = "";
+const ABIERTOS = new Set();                      // cartas desplegadas en Mi lista
+const ABIERTAS = new Set();                      // personas desplegadas en el pedido del grupo
+let ABIERTAS_LISTO = false;
+
+class ErrorApi extends Error { constructor(msg, status) { super(msg); this.status = status; } }
+async function api(ruta, datos) {
+  const opciones = datos === undefined ? {} :
+    {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(datos)};
+  let r;
+  try { r = await fetch(BASE + "/api/" + ruta, opciones); }
+  catch (e) { throw new ErrorApi("No hay conexión con KartonBarato.", 0); }
+  const d = await r.json().catch(() => ({error: "Respuesta inesperada del servidor."}));
+  if (!r.ok) throw new ErrorApi(d.error || "Algo falló.", r.status);
+  return d;
+}
+function hace(ts, ahora) {
+  if (!ts) return "todavía no";
+  const s = Math.max(0, ahora - ts);
+  if (s < 90) return "hace un momento";
+  if (s < 3600) return `hace ${Math.round(s / 60)} min`;
+  if (s < 86400) return `hace ${Math.round(s / 3600)} h`;
+  return `hace ${Math.round(s / 86400)} días`;
+}
+function sinFoto(img) { img.replaceWith(document.createRange().createContextualFragment(ico("image"))); }
+const miniHtml = (src, clase = "mini") => `<span class="${clase}">${src
+  ? `<img src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="sinFoto(this)">` : ico("image")}</span>`;
+
+// ---------- aviso flotante ----------
+let toastT;
+function avisar(texto, mal = false) {
+  const t = $("toast");
+  t.textContent = texto; t.className = "toast visible" + (mal ? " mal" : "");
+  clearTimeout(toastT);
+  toastT = setTimeout(() => { t.className = "toast" + (mal ? " mal" : ""); }, mal ? 5000 : 3000);
+}
+
+// ---------- pestañas (Stock USA / Subastas, y Mi lista / Pedido del grupo) ----------
+function marcar(tabs, elegido) {
+  tabs.forEach(([tab, panel]) => {
+    const si = tab === elegido;
+    $(tab).setAttribute("aria-selected", si); $(tab).tabIndex = si ? 0 : -1; $(panel).hidden = !si;
+  });
+}
+function modo(cual) {
+  MODO = cual === "subastas" ? "subastas" : "stock";
+  marcar([["modo-stock", "vista-stock"], ["modo-subastas", "vista-subastas"]], MODO === "stock" ? "modo-stock" : "modo-subastas");
+  if (DATOS) pintarPulso();
+  pintarBarra();
+  if (MODO === "subastas") cargarSubastas();
+}
+function pestana(cual) {
+  PESTANA = cual === "grupo" ? "grupo" : "lista";
+  marcar([["tab-lista", "vista-lista"], ["tab-grupo", "vista-grupo"]], PESTANA === "lista" ? "tab-lista" : "tab-grupo");
+  try { sessionStorage.setItem("pestana", PESTANA); } catch (e) {}
+  pintarBarra();
+}
+$("modo-stock").onclick = () => modo("stock");
+$("modo-subastas").onclick = () => modo("subastas");
+$("tab-lista").onclick = () => pestana("lista");
+$("tab-grupo").onclick = () => pestana("grupo");
+document.querySelectorAll('[role="tablist"]').forEach(lista => lista.addEventListener("keydown", (ev) => {
+  const tabs = [...lista.querySelectorAll('[role="tab"]')], i = tabs.indexOf(document.activeElement);
+  if (i < 0) return;
+  const j = {ArrowRight: (i + 1) % tabs.length, ArrowLeft: (i - 1 + tabs.length) % tabs.length, Home: 0, End: tabs.length - 1}[ev.key];
+  if (j === undefined) return;
+  ev.preventDefault(); tabs[j].focus(); tabs[j].click();
+}));
+
+// ---------- paneles que se abren con un botón (agregar, importar, exportar, nueva alerta) ----------
+const GRUPOS_PANEL = [["abrir-alta", "abrir-importar", "abrir-exportar"], ["abrir-subasta"]];
+function abrirPanel(botonId, abrir) {
+  const grupo = GRUPOS_PANEL.find(g => g.includes(botonId));
+  for (const b of grupo) {
+    const panel = $($(b).getAttribute("aria-controls"));
+    const este = b === botonId && (abrir ?? panel.hidden);
+    panel.hidden = !este; $(b).setAttribute("aria-expanded", este);
+    if (este) {
+      const campo = panel.querySelector("input:not([type=hidden]):not([readonly]), textarea:not([readonly])");
+      if (campo) campo.focus({preventScroll: true});
+      panel.scrollIntoView({block: "nearest", behavior: "smooth"});
+    }
+  }
+  if (botonId === "abrir-exportar" && !$("panel-exportar").hidden) exportarLista();
+}
+GRUPOS_PANEL.flat().forEach(b => $(b).addEventListener("click", () => abrirPanel(b)));
+document.addEventListener("click", (ev) => {
+  const cerrar = ev.target.closest("[data-cerrar-panel]");
+  if (!cerrar) return;
+  const panel = cerrar.closest(".panel"), boton = document.querySelector(`[aria-controls="${panel.id}"]`);
+  if (boton) { abrirPanel(boton.id, false); boton.focus(); } else panel.hidden = true;
+});
+
+// ---------- controles compartidos ----------
+function llenarControles(d) {
+  document.querySelectorAll("select.juegos").forEach(s => {
+    if (s.options.length) return;
+    s.innerHTML = Object.entries(d.juegos).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("");
+  });
+  document.querySelectorAll(".condiciones").forEach(c => {
+    if (c.children.length) return;
+    c.innerHTML = d.condiciones.map(x => `<label><input type="checkbox" name="condiciones" value="${x}"><span>${x}</span></label>`).join("");
+  });
+}
+const condicionesDe = (form) => [...form.querySelectorAll("input[name=condiciones]:checked")].map(i => i.value);
+
+// ---------- comparación de precios ----------
+// una celda por tienda; la más barata que se puede comprar va resaltada
+function comparacionHtml(c) {
+  if (!c) return "";
+  const celda = (f) => {
+    const sub = f.precio == null ? (f.nota || "sin precio")
+      : [f.cond, f.agotado ? "agotado" : "", f.viejo ? "dato anterior" : ""].filter(Boolean).join(", ");
+    const liga = f.url ? `href="${esc(f.url)}" target="_blank" rel="noopener noreferrer"` : "";
+    const tag = f.url ? "a" : "div";
+    return `<${tag} class="cmp-f ${f.barata ? "barata" : ""} ${f.agotado ? "agotado" : ""}" ${liga}>
+      <small>${esc(f.nombre)}${f.barata ? `<span class="sr"> (la más barata)</span>` : ""}</small><b>${f.precio == null ? "sin precio" : usd(f.precio)}</b><small>${esc(sub)}</small></${tag}>`;
+  };
+  const clase = c.diferencia == null ? "" : c.diferencia > 0.004 ? "caro" : "ahorro";
+  const notas = [];
+  if (c.impresion) notas.push(`Comparando ${c.impresion}${c.acabado ? " " + c.acabado : ""}.`);
+  const scg = c.fuentes.find(f => f.id === "scg");
+  if (scg && scg.otras && scg.otras.length) notas.push("En SCG sí hay " + scg.otras.map(o => `${o.cond} a ${usd(o.precio)}`).join(", ") + ".");
+  notas.push(...(c.notas || []));
+  return `<div class="cmp" role="group" aria-label="Comparación de precios">
+    <div class="cmp-fuentes">${c.fuentes.map(celda).join("")}</div>
+    ${c.texto ? `<div class="cmp-res ${clase}">${esc(c.texto)}</div>` : ""}
+    ${notas.length ? `<div class="cmp-notas">${notas.map(esc).join(" ")}</div>` : ""}
+  </div>`;
+}
+function veredictoHtml(c) {
+  if (!c || c.porcentaje == null) return "";
+  const p = c.porcentaje;
+  if (p < 0) return `<span class="veredicto ok" title="${esc(c.texto)}">${-p}% menos que NM</span>`;
+  if (p > 0) return `<span class="veredicto ojo" title="${esc(c.texto)}">${p}% más que NM</span>`;
+  return `<span class="veredicto" title="${esc(c.texto)}">igual que NM</span>`;
+}
+
+// ---------- Mi lista ----------
+const ORDEN = {completa: 0, parcial: 1, arriba_precio: 2, pendiente: 3, sin_stock: 4, error: 5};
+const ESTADO = {
+  completa: (f) => ["ok", f.cantidad > 1 ? `Disponible (${f.cantidad})` : "Disponible"],
+  parcial: (f) => ["ojo", `${f.cantidad - f.faltan} de ${f.cantidad} en tu precio`],
+  arriba_precio: () => ["ojo", "Arriba de tu precio"],
+  sin_stock: () => ["borde", "Sin stock"],
+  pendiente: () => ["borde", "Revisando la tienda"],
+  error: () => ["mal", "No se pudo revisar"],
+};
+const pedidasDe = (f) => f.pedidas || [];
+const enPedido = (f) => pedidasDe(f).reduce((s, r) => s + r.cantidad, 0);
+const avisosDe = (f) => pedidasDe(f).reduce((s, r) => s + r.avisos.length, 0);
+const avisoGrave = (f) => pedidasDe(f).some(r => r.agotada || r.avisos.some(a => a.tipo === "conflicto"));
+const FILTROS = {
+  todas: {nombre: "Todas", prueba: () => true},
+  disponibles: {nombre: "Disponibles", prueba: (f) => f.opciones.length > 0},
+  polar: {nombre: "En Polar", prueba: (f) => polarDisponible(f)},
+  pedido: {nombre: "En mi pedido", prueba: (f) => pedidasDe(f).length > 0},
+  avisos: {nombre: "Con avisos", prueba: (f) => avisosDe(f) > 0},
+  sin: {nombre: "Sin stock", prueba: (f) => !f.opciones.length},
+};
+const edicionTexto = (c) => `${c.edicion || ""}${c.codigo ? ` (${c.codigo})` : ""} #${c.numero || "?"}`;
+const detallesCopia = (c) => [c.condicion, c.foil ? "Foil" : "", c.idioma && c.idioma !== "EN" ? c.idioma : ""].filter(Boolean).join(" ");
+function filtrosTexto(f, juegos) {
+  const t = [];
+  if (f.juego !== "mtg") t.push(juegos[f.juego] || f.juego);
+  if (f.cantidad > 1) t.push(`quieres ${f.cantidad}`);
+  if (f.ediciones.length) t.push(f.ediciones.join(", "));
+  if (f.condiciones.length) t.push(f.condiciones.join(" o "));
+  if (f.precio_max != null) t.push(`hasta ${usd(f.precio_max)}`);
+  return t.join(", ");
+}
+function pasoHtml(f, c, r) {
+  return `<span class="paso" role="group" aria-label="Copias de ${esc(f.carta)} en tu pedido">
+    <button type="button" data-menos="${r.id}" data-deseo="${f.id}" data-sku="${esc(c.sku)}" data-cantidad="${r.cantidad}"
+      aria-label="${r.cantidad > 1 ? "Una copia menos" : "Quitar del pedido"}">${ico(r.cantidad > 1 ? "minus" : "trash", true)}</button>
+    <output>${r.cantidad}</output>
+    <button type="button" data-mas="${f.id}" data-sku="${esc(c.sku)}" data-cantidad="${r.cantidad}" aria-label="Una copia más"
+      ${r.cantidad >= c.cantidad ? "disabled" : ""}>${ico("plus", true)}</button>
+  </span>`;
+}
+function avisosPedidaHtml(f, r) {
+  if (!r.avisos.length) return "";
+  const puedeActualizar = !r.agotada && r.avisos.some(a => a.tipo === "stock" || a.tipo === "precio");
+  return `<div class="avisos-copia">${r.avisos.map(a =>
+    `<p class="${a.tipo === "agotada" || a.tipo === "conflicto" ? "mal" : ""}">${ico("warning", true)}<span>${esc(a.texto)}</span></p>`).join("")}
+    ${puedeActualizar ? `<div class="acciones"><button class="btn chico" type="button" data-actualizar="${r.id}" data-deseo="${f.id}" data-sku="${esc(r.sku)}"
+      data-cantidad="${Math.min(r.cantidad, r.hay)}">Aceptar ${r.hay < r.cantidad ? `${r.hay} a ` : ""}${usd(r.precio)}</button></div>` : ""}
+  </div>`;
+}
+// cada copia de la tienda con su botón para pedirla, o con cuántas ya pediste
+function copiaHtml(f, c) {
+  const r = pedidasDe(f).find(x => x.sku === c.sku);
+  const falta = Math.max(1, f.cantidad - enPedido(f));
+  const clase = r ? "en-pedido" + (r.avisos.length ? " con-aviso" : "") : (c.dentro ? "" : "fuera");
+  const accion = r ? pasoHtml(f, c, r)
+    : `<button class="btn chico" type="button" data-pedir="${f.id}" data-sku="${esc(c.sku)}" data-cantidad="${Math.min(falta, c.cantidad)}"
+        aria-label="Pedir ${esc(f.carta)}, ${esc(edicionTexto(c))} ${esc(detallesCopia(c))}">${ico("plus", true)}Pedir</button>`;
+  return `<li class="copia ${clase}">
+    <div class="copia-info"><b>${esc(c.edicion)}</b> <span class="det">${esc([c.codigo, "#" + c.numero].filter(Boolean).join(" "))}, ${esc(detallesCopia(c))}, hay ${c.cantidad}</span>
+      ${c.nuevo ? `<span class="chip nuevo" style="margin-top:4px">Nuevo</span>` : ""}
+      ${!c.dentro && f.precio_max != null ? `<span class="tope">${usd(c.precio - f.precio_max)} sobre tu tope</span>` : ""}</div>
+    <div class="copia-lado"><span class="precio">${usd(c.precio)}</span>${accion}</div>
+    ${r ? avisosPedidaHtml(f, r) : ""}
+  </li>`;
+}
+// lo que pediste pero ya no está entre las opciones (se agotó o ya no pasa tus filtros)
+function sueltaHtml(f, r) {
+  return `<li class="copia ${r.agotada ? "agotada" : "en-pedido con-aviso"}">
+    <div class="copia-info"><b>${esc(r.edicion)}</b> <span class="det">${esc([r.codigo, "#" + r.numero].filter(Boolean).join(" "))}, ${esc(detallesCopia(r))}, pediste ${r.cantidad}</span></div>
+    <div class="copia-lado"><span class="precio apagado">${usd(r.precio)}</span>
+      <button class="btn chico" type="button" data-quitar-pedido="${r.id}" data-nombre="${esc(f.carta)}">${ico("trash", true)}Quitar</button></div>
+    ${avisosPedidaHtml(f, r)}
+  </li>`;
+}
+function copiasHtml(f) {
+  const sueltas = pedidasDe(f).filter(r => !f.opciones.some(c => c.sku === r.sku));
+  if (!f.opciones.length && !sueltas.length) return "";
+  // a la vista: las 4 más baratas y lo que ya está en tu pedido; el resto plegado
+  const pedidas = new Set(pedidasDe(f).map(r => r.sku));
+  const vista = f.opciones.filter((c, i) => i < 4 || pedidas.has(c.sku)), resto = f.opciones.filter(c => !vista.includes(c));
+  return `<div class="bloque"><h4>En 95 Game Center</h4>
+    <ul class="copias">${sueltas.map(r => sueltaHtml(f, r)).join("")}${vista.map(c => copiaHtml(f, c)).join("")}</ul>
+    ${resto.length ? `<details class="mas-opciones"><summary>${ico("caret-down", true)}Ver ${plural(resto.length, "opción más cara", "opciones más caras")}</summary>
+      <ul class="copias">${resto.map(c => copiaHtml(f, c)).join("")}</ul></details>` : ""}
+    ${revisionTiendaHtml(f)}
+  </div>`;
+}
+// cuándo se revisó la carta en 95 GC y, si la última revisión falló, de cuándo son los datos que se ven
+const datosViejos = (f) => !!(f.error && f.opciones.length);
+function revisionTiendaHtml(f) {
+  if (!f.revisado) return "";
+  if (!datosViejos(f)) return `<p class="nota-polar">Revisada ${hace(f.revisado, DATOS.ahora)}.</p>`;
+  const de = f.actualizado ? `son de ${hace(f.actualizado, DATOS.ahora)}` : "son de una revisión anterior";
+  return `<p class="nota-polar vieja">${ico("warning", true)}La revisión de ${hace(f.revisado, DATOS.ahora)} no pudo leer la tienda: estos precios y existencias ${de} y pueden haber cambiado.</p>`;
+}
+// ---------- Polar Jogos (Brasil): precio en USD contra SCG NM de la misma impresión ----------
+const brl = (n) => n == null ? "" : "R$ " + Number(n).toLocaleString("pt-BR", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const polarDisponible = (f) => !!(f.polar && f.polar.copias && f.polar.copias.length);
+function vsScgHtml(c) {
+  if (c.scg == null) return `<div class="vs-scg">${esc(c.scg_nota || "Sin precio de SCG")}${c.impresion ? ` (${esc(c.impresion)})` : ""}</div>`;
+  const donde = `${c.impresion}${c.exacta ? "" : " aprox."}`;
+  const scg = `<a href="${esc(c.scg_url)}" target="_blank" rel="noopener noreferrer">SCG NM ${usd(c.scg)}</a>${c.scg_agotado ? " (agotado)" : ""}`;
+  let veredicto = "";
+  if (c.porcentaje != null) {
+    veredicto = c.diferencia < -0.004 ? `<b class="ok">${-c.porcentaje}% menos (${usd(-c.diferencia)})</b>`
+      : c.diferencia > 0.004 ? `<b class="ojo">${c.porcentaje}% más (${usd(c.diferencia)})</b>` : "<b>mismo precio</b>";
+  }
+  return `<div class="vs-scg">${scg}, ${esc(donde)}${veredicto ? ` · Polar: ${veredicto}` : ""}</div>`;
+}
+function polarCopiaHtml(f, c) {
+  const det = [c.codigo, c.condicion_tienda && c.condicion_tienda !== c.condicion ? `${c.condicion_tienda} (nueva)` : c.condicion,
+    c.idioma && c.idioma !== "EN" ? c.idioma : "", ...(c.extras || [])].filter(Boolean).join(", ");
+  return `<li class="copia ${c.dentro ? "" : "fuera"}">
+    <div class="copia-info"><b>${esc(c.edicion)}</b> <span class="det">${esc(det)}, hay ${c.cantidad}</span>
+      ${!c.dentro && f.precio_max != null && c.precio != null ? `<span class="tope">${usd(c.precio - f.precio_max)} sobre tu tope</span>` : ""}</div>
+    <div class="copia-lado"><span class="precio">${c.precio == null ? brl(c.precio_brl) : usd(c.precio)}</span>${c.precio == null ? "" : `<span class="brl">${brl(c.precio_brl)}</span>`}</div>
+    ${vsScgHtml(c)}
+  </li>`;
+}
+function polarHtml(f) {
+  const p = f.polar;
+  if (!p) return "";
+  const titulo = p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">En Polar Jogos (Brasil)</a>` : "En Polar Jogos (Brasil)";
+  const partes = [];
+  if (p.estado === "pendiente") {
+    const min = p.posicion == null ? null : Math.max(1, p.posicion * p.pausa_min);
+    partes.push(`<p class="explica">${p.posicion === 0 ? "La estoy buscando en Polar Jogos ahora."
+      : min ? `En cola para Polar Jogos, en unos ${min} min. La tienda pide ${p.pausa_min} min entre consultas.` : "En cola para Polar Jogos."}</p>`);
+  } else if (p.estado === "error") {
+    partes.push(`<p class="explica mal">No se pudo revisar Polar Jogos: ${esc(p.error)}. Se reintenta solo.</p>`);
+  } else if (p.estado === "no_la_maneja") {
+    partes.push(`<p class="explica">Polar Jogos no tiene esta carta en su catálogo. <a href="${esc(p.busqueda)}" target="_blank" rel="noopener noreferrer">Buscarla en su sitio</a></p>`);
+  } else if (p.estado === "sin_stock") {
+    partes.push(`<p class="explica">Polar Jogos no tiene copias ahora.</p>`);
+  } else if (p.estado === "filtrada") {
+    partes.push(`<p class="explica">Polar Jogos tiene ${plural(p.otras, "copia", "copias")}, pero ninguna con tus ediciones o condiciones.</p>`);
+  } else {
+    const vista = p.copias.slice(0, 4), resto = p.copias.slice(4);
+    partes.push(`<ul class="copias">${vista.map(c => polarCopiaHtml(f, c)).join("")}</ul>`);
+    if (resto.length) partes.push(`<details class="mas-opciones"><summary>${ico("caret-down", true)}Ver ${plural(resto.length, "opción más cara", "opciones más caras")}</summary>
+      <ul class="copias">${resto.map(c => polarCopiaHtml(f, c)).join("")}</ul></details>`);
+    if (p.scg_minimo) partes.push(`<p class="nota-polar">El NM más barato en SCG, de cualquier edición: <a href="${esc(p.scg_minimo.url)}" target="_blank" rel="noopener noreferrer">${usd(p.scg_minimo.precio)}</a>${p.scg_minimo.agotado ? " (agotado)" : ""}.</p>`);
+  }
+  const notas = [];
+  if (p.tasa) notas.push(`Dólar PTAX del Banco Central de Brasil${p.fecha_tasa ? ` (${p.fecha_tasa})` : ""}: R$ ${Number(p.tasa).toFixed(4)}. Sin envío ni impuestos.`);
+  else if (p.copias && p.copias.length) notas.push("Todavía no tengo el tipo de cambio: precios en reales.");
+  if (p.revisado) notas.push(`Revisada ${hace(p.revisado, DATOS.ahora)}${p.error ? ", dato anterior" : ""}.`);
+  if (notas.length && p.estado !== "pendiente") partes.push(`<p class="nota-polar">${esc(notas.join(" "))}</p>`);
+  // siempre a la mano: abre la carta en Polar desde el navegador de quien la ve (sirve aunque la tienda bloquee al servidor)
+  partes.push(`<p><a class="btn chico" href="${esc(p.url || p.busqueda)}" target="_blank" rel="noopener noreferrer">Ver en Polar Jogos</a></p>`);
+  return `<div class="bloque"><h4>${titulo}</h4>${partes.join("")}</div>`;
+}
+function editorHtml(f) {
+  return `<form class="editor" data-editar="${f.id}">
+    <div class="dos">
+      <label>Cuántas quieres <input name="cantidad" type="number" min="1" max="99" value="${f.cantidad}" inputmode="numeric"></label>
+      <label>Precio máximo, USD <input name="precio_max" inputmode="decimal" value="${f.precio_max ?? ""}" placeholder="Sin tope"></label>
+    </div>
+    <label>Ediciones que aceptas <input name="ediciones" value="${esc(f.ediciones.join(", "))}" placeholder="Cualquiera"></label>
+    <fieldset><legend>Condiciones</legend><div class="condiciones">${DATOS.condiciones.map(x =>
+      `<label><input type="checkbox" name="condiciones" value="${x}" ${f.condiciones.includes(x) ? "checked" : ""}><span>${x}</span></label>`).join("")}</div></fieldset>
+    <div class="acciones"><button class="btn primario" type="submit">Guardar</button><button class="btn" type="button" data-cerrar>Cancelar</button></div>
+    <p class="resultado" role="status"></p>
+  </form>`;
+}
+function detalleHtml(f, d) {
+  const partes = [];
+  if (f.estado === "arriba_precio")
+    partes.push(`<p class="explica">La más barata cuesta <b>${usd(f.mas_barata)}</b>, ${usd(f.exceso)} más que tu tope de ${usd(f.precio_max)}. Igual la puedes pedir.</p>`);
+  if (f.estado === "sin_stock") partes.push(`<p class="explica">Ahora no hay copias en la tienda. Se vuelve a revisar cada ${d.intervalo_min} min.</p>`);
+  if (f.estado === "pendiente") partes.push(`<p class="explica">La estoy buscando en la tienda, tarda unos segundos.</p>`);
+  if (f.estado === "error") partes.push(`<p class="explica mal">${esc(f.error || "No se pudo revisar.")}</p>`);
+  partes.push(copiasHtml(f));
+  partes.push(polarHtml(f));
+  if (f.comparacion) partes.push(`<div class="bloque"><h4>Precio en otras tiendas</h4>${comparacionHtml(f.comparacion)}</div>`);
+  partes.push(EDITANDO === f.id ? editorHtml(f) : `<div class="carta-pie">
+    <button class="btn chico fantasma" type="button" data-abrir="${f.id}">${ico("pencil-simple", true)}Editar</button>
+    <button class="btn chico fantasma peligro" type="button" data-borrar="${f.id}" data-nombre="${esc(f.carta)}">${ico("trash", true)}Quitar de mi lista</button></div>`);
+  return partes.filter(Boolean).join("");
+}
+function cartaHtml(f, d) {
+  const abierta = ABIERTOS.has(f.id) || EDITANDO === f.id;
+  const [cls, txt] = ESTADO[f.estado] ? ESTADO[f.estado](f) : ["borde", f.estado];
+  const nPed = enPedido(f), nAv = avisosDe(f), grave = avisoGrave(f);
+  const chips = [`<span class="chip ${cls}">${txt}</span>`];
+  if (nPed) chips.push(`<span class="chip ok">${ico("shopping-cart", true)}En tu pedido: ${nPed}</span>`);
+  if (nAv) chips.push(`<span class="chip ${grave ? "mal" : "ojo"}">${ico("warning", true)}${plural(nAv, "aviso", "avisos")}</span>`);
+  if (f.opciones.some(c => c.nuevo)) chips.push(`<span class="chip nuevo">Nuevo</span>`);
+  if (datosViejos(f)) chips.push(`<span class="chip ojo">${ico("clock", true)}Dato anterior</span>`);
+  if (polarDisponible(f)) { const pc = f.polar.copias[0];
+    chips.push(`<span class="chip borde">Polar desde ${pc.precio == null ? brl(pc.precio_brl) : usd(pc.precio)}</span>`); }
+  const barata = f.opciones[0];
+  const img = ((f.opciones.length ? f.opciones : pedidasDe(f)).find(c => c.imagen) || {}).imagen;
+  const meta = filtrosTexto(f, d.juegos);
+  const lado = barata ? `${f.opciones.length > 1 ? `<span class="desde">desde</span>` : ""}<span class="precio ${barata.dentro ? "" : "apagado"}">${usd(barata.precio)}</span>${veredictoHtml(f.comparacion)}` : "";
+  return `<article class="carta ${grave ? "atencion-mal" : nAv ? "atencion" : ""}" data-carta="${f.id}">
+    <h3 class="carta-cab"><button type="button" data-toggle="${f.id}" aria-expanded="${abierta}" aria-controls="det-${f.id}">
+      ${miniHtml(img)}
+      <span class="texto"><span class="carta-titulo">${esc(f.carta)}</span>${meta ? `<span class="carta-meta">${esc(meta)}</span>` : ""}</span>
+      <span class="carta-lado">${lado}${ico("caret-down")}</span>
+      <span class="chips">${chips.join("")}</span>
+    </button></h3>
+    <div class="carta-detalle" id="det-${f.id}" ${abierta ? "" : "hidden"}>${abierta ? detalleHtml(f, d) : ""}</div>
+  </article>`;
+}
+function pintarFiltros(l) {
+  const cuantos = Object.fromEntries(Object.entries(FILTROS).map(([k, v]) => [k, l.filter(v.prueba).length]));
+  if (FILTRO !== "todas" && !cuantos[FILTRO]) FILTRO = "todas";
+  $("filtros").hidden = l.length < 5;
+  $("buscar-caja").hidden = l.length < 8;
+  $("chips-filtro").innerHTML = Object.entries(FILTROS).filter(([k]) => k === "todas" || cuantos[k]).map(([k, v]) =>
+    `<button type="button" data-filtro="${k}" aria-pressed="${FILTRO === k}">${v.nombre} ${cuantos[k]}</button>`).join("");
+}
+function pintarLista(d) {
+  const l = d.lista;
+  $("mi-lista").removeAttribute("aria-busy");
+  const disp = l.filter(f => f.opciones.length).length;
+  $("resumen-lista").textContent = l.length ? `${plural(l.length, "carta", "cartas")}, ${disp} con copias en la tienda.` : "Las cartas que buscas en 95 Game Center.";
+  $("n-lista").hidden = !l.length; $("n-lista").textContent = l.length;
+  document.querySelector(".acciones-lista").hidden = !l.length;
+  pintarFiltros(l);
+  if (!l.length) {
+    $("mi-lista").innerHTML = `<div class="vacio-grande">
+      <h3>Tu lista está vacía</h3>
+      <p>Agrega las cartas que buscas y te digo si 95 Game Center o Polar Jogos las tienen, a qué precio y cuánto cuestan en otras tiendas.</p>
+      <div class="acciones" style="justify-content:center">
+        <button class="btn primario" type="button" data-ir="abrir-alta">${ico("plus")}Agregar carta</button>
+        <button class="btn" type="button" data-ir="abrir-importar">${ico("upload-simple")}Importar lista</button>
+      </div></div>`;
+    return;
+  }
+  const q = norm(BUSQUEDA);
+  const filas = l.filter(f => FILTROS[FILTRO].prueba(f) && (!q || norm(f.carta).includes(q)))
+    .sort((a, b) => (avisosDe(b) > 0) - (avisosDe(a) > 0) || ORDEN[a.estado] - ORDEN[b.estado] || a.carta.localeCompare(b.carta));
+  $("mi-lista").innerHTML = filas.length ? filas.map(f => cartaHtml(f, d)).join("")
+    : `<div class="vacio-grande"><p>Ninguna carta coincide.</p><button class="btn" type="button" data-filtro="todas" data-limpiar>Ver todas</button></div>`;
+}
+
+// ---------- pedido del grupo ----------
+const claseAviso = (r) => r.agotada ? "agotada" : r.avisos.length ? "con-aviso" : "";
+function pintarGrupo(d) {
+  const p = d.pedido;
+  $("g-total").textContent = usd(p.total || 0);
+  $("g-resumen").textContent = `Total del grupo, ${plural(p.copias, "carta", "cartas")}`
+    + (p.conflictos ? `, ${plural(p.conflictos, "conflicto", "conflictos")}` : "")
+    + (p.avisos ? `, ${plural(p.avisos, "aviso", "avisos")}` : "");
+  $("n-grupo").hidden = !p.copias; $("n-grupo").textContent = p.copias;
+  $("admin-pedido").hidden = !d.yo.es_admin;
+  $("comprado").disabled = !p.copias;
+  if (!ABIERTAS_LISTO) { ABIERTAS.add(d.yo.id); ABIERTAS_LISTO = true; }
+  const renglon = (r) => `<div class="renglon ${claseAviso(r)}">
+      ${miniHtml(r.imagen)}
+      <span class="nombre">${esc(r.carta)}</span>
+      <span class="derecha"><b>${usd(r.precio)}</b><span>${r.cantidad > 1 ? `${r.cantidad} copias` : "1 copia"}</span></span>
+      <span class="det">${esc(edicionTexto(r))}, ${esc(detallesCopia(r))}</span>
+      ${r.avisos.length ? `<div class="avisos-copia">${r.avisos.map(a => `<p class="${a.tipo === "agotada" || a.tipo === "conflicto" ? "mal" : ""}">${ico("warning", true)}<span>${esc(a.texto)}</span></p>`).join("")}</div>` : ""}
+    </div>`;
+  const conCartas = p.personas.filter(x => x.cartas.length || x.id === d.yo.id);
+  $("grupo").innerHTML = conCartas.map(x => `
+    <details class="persona" data-persona="${x.id}" ${ABIERTAS.has(x.id) ? "open" : ""}>
+      <summary>${ico("caret-down")}<h3>${esc(x.nombre)}${x.id === d.yo.id ? " (tú)" : ""}</h3><span class="precio">${usd(x.subtotal)}</span>
+        <span class="conteo">${plural(x.copias, "carta", "cartas")}${x.conflictos ? `, <span style="color:var(--mal)">${plural(x.conflictos, "conflicto", "conflictos")}</span>` : ""}${x.avisos ? `, <span style="color:var(--ojo)">${plural(x.avisos, "aviso", "avisos")}</span>` : ""}</span></summary>
+      ${x.cartas.length ? x.cartas.map(renglon).join("") : `<p class="vacio">Todavía no agregas nada. Hazlo desde Mi lista con el botón Pedir de cada carta.</p>`}
+    </details>`).join("") || `<div class="vacio-grande"><p>El pedido está vacío.</p></div>`;
+  const compras = d.compras || [];
+  $("compras").hidden = !compras.length;
+  $("compras-lista").innerHTML = compras.map(c => `<li><b>${new Date(c.fecha * 1000).toLocaleDateString("es-MX", {day: "numeric", month: "short", year: "numeric"})}</b>:
+    ${usd(c.total)}, ${c.personas.map(g => `${esc(g.nombre)} (${g.cartas.reduce((s, x) => s + x.cantidad, 0)})`).join(", ")}</li>`).join("");
+}
+$("grupo").addEventListener("toggle", (ev) => {
+  const el = ev.target.closest("[data-persona]"); if (!el) return;
+  const id = Number(el.dataset.persona);
+  if (el.open) ABIERTAS.add(id); else ABIERTAS.delete(id);
+}, true);
+$("copiar-pedido").onclick = async () => {
+  const m = $("admin-msg"); m.className = "resultado";
+  try {
+    const {texto} = await api("pedido/texto");
+    $("pedido-texto").value = texto;
+    try { await navigator.clipboard.writeText(texto); $("pedido-texto").hidden = true; m.textContent = ""; avisar("Pedido copiado."); }
+    catch (e) { $("pedido-texto").hidden = false; $("pedido-texto").select(); m.textContent = "Cópialo de aquí abajo."; }
+  } catch (e) { m.className = "resultado mal"; m.textContent = e.message; }
+};
+$("comprado").onclick = async () => {
+  const p = DATOS.pedido, agotadas = p.personas.reduce((s, x) => s + x.cartas.filter(r => r.agotada).length, 0);
+  if (!confirm(`¿Marcar el pedido como comprado (${plural(p.copias, "carta", "cartas")}, ${usd(p.total)})?\n\n`
+    + "Se vacía el pedido y se quita de la lista de cada quien lo que compró."
+    + (agotadas ? `\n${plural(agotadas, "carta agotada no se cuenta", "cartas agotadas no se cuentan")} como comprada y se queda en su lista.` : ""))) return;
+  const m = $("admin-msg"); m.className = "resultado";
+  try {
+    const r = await api("pedido/comprado", {});
+    m.className = "resultado bien";
+    m.textContent = `Listo: ${plural(r.compra.copias, "carta comprada", "cartas compradas")} por ${usd(r.compra.total)}. Quedó en el historial.`;
+    $("pedido-texto").hidden = true;
+    cargar();
+  } catch (e) { m.className = "resultado mal"; m.textContent = e.message; }
+};
+
+// ---------- barra de "Tu pedido" ----------
+function pintarBarra() {
+  const mio = DATOS && DATOS.pedido.personas.find(x => x.id === DATOS.yo.id);
+  const visible = !!(MODO === "stock" && PESTANA === "lista" && mio && mio.copias > 0);
+  $("barra-pedido").hidden = !visible;
+  document.body.classList.toggle("con-barra", visible);
+  if (!visible) return;
+  $("barra-pedido-detalle").textContent = plural(mio.copias, "carta", "cartas") + (mio.avisos || mio.conflictos ? `, ${plural(mio.avisos + mio.conflictos, "aviso", "avisos")}` : "");
+  $("barra-pedido-total").textContent = usd(mio.subtotal);
+}
+$("ver-pedido").onclick = () => {
+  if (DATOS) { ABIERTAS.add(DATOS.yo.id); pintarGrupo(DATOS); }
+  pestana("grupo"); window.scrollTo({top: 0}); $("tab-grupo").focus({preventScroll: true});
+};
+
+// ---------- cabecera ----------
+function pintarPulso() {
+  if (MODO === "subastas") { pintarPulsoSubastas(); return; }
+  const g = DATOS.progreso;
+  $("punto").className = "punto" + (g.activo ? " vivo" : "");
+  $("barra").hidden = !g.activo;
+  if (g.activo) {
+    $("pulso").textContent = `Revisando ${Math.min(g.hechas + 1, g.total)} de ${g.total} en la tienda${g.actual ? ": " + g.actual : ""}`;
+    $("barra-i").style.width = `${Math.round(g.hechas / Math.max(1, g.total) * 100)}%`;
+  } else {
+    $("pulso").textContent = g.ultima_revision ? `95 Game Center revisada ${hace(g.ultima_revision, DATOS.ahora)}` : "95 Game Center todavía no se revisa";
+    $("pulso").title = `Se revisa cada ${DATOS.intervalo_min} min`;
+  }
+}
+function conexion(e) {
+  const caja = $("sin-conexion");
+  if (!e) { caja.hidden = true; return; }
+  caja.hidden = false;
+  $("sin-conexion-texto").textContent = e.status === 401 ? "Tu sesión terminó en este dispositivo. Vuelve a entrar con tu usuario."
+    : e.status === 404 ? e.message : `${e.message} Lo intento de nuevo en unos segundos.`;
+  $("reintentar").textContent = e.status === 401 ? "Entrar" : "Reintentar";
+  $("reintentar").dataset.entrar = e.status === 401 ? "1" : "";
+}
+$("reintentar").onclick = () => { if ($("reintentar").dataset.entrar) location.href = "/"; else { cargar(); if (MODO === "subastas") cargarSubastas(); } };
+
+let temporizador;
+async function cargar() {
+  clearTimeout(temporizador);
+  try {
+    const d = await api("estado");
+    DATOS = d;
+    conexion(null);
+    llenarControles(d); pintarCuenta(d.yo); pintarPulso();
+    // no redibujar la lista mientras alguien escribe en un editor
+    if (!document.querySelector(".editor:focus-within")) pintarLista(d);
+    pintarGrupo(d); pintarBarra();
+    temporizador = setTimeout(cargar, d.progreso.activo ? 3000 : 30000);
+  } catch (e) {
+    conexion(e);
+    $("punto").className = "punto mal";
+    $("pulso").textContent = "Sin conexión";
+    temporizador = setTimeout(cargar, 30000);
+  }
+}
+
+// ---------- agregar una ----------
+$("f-alta").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = ev.target, b = f.querySelector("button[type=submit]");
+  const datos = Object.fromEntries(new FormData(f).entries());
+  datos.condiciones = condicionesDe(f);
+  b.disabled = true; $("alta-msg").className = "resultado"; $("alta-msg").textContent = "Buscando la carta…";
+  try {
+    const r = await api("deseos", datos);
+    $("alta-msg").className = "resultado bien";
+    $("alta-msg").textContent = `Agregada: ${r.carta}. La busco en la tienda en unos segundos. Puedes agregar otra.`;
+    const juego = f.juego.value;
+    f.reset(); f.juego.value = juego; f.carta.focus();
+    ABIERTOS.add(r.id);
+    cargar();
+  } catch (e) { $("alta-msg").className = "resultado mal"; $("alta-msg").textContent = e.message; }
+  b.disabled = false;
+});
+function autocompletar(input, lista, soloMagic) {
+  let tecleo;
+  input.addEventListener("input", () => {
+    clearTimeout(tecleo);
+    const q = input.value.trim();
+    if (q.length < 2 || (soloMagic && soloMagic() !== "mtg")) { lista.innerHTML = ""; return; }
+    tecleo = setTimeout(async () => {
+      try { const d = await api("sugerencias?q=" + encodeURIComponent(q));
+        lista.innerHTML = d.nombres.map(n => `<option value="${esc(n)}">`).join(""); } catch (e) {}
+    }, 250);
+  });
+}
+autocompletar($("alta-carta"), $("sugeridas"), () => $("f-alta").juego.value);
+
+// ---------- acciones en las cartas ----------
+async function accion(boton, trabajo, mensaje) {
+  boton.disabled = true;
+  try { await trabajo(); if (mensaje) avisar(mensaje); }
+  catch (e) { avisar(e.message, true); boton.disabled = false; return; }
+  await cargar();
+}
+$("mi-lista").addEventListener("click", async (ev) => {
+  const t = (sel) => ev.target.closest(sel);
+  const toggle = t("[data-toggle]"), ir = t("[data-ir]"), filtro = t("[data-filtro]");
+  if (ir) { abrirPanel(ir.dataset.ir, true); return; }
+  if (filtro) { FILTRO = "todas"; BUSQUEDA = ""; $("buscar").value = ""; pintarLista(DATOS); return; }
+  if (toggle) {
+    const id = Number(toggle.dataset.toggle);
+    if (ABIERTOS.has(id)) { ABIERTOS.delete(id); if (EDITANDO === id) EDITANDO = null; } else ABIERTOS.add(id);
+    pintarLista(DATOS);
+    document.querySelector(`[data-toggle="${id}"]`).focus({preventScroll: true});
+    return;
+  }
+  const pedir = t("[data-pedir]"), mas = t("[data-mas]"), menos = t("[data-menos]"), actualizar = t("[data-actualizar]");
+  const quitar = t("[data-quitar-pedido]"), abrir = t("[data-abrir]"), borrar = t("[data-borrar]"), cerrar = t("[data-cerrar]");
+  if (pedir) return accion(pedir, () => api("pedido", {deseo: Number(pedir.dataset.pedir), sku: pedir.dataset.sku, cantidad: Number(pedir.dataset.cantidad)}),
+    Number(pedir.dataset.cantidad) > 1 ? `${pedir.dataset.cantidad} copias agregadas a tu pedido.` : "Agregada a tu pedido.");
+  if (mas) return accion(mas, () => api("pedido", {deseo: Number(mas.dataset.mas), sku: mas.dataset.sku, cantidad: Number(mas.dataset.cantidad) + 1}));
+  if (menos) return accion(menos, () => Number(menos.dataset.cantidad) > 1
+    ? api("pedido", {deseo: Number(menos.dataset.deseo), sku: menos.dataset.sku, cantidad: Number(menos.dataset.cantidad) - 1})
+    : api(`pedido/${menos.dataset.menos}/quitar`, {}), Number(menos.dataset.cantidad) > 1 ? "" : "Quitada de tu pedido.");
+  if (actualizar) return accion(actualizar, () => api("pedido", {deseo: Number(actualizar.dataset.deseo), sku: actualizar.dataset.sku,
+    cantidad: Number(actualizar.dataset.cantidad)}), "Pedido actualizado.");
+  if (quitar) return accion(quitar, () => api(`pedido/${quitar.dataset.quitarPedido}/quitar`, {}), "Quitada de tu pedido.");
+  if (abrir) {
+    EDITANDO = Number(abrir.dataset.abrir); pintarLista(DATOS);
+    const campo = document.querySelector(".editor input"); if (campo) campo.focus();
+    return;
+  }
+  if (cerrar) { EDITANDO = null; pintarLista(DATOS); return; }
+  if (borrar && confirm(`¿Quitar ${borrar.dataset.nombre} de tu lista?`))
+    return accion(borrar, () => api(`deseos/${borrar.dataset.borrar}/borrar`, {}), `${borrar.dataset.nombre} ya no está en tu lista.`);
+});
+$("mi-lista").addEventListener("submit", async (ev) => {
+  const f = ev.target.closest("[data-editar]"); if (!f) return;
+  ev.preventDefault();
+  const datos = Object.fromEntries(new FormData(f).entries());
+  datos.condiciones = condicionesDe(f);
+  try { await api(`deseos/${f.dataset.editar}`, datos); EDITANDO = null; avisar("Cambios guardados."); cargar(); }
+  catch (e) { f.querySelector(".resultado").textContent = e.message; f.querySelector(".resultado").className = "resultado mal"; }
+});
+$("chips-filtro").addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-filtro]"); if (!b) return;
+  FILTRO = b.dataset.filtro; pintarLista(DATOS);
+});
+$("buscar").addEventListener("input", () => { BUSQUEDA = $("buscar").value; pintarLista(DATOS); });
+
+// ---------- importar ----------
+async function revisarTexto(texto, juego) { return api("importar/previa", {texto, juego}); }
+function pintarPrevia() {
+  const ok = PREVIA.filter(l => !l.descartada && l.estado !== "no_reconocida");
+  const malas = PREVIA.filter(l => !l.descartada && l.estado === "no_reconocida");
+  const copias = ok.reduce((s, l) => s + l.cantidad, 0);
+  $("imp-resumen").innerHTML = `Entendí <b>${plural(ok.length, "carta", "cartas")}</b> (${plural(copias, "copia", "copias")})`
+    + (malas.length ? `. <b style="color:var(--mal)">${plural(malas.length, "línea no reconocida", "líneas no reconocidas")}</b>: corrígelas o descártalas.` : ".");
+  $("imp-previa").innerHTML = PREVIA.map((l, i) => {
+    const mal = l.estado === "no_reconocida";
+    return `<div class="previa-fila ${mal && !l.descartada ? "mal" : ""} ${l.descartada ? "descartada" : ""}">
+      <span class="n">${l.cantidad}</span>
+      <span><b>${esc(l.nombre)}</b>${l.edicion ? ` <span class="chip borde">${esc(l.edicion)}${l.coleccion ? " #" + esc(l.coleccion) : ""}</span>` : ""}
+        ${l.estado === "corregida" ? `<span class="nota" style="display:block">escribiste «${esc(l.original)}»</span>` : ""}
+        ${mal ? `<span class="nota" style="display:block">No la reconozco: «${esc(l.texto)}»</span>` : ""}</span>
+      <span class="acciones">${mal || l.descartada ? "" : `<span class="chip ok">${l.estado === "corregida" ? "Corregida" : "OK"}</span>`}
+        ${!mal ? `<button class="btn fantasma icono" type="button" data-quitar="${i}" aria-label="Quitar ${esc(l.nombre)}">${ico("x")}</button>` : ""}</span>
+      ${mal && !l.descartada ? `<span class="corregir"><input value="${esc(l.original)}" data-texto="${i}" aria-label="Nombre corregido">
+        <button class="btn chico" type="button" data-reintentar="${i}">Revisar</button>
+        <button class="btn chico fantasma" type="button" data-descartar="${i}">Descartar</button></span>` : ""}
+    </div>`;
+  }).join("");
+  $("imp-guardar").disabled = !ok.length && document.querySelector("#f-guardar [name=modo]:checked").value !== "reemplazar";
+}
+$("f-importar").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = ev.target, b = $("imp-revisar");
+  b.disabled = true; $("imp-msg").className = "resultado"; $("imp-msg").textContent = "Revisando nombres…";
+  try {
+    const d = await revisarTexto(f.texto.value, f.juego.value);
+    PREVIA = d.lineas;
+    $("imp-msg").textContent = d.ignoradas ? `Ignoré ${plural(d.ignoradas, "línea", "líneas")} de encabezados o comentarios.` : "";
+    f.hidden = true; $("f-guardar").hidden = false; $("guardar-msg").textContent = "";
+    pintarPrevia();
+  } catch (e) { $("imp-msg").className = "resultado mal"; $("imp-msg").textContent = e.message; }
+  b.disabled = false;
+});
+$("imp-previa").addEventListener("click", async (ev) => {
+  const t = ev.target.closest("button"); if (!t) return;
+  if (t.dataset.descartar) { PREVIA[t.dataset.descartar].descartada = true; pintarPrevia(); }
+  if (t.dataset.quitar) { PREVIA.splice(Number(t.dataset.quitar), 1); pintarPrevia(); }
+  if (t.dataset.reintentar) {
+    const i = Number(t.dataset.reintentar), l = PREVIA[i];
+    const nombre = document.querySelector(`[data-texto="${i}"]`).value.trim();
+    if (!nombre) return;
+    t.disabled = true;
+    try {
+      const d = await revisarTexto(`${l.cantidad} ${nombre}` + (l.edicion ? ` (${l.edicion}) ${l.coleccion}` : ""), $("f-importar").juego.value);
+      PREVIA[i] = {...d.lineas[0], numero: l.numero};
+    } catch (e) { avisar(e.message, true); }
+    pintarPrevia();
+  }
+});
+$("f-guardar").addEventListener("change", (ev) => { if (ev.target.name === "modo") pintarPrevia(); });
+$("imp-cancelar").onclick = () => { $("f-guardar").hidden = true; $("f-importar").hidden = false; PREVIA = []; };
+$("f-guardar").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = ev.target, modoImp = f.modo.value;
+  const pendientes = PREVIA.filter(l => !l.descartada && l.estado === "no_reconocida");
+  if (pendientes.length) { $("guardar-msg").className = "resultado mal"; $("guardar-msg").textContent = "Corrige o descarta las líneas marcadas en rojo."; return; }
+  const items = PREVIA.filter(l => !l.descartada).map(l => ({nombre: l.nombre, cantidad: l.cantidad, edicion: l.edicion}));
+  if (modoImp === "reemplazar" && !confirm("Esto borra tu lista actual y deja solo lo importado. ¿Seguro?")) return;
+  $("imp-guardar").disabled = true;
+  try {
+    const r = await api("importar/guardar", {items, modo: modoImp, juego: $("f-importar").juego.value,
+      condiciones: condicionesDe(f), precio_max: f.precio_max.value});
+    $("guardar-msg").className = "resultado bien";
+    $("guardar-msg").textContent = `Guardé ${plural(r.guardadas, "carta", "cartas")}.` + (r.a_revisar ? ` Busco ${r.a_revisar} en la tienda; el avance se ve arriba.` : "");
+    $("f-importar").texto.value = ""; PREVIA = [];
+    setTimeout(() => { $("f-guardar").hidden = true; $("f-importar").hidden = false; abrirPanel("abrir-importar", false); }, 2500);
+    cargar();
+  } catch (e) { $("guardar-msg").className = "resultado mal"; $("guardar-msg").textContent = e.message; }
+  $("imp-guardar").disabled = false;
+});
+
+// ---------- exportar ----------
+async function exportarLista() {
+  try {
+    const d = await api("exportar");
+    $("exp-texto").value = d.texto;
+    $("exp-msg").className = "resultado";
+    $("exp-msg").textContent = d.texto ? "" : "Nada de tu lista está disponible por ahora.";
+  } catch (e) { $("exp-msg").className = "resultado mal"; $("exp-msg").textContent = e.message; }
+}
+$("exp-actualizar").onclick = exportarLista;
+$("exp-copiar").onclick = async () => {
+  try { await navigator.clipboard.writeText($("exp-texto").value); }
+  catch (e) { $("exp-texto").select(); document.execCommand("copy"); }
+  avisar("Lista copiada.");
+};
+
+// ================= cuenta (usuario y contraseña) =================
+function pintarCuenta(yo) {
+  const inicial = (yo.nombre || "?").trim().charAt(0);
+  $("saludo").textContent = yo.nombre; $("inicial").textContent = inicial; $("cuenta-inicial").textContent = inicial;
+  $("cuenta-titulo").textContent = yo.nombre;
+  $("cuenta-sub").textContent = yo.usuario ? `Usuario: ${yo.usuario}` : "Todavía sin usuario";
+  $("cuenta-nota").innerHTML = yo.usuario
+    ? `Entras desde <b>${esc(location.host)}</b> con tu usuario y contraseña. Aquí puedes cambiarlos.`
+    : `Con tu usuario y contraseña entras desde <b>${esc(location.host)}</b> en cualquier dispositivo, y tu link queda como ${esc(location.host)}/<i>tu-usuario</i>.`;
+  $("cuenta-guardar").textContent = yo.usuario ? "Guardar cambios" : "Crear usuario";
+  $("salir").hidden = !yo.usuario;
+  let oculto = false;
+  try { oculto = sessionStorage.getItem("karton:sin-banner") === "1"; } catch (e) {}
+  $("banner-cuenta").hidden = !!yo.usuario || oculto;
+}
+function abrirCuenta() {
+  const f = $("f-cuenta");
+  if (DATOS && !f.usuario.value) f.usuario.value = DATOS.yo.usuario || "";
+  $("cuenta").showModal();
+}
+$("cuenta-btn").onclick = abrirCuenta;
+$("banner-cuenta-btn").onclick = abrirCuenta;
+$("banner-cuenta-no").onclick = () => {
+  try { sessionStorage.setItem("karton:sin-banner", "1"); } catch (e) {}
+  $("banner-cuenta").hidden = true;
+};
+$("cuenta-cerrar").onclick = () => $("cuenta").close();
+$("cuenta").addEventListener("click", (ev) => { if (ev.target === $("cuenta")) $("cuenta").close(); });
+$("f-cuenta").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = ev.target, m = $("cuenta-msg");
+  m.className = "resultado";
+  if (f.clave.value !== f.clave2.value) { m.textContent = "Las contraseñas no coinciden."; m.className = "resultado mal"; return; }
+  try {
+    const d = await api("cuenta", {usuario: f.usuario.value.trim(), clave: f.clave.value});
+    m.className = "resultado bien";
+    m.textContent = `Listo. Ya puedes entrar desde ${location.host}.`;
+    setTimeout(() => { location.href = d.ir; }, 1200);
+  } catch (e) { m.textContent = e.message; m.className = "resultado mal"; }
+});
+$("salir").addEventListener("click", async () => {
+  await fetch("/salir", {method: "POST"}).catch(() => {});
+  location.href = "/";
+});
+
+// ================= subastas de eBay =================
+let sbTemporizador;
+function reloj(fin, ahora) {
+  // la urgencia va en el texto, no solo en el color
+  const s = fin - ahora;
+  if (s <= 0) return ["borde", "terminó"];
+  if (s < 3600) return ["mal", `quedan ${Math.max(1, Math.round(s / 60))} min`];
+  if (s < 86400) return ["ojo", `quedan ${(s / 3600).toFixed(1)} h`];
+  return ["", `quedan ${Math.round(s / 86400)} días`];
+}
+function envioTexto(i) {
+  if (i.envio_conocido == null) return "";
+  if (!i.envio_conocido) return "envío no informado, el precio es solo el artículo";
+  if (!i.envio) return "envío gratis";
+  return `${usd(i.precio_base)} más ${usd(i.envio)} de envío`;
+}
+function vendedorTexto(i) {
+  if (!i.vendedor) return "";
+  const p = [i.vendedor];
+  if (i.resenas != null) p.push(`${Number(i.resenas).toLocaleString("es-MX")} reseñas`);
+  if (i.porcentaje != null) p.push(`${i.porcentaje}% positivas`);
+  return p.join(", ");
+}
+function filaSubasta(i, ahora) {
+  const chips = [];
+  if (i.termina) { const [c, t] = reloj(i.termina, ahora); chips.push(`<span class="chip ${c}">${ico("clock", true)}${t}</span>`); }
+  if (i.pujas != null) chips.push(`<span class="chip">${ico("gavel", true)}${plural(i.pujas, "puja", "pujas")}</span>`);
+  if (i.condicion) chips.push(`<span class="chip borde">${esc(i.condicion)}</span>`);
+  const det = [vendedorTexto(i), envioTexto(i)].filter(Boolean).join(". ");
+  const img = i.imagen ? `<img src="${esc(i.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="sinFoto(this)">` : ico("image");
+  return `<article class="subasta">
+    ${i.url ? `<a class="mini" href="${esc(i.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img}</a>` : `<span class="mini">${img}</span>`}
+    ${i.url ? `<a class="titulo" href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a>` : `<span class="titulo">${esc(i.titulo)}</span>`}
+    <span class="precio ${i.envio_conocido === false ? "apagado" : ""}">${i.precio == null ? "sin precio" : usd(i.precio)}</span>
+    ${chips.length ? `<span class="chips">${chips.join("")}</span>` : ""}
+    ${det ? `<p class="det">${esc(det)}</p>` : ""}
+  </article>`;
+}
+function metaAlerta(a, ahora) {
+  const t = [a.precio_max != null ? `Hasta ${usd(a.precio_max)} con envío` : "Sin precio máximo",
+             `aviso ${a.aviso_min} min antes del cierre`];
+  if (a.solo_usa) t.push("solo EE.UU.");
+  t.push(a.activo ? (a.ultima ? `revisada ${hace(a.ultima, ahora)}` : "buscando en eBay") : "en pausa");
+  return t.join(", ");
+}
+function pintarSubastas(d) {
+  $("sb-lista").removeAttribute("aria-busy");
+  $("sb-sin-ebay").hidden = d.ebay_listo;
+  const formAbierto = !$("sb-avisos").hidden;
+  if (!d.tema && !pintarSubastas.visto) $("sb-avisos").hidden = false;
+  pintarSubastas.visto = true;
+  $("sb-avisos-cerrar").hidden = !d.tema;
+  $("sb-avisos-linea").hidden = !d.tema || !$("sb-avisos").hidden;
+  $("sb-tema-texto").textContent = d.tema;
+  if (document.activeElement !== $("sb-tema") && !formAbierto) $("sb-tema").value = d.tema;
+  if (!$("sb-tema").value) $("sb-tema").value = d.tema || temaSugerido();
+  $("sb-cupo").textContent = `(${d.alertas.length} de ${d.maximo})`;
+  $("sb-intervalo").textContent = d.intervalo_min;
+  const activas = d.alertas.filter(a => a.activo).length;
+  $("sb-resumen").textContent = d.alertas.length
+    ? `${plural(activas, "alerta activa", "alertas activas")}, puedes tener hasta ${d.maximo}. eBay se revisa cada ${d.intervalo_min} min.`
+    : "Te aviso al teléfono cuando aparece una subasta, cuando alguien puja y antes de que cierre.";
+  const lleno = d.alertas.length >= d.maximo;
+  $("abrir-subasta").hidden = !d.alertas.length && $("panel-subasta").hidden;
+  $("abrir-subasta").disabled = lleno;
+  $("abrir-subasta").title = lleno ? `Ya tienes ${d.maximo} alertas. Borra una para crear otra.` : "";
+  $("sb-lista").innerHTML = d.alertas.length ? d.alertas.map(a => `
+    <article class="alerta ${a.activo ? "" : "pausada"}">
+      <div class="alerta-cab">
+        <h3>${esc(a.carta)}</h3>
+        <p class="meta">${esc(metaAlerta(a, d.ahora))}</p>
+        <div class="acciones">
+          <button class="btn chico" type="button" data-sb-activo="${a.id}" data-activo="${a.activo}">${ico(a.activo ? "pause" : "play", true)}${a.activo ? "Pausar" : "Reanudar"}</button>
+          <button class="btn chico fantasma peligro" type="button" data-sb-borrar="${a.id}" data-nombre="${esc(a.carta)}">${ico("trash", true)}Borrar</button>
+        </div>
+      </div>
+      ${a.error ? `<p class="error">${ico("warning")}<span>${esc(a.error)}</span></p>` : ""}
+      ${a.resultados.length ? a.resultados.map(i => filaSubasta(i, d.ahora)).join("")
+        : a.error && a.activo ? "" : `<p class="vacio">${a.activo && !a.ultima ? "Buscando en eBay, tarda unos segundos." : a.activo ? "Ninguna subasta cumple por ahora. Te aviso cuando aparezca." : "En pausa: no se busca hasta que la reanudes."}</p>`}
+    </article>`).join("")
+    : `<div class="vacio-grande"><h3>Todavía no tienes alertas</h3>
+        <p>Dime qué carta buscas y hasta cuánto pagarías con envío. Reviso eBay cada ${d.intervalo_min} minutos.</p>
+        <button class="btn primario" type="button" data-ir-subasta>${ico("plus")}Nueva alerta</button></div>`;
+}
+function pintarPulsoSubastas() {
+  $("barra").hidden = true;
+  if (!SB) { $("punto").className = "punto apagado"; $("pulso").textContent = "Cargando subastas…"; return; }
+  const activas = SB.alertas.filter(a => a.activo).length;
+  $("punto").className = "punto" + (activas ? "" : " apagado");
+  $("pulso").textContent = activas ? `${plural(activas, "alerta activa", "alertas activas")} en eBay` : "Sin alertas activas";
+  $("pulso").title = `eBay se revisa cada ${SB.intervalo_min} min`;
+}
+async function cargarSubastas() {
+  clearTimeout(sbTemporizador);
+  try {
+    SB = await api("subastas");
+    pintarSubastas(SB);
+    if (MODO === "subastas") { pintarPulsoSubastas(); conexion(null); }
+  } catch (e) {
+    if (MODO === "subastas") conexion(e);
+  }
+  sbTemporizador = setTimeout(cargarSubastas, MODO === "subastas" ? 30000 : 120000);
+}
+$("f-subasta").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = ev.target, b = f.querySelector("button[type=submit]");
+  const datos = Object.fromEntries(new FormData(f).entries());
+  datos.solo_usa = f.solo_usa.checked;
+  b.disabled = true; $("sb-alta-msg").className = "resultado"; $("sb-alta-msg").textContent = "Revisando el nombre de la carta…";
+  try {
+    const r = await api("subastas", datos);
+    $("sb-alta-msg").textContent = "";
+    avisar(`Alerta creada: ${r.carta}. La primera búsqueda tarda unos segundos.`);
+    f.reset(); abrirPanel("abrir-subasta", false);
+    cargarSubastas(); setTimeout(cargarSubastas, 12000);
+  } catch (e) { $("sb-alta-msg").className = "resultado mal"; $("sb-alta-msg").textContent = e.message; }
+  b.disabled = false;
+});
+autocompletar($("sb-carta"), $("sb-sugeridas"));
+$("sb-lista").addEventListener("click", async (ev) => {
+  if (ev.target.closest("[data-ir-subasta]")) { abrirPanel("abrir-subasta", true); return; }
+  const act = ev.target.closest("[data-sb-activo]"), bor = ev.target.closest("[data-sb-borrar]");
+  try {
+    if (act) {
+      act.disabled = true;
+      const activar = act.dataset.activo !== "true";
+      await api(`subastas/${act.dataset.sbActivo}/activo`, {activo: activar});
+      avisar(activar ? "Alerta reanudada." : "Alerta en pausa.");
+    }
+    if (bor && confirm(`¿Borrar la alerta de ${bor.dataset.nombre}?`)) {
+      bor.disabled = true; await api(`subastas/${bor.dataset.sbBorrar}/borrar`, {}); avisar("Alerta borrada.");
+    }
+  } catch (e) { avisar(e.message, true); }
+  if (act || bor) cargarSubastas();
+});
+// un tema largo y difícil de adivinar, para que nadie tenga que inventarlo
+function temaSugerido() {
+  let t = "";
+  try { t = sessionStorage.getItem("karton:tema") || ""; } catch (e) {}
+  if (!t) {
+    const nombre = norm(DATOS ? (DATOS.yo.usuario || DATOS.yo.nombre) : "").replace(/[^a-z0-9]+/g, "").slice(0, 12) || "amigo";
+    const azar = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => "abcdefghjkmnpqrstuvwxyz23456789"[b % 31]).join("");
+    t = `karton-${nombre}-${azar}`;
+    try { sessionStorage.setItem("karton:tema", t); } catch (e) {}
+  }
+  return t;
+}
+$("sb-copiar-tema").onclick = async () => {
+  const t = $("sb-tema").value.trim();
+  if (!t) return;
+  try { await navigator.clipboard.writeText(t); } catch (e) { $("sb-tema").select(); document.execCommand("copy"); }
+  avisar("Tema copiado. Pégalo en ntfy al suscribirte.");
+};
+function mostrarFormAvisos(si) {
+  $("sb-avisos").hidden = !si;
+  $("sb-avisos-linea").hidden = si || !(SB && SB.tema);
+  if (si) $("sb-tema").focus();
+}
+$("sb-cambiar-tema").onclick = () => mostrarFormAvisos(true);
+$("sb-avisos-cerrar").onclick = () => mostrarFormAvisos(false);
+$("f-avisos").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const m = $("sb-avisos-msg"); m.className = "resultado";
+  try {
+    const r = await api("avisos", {tema: $("sb-tema").value});
+    m.textContent = "";
+    avisar(r.tema ? "Tema guardado. Prueba que el aviso te llegue." : "Avisos desactivados.");
+    if (SB) SB.tema = r.tema;
+    if (r.tema) mostrarFormAvisos(false);
+    cargarSubastas();
+  } catch (e) { m.className = "resultado mal"; m.textContent = e.message; }
+});
+async function probarAviso() {
+  try { await api("avisos/probar", {}); avisar("Enviado. Si no te llega en unos segundos, revisa que el tema sea idéntico en la app."); }
+  catch (e) { avisar(e.message, true); }
+}
+$("sb-probar").onclick = probarAviso;
+$("sb-probar-2").onclick = probarAviso;
+
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { cargar(); if (MODO === "subastas") cargarSubastas(); } });
+modo("stock");                                   // siempre abre en Stock USA
+try { if (sessionStorage.getItem("pestana") === "grupo") pestana("grupo"); } catch (e) {}
+cargar();
+</script>
+</body>
+</html>

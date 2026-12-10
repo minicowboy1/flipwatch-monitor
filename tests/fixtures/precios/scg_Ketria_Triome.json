@@ -1,0 +1,6264 @@
+{
+ "capturado": "2026-09-25T20:14:48Z",
+ "consulta": "\"Ketria Triome\"",
+ "paginas": [
+  {
+   "data": {
+    "site": {
+     "search": {
+      "searchProducts": {
+       "products": {
+        "pageInfo": {
+         "hasNextPage": false,
+         "endCursor": "WzQ5Ljc4MDY5Nyw1MTYxOTZd"
+        },
+        "edges": [
+         {
+          "node": {
+           "entityId": 502760,
+           "sku": "SGL-MTG-IKO2-310-ENN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ENN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENN1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 12
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 22.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENN2",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 1
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.55
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 15.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516177,
+           "sku": "SGL-MTG-IKO2-310-DEN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-DEN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-den/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "German"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-DEN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-DEN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-DEN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516183,
+           "sku": "SGL-MTG-IKO2-310-FRN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-FRN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-frn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "French"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-FRN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-FRN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-FRN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516189,
+           "sku": "SGL-MTG-IKO2-310-JAN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-JAN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-jan/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Japanese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-JAN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.05
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-JAN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.39
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-JAN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.85
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516178,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-DEN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-DEN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-den/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "German"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-DEN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-DEN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-DEN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516188,
+           "sku": "SGL-MTG-IKO-250-JAN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-JAN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-jan/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Japanese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.45
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.05
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.39
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516195,
+           "sku": "SGL-MTG-IKO2-310-PTN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-PTN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-ptn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Portuguese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-PTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-PTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-PTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516184,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-FRN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-FRN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-frn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "French"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-FRN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-FRN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-FRN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516198,
+           "sku": "SGL-MTG-IKO2-310-RUN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-RUN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-run/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Russian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-RUN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.09
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-RUN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-RUN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516204,
+           "sku": "SGL-MTG-IKO2-310-ZTN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ZTN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-ztn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Traditional"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516205,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ZTN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ZTN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-ztn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Traditional"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 502755,
+           "sku": "SGL-MTG-IKO-250-ENN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ENN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENN1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 12
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 22.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.55
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 15.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503273,
+           "sku": "SGL-MTG-IKO2-310-ENF",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ENF]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENF1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 1
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 49.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 39.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 29.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 506396,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ENF",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ENF]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENF1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 1
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 24.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 14.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516182,
+           "sku": "SGL-MTG-IKO-250-FRN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-FRN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-frn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "French"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-FRN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-FRN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-FRN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516197,
+           "sku": "SGL-MTG-IKO-250-RUN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-RUN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-run/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Russian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-RUN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-RUN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 12.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-RUN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.85
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516201,
+           "sku": "SGL-MTG-IKO2-310-ZSN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ZSN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-zsn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Simplified"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZSN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZSN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ZSN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516203,
+           "sku": "SGL-MTG-IKO-250-ZTN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ZTN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-ztn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Traditional"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503069,
+           "sku": "SGL-MTG-IKO-250-ENF",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ENF]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENF1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 3
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 24.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 14.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503396,
+           "sku": "SGL-MTG-PRM-PRE_IKO_250-ENF",
+           "name": "Ketria Triome [SGL-MTG-PRM-PRE_IKO_250-ENF]",
+           "path": "/ketria-triome-sgl-mtg-prm-pre_iko_250-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250s"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "091cf2b6-bd04-40f9-895d-af4dc486fbd9"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PRE_IKO_250-ENF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 24.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PRE_IKO_250-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PRE_IKO_250-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 14.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516181,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ESN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ESN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-esn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Spanish"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ESN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ESN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ESN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516186,
+           "sku": "SGL-MTG-IKO2-310-ITN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ITN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-itn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Italian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ITN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ITN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ITN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516187,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ITN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ITN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-itn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Italian"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ITN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ITN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ITN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516190,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-JAN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-JAN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-jan/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Japanese"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-JAN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-JAN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.69
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-JAN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.95
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516192,
+           "sku": "SGL-MTG-IKO2-310-KON",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-KON]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-kon/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Korean"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-KON3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.09
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-KON1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-KON2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516199,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-RUN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-RUN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-run/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Russian"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-RUN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.09
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-RUN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 13.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-RUN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516200,
+           "sku": "SGL-MTG-IKO-250-ZSN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ZSN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-zsn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Simplified"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZSN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZSN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ZSN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516202,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ZSN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ZSN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-zsn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Chinese - Simplified"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZSN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZSN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ZSN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 573599,
+           "sku": "SGL-MTG-IKO-250-JAF",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-JAF]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-jaf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths (Foil)"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Japanese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 24.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-JAF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 14.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 595090,
+           "sku": "SGL-MTG-PWSB-IKO_250-ENN",
+           "name": "Ketria Triome [SGL-MTG-PWSB-IKO_250-ENN]",
+           "path": "/ketria-triome-sgl-mtg-pwsb-iko_250-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "e5b1b1dc-523c-4fce-baea-6f13971cc03b"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Mystery Booster / The List"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PWSB-IKO_250-ENN1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 3
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PWSB-IKO_250-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 16.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PWSB-IKO_250-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 13.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 504869,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-ENN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-ENN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 22.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 19.55
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 15.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516176,
+           "sku": "SGL-MTG-IKO-250-DEN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-DEN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-den/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "German"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-DEN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-DEN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-DEN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516179,
+           "sku": "SGL-MTG-IKO-250-ESN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ESN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-esn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Spanish"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ESN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ESN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ESN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516180,
+           "sku": "SGL-MTG-IKO2-310-ESN",
+           "name": "Ketria Triome [SGL-MTG-IKO2-310-ESN]",
+           "path": "/ketria-triome-sgl-mtg-iko2-310-esn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths - Variants"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Spanish"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "310"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f5b5b9bb-ee9f-4a52-bd74-fd2759c8e3d3"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ESN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ESN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO2-310-ESN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516185,
+           "sku": "SGL-MTG-IKO-250-ITN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-ITN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-itn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Italian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ITN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ITN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-ITN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516191,
+           "sku": "SGL-MTG-IKO-250-KON",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-KON]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-kon/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Korean"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-KON3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-KON1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 12.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-KON2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.85
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516193,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-KON",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-KON]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-kon/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Korean"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-KON3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.09
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-KON1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 13.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-KON2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 11.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516194,
+           "sku": "SGL-MTG-IKO-250-PTN",
+           "name": "Ketria Triome [SGL-MTG-IKO-250-PTN]",
+           "path": "/ketria-triome-sgl-mtg-iko-250-ptn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Ikoria: Lair of Behemoths"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Portuguese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "a249b1f4-2b22-4b67-a207-e0c4ae95d2e1"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-PTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 6.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-PTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-IKO-250-PTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 8.65
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 516196,
+           "sku": "SGL-MTG-PRM-PP_IKO_250-PTN",
+           "name": "Ketria Triome [SGL-MTG-PRM-PP_IKO_250-PTN]",
+           "path": "/ketria-triome-sgl-mtg-prm-pp_iko_250-ptn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Ketria Triome"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo: Planeswalker Stamped"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Portuguese"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "d40ef5f6-9221-4b7d-8566-58ad43e77f02"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "250p"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-PTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 7.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-PTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 10.79
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-PP_IKO_250-PTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 9.19
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ ]
+}

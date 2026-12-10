@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>KartonBarato</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%222%22%20y%3D%226%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%224%22%20fill%3D%22%23F2C744%22%20transform%3D%22rotate%28-8%2013%2017%29%22/%3E%3Crect%20x%3D%228%22%20y%3D%224%22%20width%3D%2222%22%20height%3D%2222%22%20rx%3D%224%22%20fill%3D%22none%22%20stroke%3D%22%2317201C%22%20stroke-width%3D%222.5%22/%3E%3Ccircle%20cx%3D%2219%22%20cy%3D%2215%22%20r%3D%224.5%22%20fill%3D%22none%22%20stroke%3D%22%2317201C%22%20stroke-width%3D%222.5%22/%3E%3C/svg%3E">
+<style>
+  /* Tipografías servidas por el propio sitio (licencia OFL, ver static/fuentes) */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400 600;font-display:swap;src:url(/_fuentes/ibm-plex-sans-latin.woff2) format("woff2")}
+  @font-face{font-family:"Zilla Slab";font-style:normal;font-weight:600;font-display:swap;src:url(/_fuentes/zilla-slab-600-latin.woff2) format("woff2")}
+  @font-face{font-family:"Zilla Slab";font-style:normal;font-weight:700;font-display:swap;src:url(/_fuentes/zilla-slab-700-latin.woff2) format("woff2")}
+  :root{
+    --papel:#ECEAE1; --hoja:#F8F7F2; --papel-hondo:#E1DED3; --tinta:#17211E; --tinta-suave:#50574F;
+    --linea:#D2CEC1; --linea-fuerte:#17211E; --etiqueta:#F2C744; --tinta-etiqueta:#17211E;
+    --senal:#1F6B4A; --senal-fondo:#DCEBE2; --aviso:#B23A2E; --aviso-fondo:#F6DEDA;
+    --ambar:#8A5300; --ambar-fondo:#F7E7C6; --campo:#FFFFFF; --sombra:0 1px 0 rgba(23,33,30,.06),0 6px 18px -10px rgba(23,33,30,.25);
+    --radio:10px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --papel:#101614; --hoja:#18201D; --papel-hondo:#222B28; --tinta:#ECEAE1; --tinta-suave:#A5ADA7;
+      --linea:#2E3834; --linea-fuerte:#ECEAE1; --etiqueta:#F2C744; --tinta-etiqueta:#17211E;
+      --senal:#5CC093; --senal-fondo:#173127; --aviso:#EE7C6F; --aviso-fondo:#3A1F1B;
+      --ambar:#EDB65A; --ambar-fondo:#3A2C12; --campo:#0E1412; --sombra:0 1px 0 rgba(0,0,0,.4),0 8px 22px -12px rgba(0,0,0,.8);
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);
+    font:15px/1.5 "IBM Plex Sans",-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  .hoja{max-width:1240px;margin:0 auto;padding:0 20px}
+  h1,h2,h3,.precio,.marca,.cifra b{font-family:"Zilla Slab",Georgia,serif}
+  a{color:inherit}
+  code{font-size:.92em;background:var(--papel-hondo);padding:1px 5px;border-radius:4px}
+
+  /* ---------- cabecera ---------- */
+  .cabecera{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--papel) 88%,transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+  .barra{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;min-height:68px;padding-top:10px;padding-bottom:10px}
+  .marca{display:flex;align-items:center;gap:10px;font-size:26px;font-weight:700;letter-spacing:-.01em;margin:0}
+  .marca svg{flex:none}
+  .pulso{display:flex;align-items:center;gap:8px;color:var(--tinta-suave);font-size:14px;margin:0;flex:1 1 260px;min-width:0}
+  .punto{width:9px;height:9px;border-radius:50%;background:var(--senal);flex:none;box-shadow:0 0 0 3px var(--senal-fondo)}
+  .punto.mal{background:var(--aviso);box-shadow:0 0 0 3px var(--aviso-fondo)}
+  .punto.vivo{animation:latido 2.4s ease-in-out infinite}
+  @keyframes latido{50%{box-shadow:0 0 0 6px transparent}}
+
+  /* ---------- botones ---------- */
+  button{font:inherit;font-weight:600;color:var(--tinta);background:var(--hoja);
+    border:1.5px solid var(--linea-fuerte);border-radius:8px;padding:9px 16px;cursor:pointer;min-height:40px;
+    transition:background .15s,border-color .15s,color .15s}
+  button:hover{background:var(--etiqueta);color:var(--tinta-etiqueta);border-color:var(--tinta-etiqueta)}
+  button:disabled{opacity:.5;cursor:progress}
+  button.primario{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+  button.primario:hover{background:var(--etiqueta);color:var(--tinta-etiqueta);border-color:var(--etiqueta)}
+  button.suave{border:1px solid var(--linea);font-weight:500;padding:6px 12px;font-size:14px;min-height:36px}
+  button.suave:hover{border-color:var(--tinta-suave);background:var(--papel-hondo);color:var(--tinta)}
+  button.peligro:hover{background:var(--aviso);color:#fff;border-color:var(--aviso)}
+  button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--senal);outline-offset:2px}
+  .acciones{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+  /* ---------- cifras ---------- */
+  .cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 6px}
+  .cifra{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--radio);padding:12px 16px}
+  .cifra span{display:block;font-size:13px;color:var(--tinta-suave)}
+  .cifra b{display:block;font-size:26px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
+  .cifra small{font-size:14px;color:var(--tinta-suave);font-family:"IBM Plex Sans",sans-serif;font-weight:400}
+
+  /* ---------- rejilla principal ---------- */
+  .rejilla{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:28px;align-items:start;padding-bottom:80px}
+  .lateral{position:sticky;top:88px;max-height:calc(100vh - 100px);overflow:auto;padding-bottom:12px;scrollbar-width:thin}
+  .lateral>h2{margin-top:26px}
+  h2{font-size:20px;font-weight:600;margin:0}
+  .herramientas{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:22px 0 12px}
+  .segmentos{display:inline-flex;border:1px solid var(--linea);border-radius:8px;padding:2px;background:var(--hoja)}
+  .segmentos button{border:0;min-height:32px;padding:4px 12px;font-weight:500;font-size:14px;border-radius:6px;background:none;display:inline-flex;gap:6px;align-items:center}
+  .segmentos button[aria-pressed="true"]{background:var(--tinta);color:var(--papel)}
+  .segmentos button:not([aria-pressed="true"]):hover{background:var(--papel-hondo);color:var(--tinta)}
+
+  /* ---------- tarjetas plegables (alta y ajustes) ---------- */
+  .tarjeta{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--radio);margin:0 0 16px;box-shadow:var(--sombra)}
+  .tarjeta>summary{list-style:none;cursor:pointer;font-weight:600;padding:14px 18px;display:flex;align-items:center;gap:10px;border-radius:var(--radio)}
+  .tarjeta>summary::-webkit-details-marker{display:none}
+  .tarjeta>summary:hover{background:var(--papel-hondo)}
+  .tarjeta>summary .mas{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--etiqueta);color:var(--tinta-etiqueta);font-size:18px;line-height:1;transition:transform .2s}
+  .tarjeta[open]>summary .mas{transform:rotate(45deg)}
+  .tarjeta>summary .flecha{margin-left:auto;transition:transform .2s;color:var(--tinta-suave)}
+  .tarjeta[open]>summary .flecha{transform:rotate(90deg)}
+  .tarjeta>form,.tarjeta>.cuerpo{padding:0 18px 18px}
+
+  form{display:grid;gap:14px}
+  label{display:grid;gap:5px;font-size:14px;color:var(--tinta-suave)}
+  input,select{font:inherit;color:var(--tinta);background:var(--campo);border:1px solid var(--linea);
+    border-radius:8px;padding:9px 11px;width:100%;min-height:42px}
+  input:hover,select:hover{border-color:var(--tinta-suave)}
+  textarea{font:13px/1.45 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--tinta);background:var(--campo);
+    border:1px solid var(--linea);border-radius:8px;padding:9px 11px;width:100%;min-height:170px;resize:vertical}
+  .caja-tienda:not([hidden]){display:grid;gap:10px}
+  input[type=checkbox]{width:18px;height:18px;min-height:0;accent-color:var(--senal)}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .resultado{font-size:14px;margin:0;color:var(--tinta-suave)}
+  .paso{display:grid;grid-template-columns:20px 1fr;gap:8px;padding:4px 0;font-size:14px}
+  .paso .ok{color:var(--senal);font-weight:700} .paso .no{color:var(--aviso);font-weight:700}
+  .linea-check{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--tinta)}
+  .linea-check label{display:inline;color:var(--tinta)}
+  .conteo{color:var(--tinta-suave);font-size:14px;margin:0}
+
+  /* ---------- guía ---------- */
+  .guia{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--radio);padding:16px 20px;margin:22px 0 0;box-shadow:var(--sombra)}
+  .guia h2{font-size:18px;margin-bottom:8px}
+  .guia ol{margin:0;padding:0;list-style:none;counter-reset:paso;display:grid;gap:8px}
+  .guia li{counter-increment:paso;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+  .guia li::before{content:counter(paso);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;
+    background:var(--etiqueta);color:var(--tinta-etiqueta);font:600 14px "Zilla Slab",Georgia,serif}
+
+  /* ---------- grupos de monitor ---------- */
+  .grupo{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--radio);margin:0 0 16px;box-shadow:var(--sombra);overflow:hidden}
+  .grupo-cab{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;padding:14px 16px 14px 10px}
+  .plegado .grupo-cab{border-bottom:0}
+  .plegar{border:0;background:none;width:34px;height:34px;min-height:0;padding:0;display:grid;place-items:center;color:var(--tinta-suave);border-radius:8px}
+  .plegar svg{transition:transform .2s}
+  .plegar[aria-expanded="false"] svg{transform:rotate(-90deg)}
+  .plegar:hover{background:var(--papel-hondo);color:var(--tinta)}
+  .grupo-cab h3{font-size:21px;margin:0;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+  .grupo.apagado .grupo-cab h3,.grupo.apagado .resultados{opacity:.55}
+  .error{display:flex;gap:8px;align-items:flex-start;margin:0 16px 12px;padding:9px 12px;border-radius:8px;
+    background:var(--aviso-fondo);color:var(--aviso);font-size:14px}
+  .error svg{flex:none;margin-top:2px}
+
+  /* interruptor encendido/apagado */
+  .interruptor{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--linea);font-weight:500;font-size:14px;padding:6px 12px 6px 8px;min-height:36px}
+  .interruptor .riel{width:32px;height:18px;border-radius:9px;background:var(--linea);position:relative;transition:background .15s}
+  .interruptor .riel::after{content:"";position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:var(--hoja);transition:transform .15s;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+  .interruptor[aria-pressed="true"] .riel{background:var(--senal)}
+  .interruptor[aria-pressed="true"] .riel::after{transform:translateX(14px)}
+  .interruptor:hover{background:var(--papel-hondo);color:var(--tinta);border-color:var(--tinta-suave)}
+
+  /* ---------- resultados: lista ---------- */
+  .resultados{border-top:1px solid var(--linea)}
+  .agotados>summary{cursor:pointer;padding:10px 16px;font-size:13px;color:var(--tinta-suave);border-top:1px solid var(--linea)}
+  .agotados .resultados{opacity:.6}
+  .fila{display:grid;grid-template-columns:72px minmax(0,1fr) 96px auto auto;
+    grid-template-areas:"foto nombre linea precio olvidar";gap:6px 16px;align-items:center;
+    padding:12px 16px;border-bottom:1px solid var(--linea)}
+  .fila:last-child{border-bottom:0}
+  .fila:hover{background:color-mix(in srgb,var(--papel-hondo) 45%,transparent)}
+  .foto{grid-area:foto;width:72px;height:72px;padding:0;border:1px solid var(--linea);border-radius:8px;overflow:hidden;
+    background:var(--papel-hondo);display:grid;place-items:center;min-height:0;position:relative;color:var(--tinta-suave)}
+  button.foto{cursor:zoom-in}
+  button.foto:hover{border-color:var(--tinta);background:var(--papel-hondo)}
+  .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .foto .mas-fotos{position:absolute;right:4px;bottom:4px;background:rgba(16,22,20,.78);color:#fff;font-size:11px;font-weight:600;
+    padding:1px 6px;border-radius:10px;line-height:1.5}
+  .nombre{grid-area:nombre;min-width:0}
+  .nombre>a{color:var(--tinta);text-decoration:none;font-weight:500;line-height:1.35;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .nombre>a:hover{text-decoration:underline;text-underline-offset:3px}
+  .chips{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0 2px}
+  .chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:500;line-height:1;padding:4px 8px;border-radius:20px;
+    background:var(--papel-hondo);color:var(--tinta);white-space:nowrap}
+  .chip.urgente{background:var(--aviso-fondo);color:var(--aviso);font-weight:600}
+  .chip.pronto{background:var(--ambar-fondo);color:var(--ambar);font-weight:600}
+  .chip.fin{background:none;border:1px solid var(--linea);color:var(--tinta-suave)}
+  .sub{color:var(--tinta-suave);font-size:13px;line-height:1.45;overflow-wrap:anywhere}
+  .precio{grid-area:precio;font-size:19px;font-weight:600;text-align:right;font-variant-numeric:tabular-nums;
+    justify-self:end;padding:3px 10px;background:var(--etiqueta);color:var(--tinta-etiqueta);border-radius:6px;white-space:nowrap;
+    position:relative}
+  .precio.vacio{background:none;color:var(--tinta-suave);font-weight:400;font-size:15px}
+  /* rayado: el envío no está incluido en esta cifra */
+  .precio.parcial{background:repeating-linear-gradient(135deg,var(--etiqueta),var(--etiqueta) 6px,#E4DCC0 6px,#E4DCC0 9px)}
+  .linea{grid-area:linea;display:block;width:96px;height:28px;overflow:visible}
+  .linea path{fill:none;stroke:var(--tinta-suave);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+  .linea circle.baja{fill:var(--senal)} .linea circle.sube{fill:var(--aviso)}
+  .olvidar{grid-area:olvidar;border:1px solid transparent;background:none;color:var(--tinta-suave);width:36px;height:36px;min-height:0;padding:0;
+    display:grid;place-items:center;border-radius:8px}
+  .olvidar:hover{background:var(--aviso-fondo);color:var(--aviso);border-color:transparent}
+
+  /* ---------- resultados: fotos ---------- */
+  .resultados.fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;padding:16px}
+  .fotos .fila{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"foto foto" "nombre nombre" "precio olvidar";
+    padding:0 0 10px;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;align-items:start;background:var(--hoja);gap:8px}
+  .fotos .fila:last-child{border-bottom:1px solid var(--linea)}
+  .fotos .foto{width:100%;height:auto;aspect-ratio:1;border:0;border-bottom:1px solid var(--linea);border-radius:0}
+  .fotos .foto img{object-fit:contain;background:var(--papel-hondo)}
+  .fotos .nombre,.fotos .precio{margin:0 12px}
+  .fotos .precio{justify-self:start;align-self:center}
+  .fotos .olvidar{margin-right:8px}
+  .fotos .linea{display:none}
+
+  .vacio-mensaje{color:var(--tinta-suave);padding:18px 16px;margin:0;text-align:center}
+  .tablero-vacio{background:var(--hoja);border:1.5px dashed var(--linea);border-radius:var(--radio);padding:36px 20px;text-align:center;color:var(--tinta-suave)}
+  .tablero-vacio strong{display:block;color:var(--tinta);font:600 20px "Zilla Slab",Georgia,serif;margin-bottom:4px}
+
+  /* ---------- amigos ---------- */
+  .boton-enlace{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:8px;font-weight:600;text-decoration:none;
+    background:var(--tinta);color:var(--papel);border:1.5px solid var(--tinta)}
+  .boton-enlace:hover{background:var(--etiqueta);color:var(--tinta-etiqueta);border-color:var(--etiqueta)}
+  .amigos-lista{display:grid;gap:8px;margin-top:14px}
+  .amigo{border:1px solid var(--linea);border-radius:8px;padding:10px 12px;background:var(--campo)}
+  .amigo.inactivo{opacity:.6}
+  .amigo b{font-weight:600}
+  .amigo .acciones{margin-top:8px;gap:6px}
+  .amigo .acciones button{min-height:34px;padding:4px 10px;font-size:13px}
+
+  /* ---------- alertas ---------- */
+  .alertas-lista{background:var(--hoja);border:1px solid var(--linea);border-radius:var(--radio);margin:12px 0 16px;box-shadow:var(--sombra)}
+  .alerta{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 14px;border-bottom:1px solid var(--linea);align-items:start}
+  .alerta:last-child{border-bottom:0}
+  .alerta .foto{grid-area:auto;width:44px;height:44px;border-radius:6px}
+  .alerta a{color:var(--tinta);text-decoration:none;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .alerta a:hover{text-decoration:underline}
+  .alerta .tipo{display:flex;gap:6px;align-items:center;justify-content:space-between;font-size:12px;font-weight:600;margin-bottom:2px}
+  .alerta .tipo span:last-child{font-weight:400;color:var(--tinta-suave);white-space:nowrap}
+  .alerta .monto{font:600 15px "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums;margin-top:3px}
+  .t-restock,.t-best_price,.t-price_drop{color:var(--senal)}
+  .t-ending_soon,.t-back_out{color:var(--aviso)}
+  .t-bid_up{color:var(--ambar)}
+
+  /* ---------- visor de fotos ---------- */
+  dialog#visor{border:0;padding:0;background:transparent;max-width:min(94vw,980px);width:100%;color:#fff}
+  dialog#visor::backdrop{background:rgba(8,12,11,.86);backdrop-filter:blur(3px)}
+  .visor-marco{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;max-height:92vh}
+  .visor-cab{display:flex;gap:12px;align-items:center;justify-content:space-between}
+  .visor-cab p{margin:0;font-size:15px;font-weight:500;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .visor-foto{position:relative;display:grid;place-items:center;min-height:0;background:#1b2220;border-radius:12px;overflow:hidden}
+  .visor-foto img{max-width:100%;max-height:74vh;object-fit:contain;display:block}
+  .visor-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;padding:0;
+    background:rgba(255,255,255,.92);color:#17211E;border:0;display:grid;place-items:center}
+  .visor-nav:hover{background:var(--etiqueta);color:#17211E}
+  .visor-nav.ant{left:12px} .visor-nav.sig{right:12px}
+  .visor-pie{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+  .miniaturas{display:flex;gap:6px;overflow-x:auto;padding:2px}
+  .miniaturas button{width:54px;height:54px;padding:0;border-radius:6px;overflow:hidden;border:2px solid transparent;background:#1b2220;min-height:0;flex:none;opacity:.6}
+  .miniaturas button[aria-current="true"]{border-color:var(--etiqueta);opacity:1}
+  .miniaturas button:hover{opacity:1;background:#1b2220}
+  .miniaturas img{width:100%;height:100%;object-fit:cover;display:block}
+  .visor-cab button{background:rgba(255,255,255,.12);color:#fff;border:0}
+  .visor-cab button:hover{background:rgba(255,255,255,.25);color:#fff}
+  .visor-pie a{color:#fff;font-weight:600;background:rgba(255,255,255,.12);padding:9px 14px;border-radius:8px;text-decoration:none;white-space:nowrap}
+  .visor-pie a:hover{background:var(--etiqueta);color:#17211E}
+
+  @media (max-width:1040px){
+    .rejilla{grid-template-columns:minmax(0,1fr)}
+    .lateral{position:static;max-height:none;overflow:visible}
+  }
+  @media (max-width:700px){
+    .hoja{padding:0 16px}
+    .cifras{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .cifra b{font-size:22px}
+    .barra{min-height:0}
+    .marca{font-size:22px}
+    .pulso{order:3;flex-basis:100%;font-size:13px}
+    .fila{grid-template-columns:60px minmax(0,1fr) auto;grid-template-areas:"foto nombre nombre" "foto precio olvidar";padding:12px}
+    .fila .foto{width:60px;height:60px}
+    .fila .precio{justify-self:start}
+    .fila .linea{display:none}
+    .fotos .fila{grid-template-areas:"foto foto" "nombre nombre" "precio olvidar";padding:0 0 10px}
+    .fotos .fila .foto{width:100%;height:auto}
+    .resultados.fotos{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px}
+    .grupo-cab{grid-template-columns:auto minmax(0,1fr) auto;padding:12px 12px 12px 6px;row-gap:10px}
+    .grupo-cab .titulo{grid-column:2 / span 2;grid-row:1}
+    .grupo-cab .interruptor{grid-column:2;grid-row:2;justify-self:start}
+    .grupo-cab .borrar{grid-column:3;grid-row:2}
+    .grupo-cab h3{font-size:19px}
+    .dos{grid-template-columns:1fr}
+    .visor-nav{width:40px;height:40px}
+  }
+  /* ---------- comparación de precios (95 GC, TCGplayer, Card Kingdom, SCG) ---------- */
+  .cmp{grid-column:1 / -1;margin-top:8px;border:1px solid var(--linea);border-radius:8px;overflow:hidden;background:var(--hoja);font-size:13px}
+  .cmp-fuentes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+  .cmp-f{display:block;min-width:0;padding:6px 8px;border-right:1px solid var(--linea);color:inherit;text-decoration:none;line-height:1.3}
+  .cmp-f:last-child{border-right:0}
+  a.cmp-f:hover{background:var(--papel-hondo)}
+  .cmp-f small{display:block;font-size:11px;color:var(--tinta-suave);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .cmp-f b{display:block;font:600 15px "Zilla Slab",Georgia,serif;font-variant-numeric:tabular-nums}
+  .cmp-f.barata{background:var(--senal-fondo)}
+  .cmp-f.barata b,.cmp-f.barata small:first-child{color:var(--senal);font-weight:700}
+  .cmp-f.agotado b{color:var(--tinta-suave)}
+  .cmp-res{padding:6px 8px;border-top:1px solid var(--linea);font-weight:600}
+  .cmp-res.ahorro{color:var(--senal)}
+  .cmp-res.caro{color:var(--ambar)}
+  .cmp-notas{padding:0 8px 6px;font-size:12px;color:var(--tinta-suave)}
+  .cmp-res+.cmp-notas{padding-top:0}
+  .cmp-fuentes+.cmp-notas{padding-top:6px;border-top:1px solid var(--linea)}
+  @media (max-width:480px){
+    .cmp-fuentes{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .cmp-f:nth-child(2n){border-right:0}
+    .cmp-f:nth-child(-n+2){border-bottom:1px solid var(--linea)}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="hoja barra">
+    <h1 class="marca">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="6" width="22" height="22" rx="4" fill="#F2C744" transform="rotate(-8 13 17)"/><rect x="8" y="4" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="19" cy="15" r="4.5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+      KartonBarato
+    </h1>
+    <p class="pulso"><span class="punto" id="punto"></span><span id="pulso">Cargando…</span></p>
+    <span class="acciones">
+      <button class="primario" id="revisar">Revisar ahora</button>
+    </span>
+  </div>
+</header>
+
+<main class="hoja">
+  <div id="guia"></div>
+
+  <section class="cifras" aria-label="Resumen">
+    <div class="cifra"><span>Monitores encendidos</span><b id="c-monitores">–</b></div>
+    <div class="cifra"><span>Resultados vigilados</span><b id="c-vigilados">–</b></div>
+    <div class="cifra"><span>Subastas que terminan hoy</span><b id="c-subastas">–</b></div>
+    <div class="cifra"><span>Alertas enviadas</span><b id="c-alertas">–</b></div>
+  </section>
+
+  <div class="rejilla">
+    <div class="principal">
+      <div class="herramientas">
+        <h2>Monitores</h2>
+        <span class="acciones">
+          <span class="segmentos" role="group" aria-label="Cómo ver los resultados">
+            <button type="button" data-vista="lista" aria-pressed="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg>Lista</button>
+            <button type="button" data-vista="fotos" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Fotos</button>
+          </span>
+          <button class="suave" id="plegar-todo">Minimizar listas</button>
+        </span>
+      </div>
+
+      <details id="alta" class="tarjeta">
+        <summary><span class="mas" aria-hidden="true">+</span>Agregar un monitor</summary>
+        <form id="nuevo">
+          <label>Qué quieres vigilar
+            <select name="tipo" id="tipo">
+              <option value="ebay_subasta">Subastas en eBay</option>
+              <option value="ebay_fijo">Precio fijo en eBay (Buy It Now)</option>
+              <option value="shopify">Una tienda en línea (Shopify)</option>
+              <option value="gamecenter95">Una carta en 95 Game Center</option>
+            </select>
+          </label>
+
+          <label data-para="gamecenter95">Juego
+            <select name="juego" id="juego">
+              <option value="mtg">Magic</option>
+              <option value="pokemon">Pokémon</option>
+              <option value="lorcana">Lorcana</option>
+              <option value="star_wars">Star Wars Unlimited</option>
+              <option value="one_piece">One Piece</option>
+              <option value="riftbound">Riftbound</option>
+            </select>
+          </label>
+
+          <div data-para="ebay_subasta ebay_fijo gamecenter95">
+            <label>Búsqueda
+              <input name="busca" id="busca" list="cartas" autocomplete="off"
+                     placeholder="empieza a escribir: Force of Will">
+              <datalist id="cartas"></datalist>
+            </label>
+          </div>
+
+          <div class="dos" data-para="gamecenter95">
+            <label>Solo estas ediciones (opcional, separadas por coma)
+              <input name="ediciones" placeholder="Commander 2014, C16">
+            </label>
+            <label>Solo estas condiciones (opcional, como las muestra la tienda)
+              <input name="condiciones" placeholder="NM, SP">
+            </label>
+          </div>
+
+          <div data-para="ebay_subasta ebay_fijo">
+            <div class="linea-check" style="margin-top:8px">
+              <input type="checkbox" name="es_carta" id="es_carta" checked>
+              <label for="es_carta">Es una carta de Magic (se valida el nombre y se exige exacto en el título)</label>
+            </div>
+          </div>
+
+          <div data-para="shopify">
+            <label>Dirección de la tienda
+              <input name="url" placeholder="https://tienda.com">
+            </label>
+            <label style="margin-top:14px">Palabras que debe traer el producto (separadas por coma)
+              <input name="palabras" placeholder="pokemon, booster box, elite trainer">
+            </label>
+          </div>
+
+          <div class="dos">
+            <label>Precio máximo (con envío)
+              <input name="precio_max" inputmode="decimal" placeholder="60">
+            </label>
+            <label>Revisar cada (minutos)
+              <input name="intervalo_min" inputmode="numeric" value="3">
+            </label>
+          </div>
+
+          <div class="dos" data-para="ebay_subasta">
+            <label>Avisar cuando falten (minutos)
+              <input name="aviso_min" inputmode="numeric" value="15">
+            </label>
+            <span></span>
+          </div>
+
+          <div class="dos" data-para="ebay_subasta ebay_fijo">
+            <label>Solo de estos vendedores (opcional, separados por coma)
+              <input name="vendedores" placeholder="starcitygames">
+            </label>
+            <label>Excluir si el título trae (separadas por coma)
+              <input name="excluir" value="proxy, custom, altered, playtest, lot of">
+            </label>
+          </div>
+
+          <div class="linea-check" data-para="ebay_subasta ebay_fijo">
+            <input type="checkbox" name="solo_usa" id="solo_usa" checked>
+            <label for="solo_usa">Solo artículos ubicados en Estados Unidos</label>
+          </div>
+
+          <label data-para="shopify">Mercado
+            <select name="mercado"><option value="MX">México</option><option value="US">Estados Unidos</option></select>
+          </label>
+
+          <div class="acciones">
+            <button type="submit" class="primario">Agregar monitor</button>
+            <p class="resultado" id="nuevo-msg"></p>
+          </div>
+        </form>
+      </details>
+
+      <div id="tablero"></div>
+    </div>
+
+    <aside class="lateral">
+      <h2>Alertas recientes</h2>
+      <div id="alertas" class="alertas-lista"></div>
+
+      <details id="amigos" class="tarjeta">
+        <summary>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14.6c2.6.2 4.4 1.9 5 5.4"/></svg>
+          Amigos: subastas y Stock USA
+          <svg class="flecha" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3l5 5-5 5"/></svg>
+        </summary>
+        <div class="cuerpo">
+          <p class="conteo" id="am-resumen">Cargando…</p>
+          <div class="acciones" style="margin:10px 0 16px">
+            <a class="boton-enlace" id="am-mia" target="_blank" rel="noopener noreferrer">Mi página de amigo ↗</a>
+            <button type="button" class="suave" id="am-revisar">Revisar ahora</button>
+          </div>
+          <form id="am-alta">
+            <label>Nombre del amigo
+              <input name="nombre" maxlength="40" autocomplete="off" placeholder="Ana">
+            </label>
+            <div class="acciones"><button type="submit" class="primario">Dar de alta</button></div>
+            <p class="resultado" id="am-msg"></p>
+          </form>
+          <div id="am-lista" class="amigos-lista"></div>
+          <form id="am-intervalo" style="margin-top:16px">
+            <label>Revisar el Stock USA cada (minutos)
+              <input name="minutos" inputmode="numeric" value="45">
+            </label>
+            <div class="acciones"><button type="submit" class="suave">Guardar intervalo</button></div>
+          </form>
+          <div class="tienda" style="margin-top:16px;display:grid;gap:10px">
+            <div class="acciones"><button type="button" class="suave" id="am-tienda" aria-expanded="false" aria-controls="am-tienda-caja">Exportar pedido para la tienda</button></div>
+            <div id="am-tienda-caja" class="caja-tienda" hidden>
+              <p class="conteo">Todo el pedido del grupo junto, sin nombres, con set, número, condición y precio de 95 Game Center. Para pegarlo en un correo.</p>
+              <textarea id="am-tienda-texto" readonly aria-label="Lista para la tienda"></textarea>
+              <div class="acciones">
+                <button type="button" class="primario" id="am-tienda-copiar">Copiar</button>
+                <button type="button" class="suave" id="am-tienda-csv">Descargar CSV</button>
+              </div>
+              <p class="resultado" id="am-tienda-msg" role="status"></p>
+            </div>
+          </div>
+          <div class="acciones" style="margin-top:16px">
+            <button type="button" class="suave" id="am-reiniciar">Reiniciar listas de todos</button>
+            <button type="button" class="suave" id="am-borrar-todos">Borrar a todos menos a mí</button>
+          </div>
+          <p class="conteo" style="margin-top:12px">Cada link abre una página con dos secciones: <b>Subastas</b>, donde la persona pone sus propias alertas de eBay (hasta 5, con avisos a su ntfy y usando tus llaves de eBay), y <b>Stock USA</b>, su lista y el pedido del grupo a 95 Game Center. El link es tu dominio con el nombre de la persona (por ejemplo <b>/David</b>), así que es fácil de adivinar: úsalo solo entre amigos. Tus amigos también pueden crear su cuenta en la página principal: aparece aquí arriba para que la apruebes. Quien ya tiene link puede crear su usuario y contraseña desde ahí; su link pasa a ser el de su usuario. Si dos amigos se llaman igual, el panel les da el link largo; para cortarle el acceso a alguien, desactívalo.</p>
+        </div>
+      </details>
+
+      <details id="config" class="tarjeta">
+        <summary>
+          <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          Ajustes y llaves
+          <svg class="flecha" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 3l5 5-5 5"/></svg>
+        </summary>
+        <form id="ajustes">
+          <p class="conteo">Se guardan en el archivo <code>.env</code> junto al programa. Nunca salen de aquí.</p>
+          <label>Tema de ntfy (tu canal privado de avisos)
+            <input name="NTFY_TOPIC" placeholder="algo largo que nadie adivine" autocomplete="off">
+          </label>
+          <label>Código postal donde recibes (para que eBay calcule el envío)
+            <input name="EBAY_ZIP" inputmode="numeric" placeholder="78503" autocomplete="off">
+          </label>
+          <label>eBay App ID (Client ID)
+            <input name="EBAY_CLIENT_ID" placeholder="Nombre-App-PRD-…" autocomplete="off">
+          </label>
+          <label>eBay Cert ID (Client Secret)
+            <input name="EBAY_CLIENT_SECRET" type="password" placeholder="PRD-…" autocomplete="off">
+          </label>
+          <div class="acciones">
+            <button type="submit" class="primario">Guardar ajustes</button>
+            <button type="button" class="suave" id="probar-avisos">Enviar aviso de prueba</button>
+            <button type="button" class="suave" id="probar-ebay">Probar llaves de eBay</button>
+          </div>
+          <p class="resultado" id="ajustes-msg"></p>
+          <div id="pasos"></div>
+        </form>
+      </details>
+    </aside>
+  </div>
+</main>
+
+<dialog id="visor" aria-label="Fotos del listado">
+  <div class="visor-marco">
+    <div class="visor-cab">
+      <p id="visor-titulo"></p>
+      <button type="button" id="visor-cerrar" aria-label="Cerrar">Cerrar</button>
+    </div>
+    <div class="visor-foto">
+      <img id="visor-img" alt="">
+      <button type="button" class="visor-nav ant" id="visor-ant" aria-label="Foto anterior">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+      <button type="button" class="visor-nav sig" id="visor-sig" aria-label="Foto siguiente">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7.5 4l6 6-6 6"/></svg></button>
+    </div>
+    <div class="visor-pie">
+      <div class="miniaturas" id="visor-miniaturas"></div>
+      <a id="visor-enlace" target="_blank" rel="noopener">Abrir el listado ↗</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (t) => String(t ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+
+const ICONO = {
+  foto: `<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg>`,
+  basura: `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>`,
+  reloj: `<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>`,
+  martillo: `<svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 4l6 6M11 7l6 6M13 11l-9 9"/></svg>`,
+  aviso: `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v0"/></svg>`,
+  flecha: `<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6l5 5 5-5"/></svg>`,
+};
+
+// ---------- comparación de precios ----------
+// una celda por tienda; la más barata que se puede comprar va resaltada
+function comparacionHtml(c) {
+  if (!c) return "";
+  const dinero$ = (n) => n == null ? "sin precio" : `$${Number(n).toFixed(2)}`;
+  const celda = (f) => {
+    const sub = f.precio == null ? (f.nota || "sin precio")
+      : [f.cond, f.agotado ? "agotado" : "", f.viejo ? "dato anterior" : ""].filter(Boolean).join(" · ");
+    const liga = f.url ? `href="${esc(f.url)}" target="_blank" rel="noopener noreferrer"` : "";
+    const tag = f.url ? "a" : "div";
+    return `<${tag} class="cmp-f ${f.barata ? "barata" : ""} ${f.agotado ? "agotado" : ""}" ${liga}
+      ${f.barata ? `title="La más barata"` : ""}><small>${esc(f.nombre)}${f.barata ? " ✓" : ""}</small><b>${dinero$(f.precio)}</b><small>${esc(sub)}</small></${tag}>`;
+  };
+  const clase = c.diferencia == null ? "" : c.diferencia > 0.004 ? "caro" : "ahorro";
+  const notas = [];
+  if (c.impresion) notas.push(`Comparando ${c.impresion}${c.acabado ? " " + c.acabado : ""}`);
+  const scg = c.fuentes.find(f => f.id === "scg");
+  if (scg && scg.otras && scg.otras.length) notas.push("En SCG sí hay " + scg.otras.map(o => `${o.cond} a ${dinero$(o.precio)}`).join(", "));
+  notas.push(...(c.notas || []));
+  return `<div class="cmp" role="group" aria-label="Comparación de precios">
+    <div class="cmp-fuentes">${c.fuentes.map(celda).join("")}</div>
+    ${c.texto ? `<div class="cmp-res ${clase}">${esc(c.texto)}</div>` : ""}
+    ${notas.length ? `<div class="cmp-notas">${notas.map(esc).join(" · ")}</div>` : ""}
+  </div>`;
+}
+
+function hace(ts, ahora) {
+  if (!ts) return "nunca";
+  const s = Math.max(0, ahora - ts);
+  if (s < 60) return "hace un momento";
+  if (s < 3600) return `hace ${Math.round(s / 60)} min`;
+  if (s < 172800) return `hace ${Math.round(s / 3600)} h`;
+  return `hace ${Math.round(s / 86400)} días`;
+}
+function reloj(fin, ahora) {
+  // la urgencia también va en el texto y el icono, no solo en el color
+  const s = fin - ahora;
+  if (s <= 0) return {texto: "terminó", clase: "fin"};
+  if (s < 3600) return {texto: `quedan ${Math.max(1, Math.round(s / 60))} min`, clase: "urgente"};
+  if (s < 86400) return {texto: `quedan ${(s / 3600).toFixed(1)} h`, clase: "pronto"};
+  return {texto: `quedan ${Math.round(s / 86400)} días`, clase: ""};
+}
+function dinero(v, moneda) {
+  if (v === null || v === undefined) return null;
+  return v.toLocaleString("es-MX", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + (moneda ? " " + moneda : "");
+}
+function chispa(p, moneda) {
+  // la celda se emite siempre: si falta, las columnas de la fila se recorren
+  const vacia = `<div class="linea" aria-hidden="true"></div>`;
+  if (!p || p.length < 3) return vacia;
+  const min = Math.min(...p), max = Math.max(...p), span = max - min;
+  // sin variación apreciable la línea es ruido, no información
+  if (!span || span / max < 0.02) return vacia;
+  const w = 96, h = 28, x = (i) => (i / (p.length - 1)) * (w - 8) + 2, y = (v) => h - 4 - ((v - min) / span) * (h - 8);
+  const d = p.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(v).toFixed(1)}`).join(" ");
+  const ult = p[p.length - 1], sentido = ult <= p[0] ? "baja" : "sube";
+  return `<svg class="linea" width="${w}" height="${h}" role="img"><title>Historial: mínimo ${dinero(min, moneda)}, máximo ${dinero(max, moneda)}, ${sentido === "baja" ? "va a la baja" : "va al alza"}</title><path d="${d}"/><circle class="${sentido}" cx="${x(p.length - 1).toFixed(1)}" cy="${y(ult).toFixed(1)}" r="3"/></svg>`;
+}
+function pintarPasos(pasos, destino) {
+  destino.innerHTML = pasos.map(p => `<div class="paso"><span class="${p.ok ? "ok" : "no"}">${p.ok ? "✓" : "✗"}</span><span><strong>${esc(p.paso)}</strong>: ${esc(p.detalle)}</span></div>`).join("");
+}
+
+// ---------- guía de primeros pasos ----------
+function pintarGuia(d) {
+  const a = d.ajustes, faltaAviso = !a.NTFY_TOPIC.definido, faltaEbay = !a.EBAY_CLIENT_ID.definido || !a.EBAY_CLIENT_SECRET.definido;
+  const sinMonitores = d.monitores.length === 0;
+  if (!faltaAviso && !faltaEbay && !sinMonitores) { $("guia").innerHTML = ""; return; }
+  const pendientes = [];
+  if (faltaAviso) pendientes.push("Instala la app <strong>ntfy</strong> en tu teléfono, suscríbete a un tema con un nombre largo que nadie adivine, y escribe ese mismo nombre en “Ajustes y llaves”.");
+  if (faltaEbay) pendientes.push("Pega tus dos llaves de eBay (App ID y Cert ID del keyset de producción) en “Ajustes y llaves” y pulsa “Probar llaves de eBay”.");
+  if (sinMonitores) pendientes.push("Agrega tu primer monitor con “Agregar un monitor”. Con eso el programa empieza a vigilar solo.");
+  $("guia").innerHTML = `<section class="guia"><h2>Para empezar te ${pendientes.length > 1 ? "faltan" : "falta"} ${plural(pendientes.length, "cosa", "cosas")}</h2><ol>${pendientes.map(p => `<li><span>${p}</span></li>`).join("")}</ol></section>`;
+}
+
+// ---------- ajustes ----------
+let ajustesCargados = false;
+function pintarAjustes(a) {
+  if (ajustesCargados) return;   // no pisar lo que el usuario está escribiendo
+  for (const k in a) { const inp = document.querySelector(`#ajustes [name=${k}]`); if (inp) inp.value = a[k].valor; }
+  ajustesCargados = true;
+}
+$("ajustes").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const datos = Object.fromEntries(new FormData(ev.target).entries());
+  const r = await fetch("/api/ajustes", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(datos)});
+  $("ajustes-msg").textContent = r.ok ? "Guardado." : "No se pudo guardar.";
+  ajustesCargados = false; cargar();
+});
+$("probar-avisos").addEventListener("click", async () => {
+  $("ajustes-msg").textContent = "Enviando…";
+  const d = await (await fetch("/api/probar/avisos", {method: "POST"})).json();
+  $("ajustes-msg").textContent = ""; pintarPasos(d.pasos, $("pasos"));
+});
+$("probar-ebay").addEventListener("click", async () => {
+  $("ajustes-msg").textContent = "Probando…";
+  const d = await (await fetch("/api/probar/ebay", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"})).json();
+  $("ajustes-msg").textContent = ""; pintarPasos(d.pasos, $("pasos"));
+});
+
+// ---------- tablero: cada monitor con sus propios resultados ----------
+const FOTOS = {};   // clave -> {fotos, titulo, url}, para el visor
+
+function vendedorTexto(i) {
+  if (!i.vendedor) return "";
+  const partes = [i.vendedor];
+  if (i.resenas !== null && i.resenas !== undefined)
+    partes.push(`${Number(i.resenas).toLocaleString("es-MX")} reseñas`);
+  if (i.porcentaje !== null && i.porcentaje !== undefined)
+    partes.push(`${i.porcentaje}% positivas`);
+  return partes.join(" · ");
+}
+
+function envioTexto(i) {
+  if (i.envio_conocido === undefined || i.envio_conocido === null) return "";
+  if (!i.envio_conocido) return "envío no informado";
+  if (!i.envio) return "envío gratis";
+  // tiendas con envío fijo: el precio es solo la carta y el envío va aparte
+  if (i.envio_incluido === false) return `más ${dinero(i.envio, "")} de envío (aparte)`;
+  return `${dinero(i.precio_base, "")} + ${dinero(i.envio, "")} de envío`;
+}
+
+function fotoCelda(i) {
+  if (!i.imagen) return `<div class="foto" aria-hidden="true">${ICONO.foto}</div>`;
+  FOTOS[i.clave] = {fotos: i.fotos && i.fotos.length ? i.fotos : [i.imagen], titulo: i.titulo, url: i.url};
+  const extra = (i.fotos || []).length > 1 ? `<span class="mas-fotos">${i.fotos.length}</span>` : "";
+  return `<button class="foto" data-clave="${esc(i.clave)}" aria-label="Ver ${plural((i.fotos || [1]).length, "foto", "fotos")} de ${esc(i.titulo)}">
+    <img src="${esc(i.imagen)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">${extra}</button>`;
+}
+
+function filaResultado(i, ahora) {
+  const vend = vendedorTexto(i);
+  const chips = [];
+  if (i.termina) {
+    const r = reloj(i.termina, ahora);
+    chips.push(`<span class="chip ${r.clase}">${ICONO.reloj}${r.texto}</span>`);
+  }
+  if (i.pujas !== null && i.pujas !== undefined) chips.push(`<span class="chip">${ICONO.martillo}${plural(i.pujas, "puja", "pujas")}</span>`);
+  if (i.condicion) chips.push(`<span class="chip">${esc(i.condicion)}</span>`);
+  const abajo = [envioTexto(i), i.termina ? "" : "actualizado " + hace(i.actualizado, ahora)].filter(Boolean).join(" · ");
+  return `<article class="fila">
+    ${fotoCelda(i)}
+    <div class="nombre">${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.titulo)}</a>` : `<a>${esc(i.titulo)}</a>`}
+      ${chips.length ? `<div class="chips">${chips.join("")}</div>` : ""}
+      ${vend ? `<div class="sub">${esc(vend)}</div>` : ""}
+      ${abajo ? `<div class="sub">${esc(abajo)}</div>` : ""}</div>
+    ${chispa(i.historial, i.moneda)}
+    <div class="precio ${i.precio === null ? "vacio" : ""} ${i.envio_conocido === false ? "parcial" : ""}"
+         title="${i.envio_conocido === false ? "Solo el artículo: eBay no informó el envío" : i.envio_incluido === false || !i.envio ? "Precio del artículo" : "Precio total con envío"}">${dinero(i.precio, i.moneda) || "sin precio"}</div>
+    <button class="olvidar" data-clave="${esc(i.clave)}" title="Quitarlo y borrar su historial" aria-label="Olvidar ${esc(i.titulo)}">${ICONO.basura}</button>
+    ${VISTA !== "fotos" && i.comparacion ? comparacionHtml(i.comparacion) : ""}
+  </article>`;
+}
+
+const leer = (k, def) => { try { return localStorage.getItem(k) ?? def; } catch (e) { return def; } };
+const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const PLEGADOS = (() => {
+  try { return new Set(JSON.parse(leer("flipwatch:plegados", "[]"))); }
+  catch (e) { return new Set(); }
+})();
+function guardarPlegados() { guardar("flipwatch:plegados", JSON.stringify([...PLEGADOS])); }
+let VISTA = leer("flipwatch:vista", "lista");
+
+function cabeceraGrupo(nombre, plegado, titulo, resto) {
+  return `<div class="grupo-cab">
+    <button class="plegar" data-grupo="${esc(nombre)}" aria-expanded="${!plegado}"
+            aria-label="${plegado ? "Mostrar" : "Ocultar"} los resultados de ${esc(nombre)}">${ICONO.flecha}</button>
+    <div class="titulo">${titulo}</div>${resto}</div>`;
+}
+
+function listaResultados(items, ahora) {
+  return `<div class="resultados ${VISTA === "fotos" ? "fotos" : ""}">${items.map(i => filaResultado(i, ahora)).join("")}</div>`;
+}
+
+// en tiendas con inventario (95 Game Center) lo agotado se guarda para detectar
+// cuando vuelve, pero no tiene por qué ocupar la lista
+function resultadosDeMonitor(m, items, ahora) {
+  if (m.tipo !== "gamecenter95") return listaResultados(items, ahora);
+  const hay = items.filter(i => i.en_objetivo), agotados = items.filter(i => !i.en_objetivo);
+  return (hay.length ? listaResultados(hay, ahora)
+      : `<div class="resultados"><p class="vacio-mensaje">Nada en existencia por ahora. Te aviso cuando llegue.</p></div>`)
+    + (agotados.length ? `<details class="agotados"><summary>Ver ${plural(agotados.length, "variante agotada", "variantes agotadas")}</summary>${listaResultados(agotados, ahora)}</details>` : "");
+}
+
+let ULTIMO = null;
+function pintarTablero(ms, vigilado, ahora) {
+  if (!ms.length) {
+    $("tablero").innerHTML = `<div class="tablero-vacio"><strong>Sin monitores todavía</strong>Agrega el primero con “Agregar un monitor”.</div>`;
+    return;
+  }
+  const porMonitor = {};
+  vigilado.forEach(v => { (porMonitor[v.monitor] = porMonitor[v.monitor] || []).push(v); });
+  const usados = new Set();
+
+  const bloques = ms.map(m => {
+    const items = (porMonitor[m.nombre] || []).slice().sort((a, b) =>
+      (a.termina || Infinity) - (b.termina || Infinity) || (a.precio ?? 0) - (b.precio ?? 0));
+    usados.add(m.nombre);
+    const plegado = PLEGADOS.has(m.nombre);
+    const meta = `${esc(m.resumen)} · cada ${Math.round(m.intervalo / 60)} min${m.ultima ? " · revisado " + hace(m.ultima, ahora) : ""}${items.length ? ` · ${plural(items.length, "resultado", "resultados")}` : ""}`;
+    return `<section class="grupo ${m.activo ? "" : "apagado"} ${plegado ? "plegado" : ""}">
+      ${cabeceraGrupo(m.nombre, plegado, `<h3>${esc(m.nombre)}</h3><p class="conteo">${meta}</p>`,
+        `<button class="interruptor" aria-pressed="${m.activo}" data-nombre="${esc(m.nombre)}"><span class="riel" aria-hidden="true"></span>${m.activo ? "Encendido" : "Apagado"}</button>
+         <button class="suave peligro borrar" data-nombre="${esc(m.nombre)}">Borrar</button>`)}
+      ${m.error ? `<p class="error">${ICONO.aviso}<span>${esc(m.error)}</span></p>` : ""}
+      ${plegado ? "" : (items.length ? resultadosDeMonitor(m, items, ahora)
+        : `<div class="resultados"><p class="vacio-mensaje">Sin resultados todavía.</p></div>`)}
+    </section>`;
+  });
+
+  const huerfanos = vigilado.filter(v => !usados.has(v.monitor));
+  if (huerfanos.length) {
+    const plegado = PLEGADOS.has("__huerfanos__");
+    bloques.push(`<section class="grupo apagado ${plegado ? "plegado" : ""}">
+      ${cabeceraGrupo("__huerfanos__", plegado,
+        `<h3>De monitores borrados</h3><p class="conteo">${plural(huerfanos.length, "resultado", "resultados")} de búsquedas que ya no existen. Puedes olvidarlos.</p>`, "")}
+      ${plegado ? "" : listaResultados(huerfanos, ahora)}</section>`);
+  }
+  $("tablero").innerHTML = bloques.join("");
+}
+document.addEventListener("click", async (ev) => {
+  const f = ev.target.closest("button.foto");
+  if (f) { abrirVisor(f.dataset.clave); return; }
+  const v = ev.target.closest("[data-vista]");
+  if (v) { VISTA = v.dataset.vista; guardar("flipwatch:vista", VISTA); marcarVista(); repintar(); return; }
+  const p = ev.target.closest(".plegar");
+  if (p) {
+    const g = p.dataset.grupo;
+    PLEGADOS.has(g) ? PLEGADOS.delete(g) : PLEGADOS.add(g);
+    guardarPlegados();
+    repintar();
+    return;
+  }
+  const t = ev.target.closest(".interruptor"), b = ev.target.closest(".borrar"), o = ev.target.closest(".olvidar");
+  if (o) {
+    o.disabled = true;
+    await fetch("/api/vigilado/olvidar", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({clave: o.dataset.clave})});
+    cargar();
+  }
+  if (t) {
+    t.disabled = true;
+    await fetch("/api/monitor/alternar", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({nombre: t.dataset.nombre})});
+    cargar();
+  }
+  if (b && confirm(`¿Borrar el monitor “${b.dataset.nombre}”?`)) {
+    await fetch("/api/monitor/eliminar", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({nombre: b.dataset.nombre})});
+    cargar();
+  }
+});
+function marcarVista() {
+  document.querySelectorAll("[data-vista]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.vista === VISTA)));
+}
+marcarVista();
+
+// ---------- visor de fotos ----------
+let visor = {fotos: [], i: 0};
+function mostrarFoto(i) {
+  const n = visor.fotos.length;
+  visor.i = (i + n) % n;
+  $("visor-img").src = visor.fotos[visor.i];
+  $("visor-img").alt = `Foto ${visor.i + 1} de ${n}`;
+  $("visor-ant").hidden = $("visor-sig").hidden = n < 2;
+  document.querySelectorAll("#visor-miniaturas button").forEach((b, j) => b.setAttribute("aria-current", String(j === visor.i)));
+}
+function abrirVisor(clave) {
+  const d = FOTOS[clave];
+  if (!d) return;
+  visor = {fotos: d.fotos, i: 0};
+  $("visor-titulo").textContent = d.titulo;
+  $("visor-enlace").href = d.url || "#";
+  $("visor-enlace").hidden = !d.url;
+  $("visor-miniaturas").innerHTML = d.fotos.length > 1 ? d.fotos.map((u, j) =>
+    `<button type="button" data-i="${j}" aria-label="Foto ${j + 1}"><img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join("") : "";
+  mostrarFoto(0);
+  $("visor").showModal();
+}
+$("visor-img").referrerPolicy = "no-referrer";
+$("visor-ant").addEventListener("click", () => mostrarFoto(visor.i - 1));
+$("visor-sig").addEventListener("click", () => mostrarFoto(visor.i + 1));
+$("visor-cerrar").addEventListener("click", () => $("visor").close());
+$("visor-miniaturas").addEventListener("click", (ev) => { const b = ev.target.closest("[data-i]"); if (b) mostrarFoto(Number(b.dataset.i)); });
+$("visor").addEventListener("click", (ev) => { if (ev.target === $("visor")) $("visor").close(); });
+$("visor").addEventListener("keydown", (ev) => {
+  if (ev.key === "ArrowLeft") mostrarFoto(visor.i - 1);
+  if (ev.key === "ArrowRight") mostrarFoto(visor.i + 1);
+});
+
+function ajustarFormulario() {
+  const tipo = $("tipo").value;
+  document.querySelectorAll("#nuevo [data-para]").forEach(el => {
+    el.style.display = el.dataset.para.split(" ").includes(tipo) ? "" : "none";
+  });
+  // el inventario de 95 Game Center cambia con las ventas, no por segundos
+  const cada = document.querySelector("#nuevo [name=intervalo_min]");
+  if (tipo === "gamecenter95" && cada.value === "3") cada.value = "10";
+  else if (tipo !== "gamecenter95" && cada.value === "10") cada.value = "3";
+}
+$("tipo").addEventListener("change", ajustarFormulario);
+ajustarFormulario();
+
+$("nuevo").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const f = new FormData(ev.target);
+  const datos = Object.fromEntries(f.entries());
+  datos.es_carta = f.has("es_carta"); datos.solo_usa = f.has("solo_usa");
+  const r = await fetch("/api/monitor/agregar", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(datos)});
+  const d = await r.json();
+  $("nuevo-msg").textContent = r.ok ? `Agregado: ${d.nombre}. Empieza a vigilar en unos segundos.` : d.error;
+  if (r.ok) { ev.target.reset(); ajustarFormulario(); $("alta").open = false; }
+  cargar();
+});
+
+// ---------- alertas ----------
+const NOMBRES = {restock: "Volvió a haber", best_price: "Mejor precio visto", price_drop: "Bajó de precio",
+  new_listing: "Listado nuevo", back_out: "Se agotó", ending_soon: "Termina pronto", bid_up: "Nueva puja"};
+function pintarAlertas(as, ahora) {
+  $("alertas").innerHTML = as.length ? as.map(a => `
+    <div class="alerta">
+      ${a.imagen ? `<div class="foto"><img src="${esc(a.imagen)}" alt="" loading="lazy" referrerpolicy="no-referrer"></div>` : `<div class="foto" aria-hidden="true">${ICONO.foto}</div>`}
+      <div>
+        <div class="tipo"><span class="t-${esc(a.tipo)}">${NOMBRES[a.tipo] || esc(a.tipo)}</span><span>${hace(a.cuando, ahora)}</span></div>
+        ${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titulo)}</a>` : `<a>${esc(a.titulo)}</a>`}
+        ${a.precio !== null ? `<div class="monto">${dinero(a.precio, a.moneda)}</div>` : ""}
+      </div></div>`).join("")
+    : `<p class="vacio-mensaje">Sin alertas aún. Aparecerán en cuanto algo cambie.</p>`;
+}
+
+function pintarCifras(d) {
+  const activos = d.monitores.filter(m => m.activo).length;
+  $("c-monitores").innerHTML = `${activos} <small>de ${d.monitores.length}</small>`;
+  $("c-vigilados").textContent = d.vigilado.length.toLocaleString("es-MX");
+  $("c-subastas").textContent = d.vigilado.filter(v => v.termina && v.termina > d.ahora && v.termina - d.ahora < 86400).length;
+  $("c-alertas").textContent = d.resumen.alertas_enviadas.toLocaleString("es-MX");
+}
+
+function repintar() {
+  if (!ULTIMO) return;
+  const d = ULTIMO;
+  pintarTablero(d.monitores, d.vigilado, d.ahora);
+  const hayPlegados = [...document.querySelectorAll(".plegar")].some(b => PLEGADOS.has(b.dataset.grupo));
+  $("plegar-todo").textContent = hayPlegados ? "Mostrar listas" : "Minimizar listas";
+}
+
+async function cargar() {
+  try {
+    const d = await (await fetch("/api/estado")).json();
+    ULTIMO = d;
+    pintarGuia(d); pintarAjustes(d.ajustes); pintarCifras(d);
+    repintar(); pintarAlertas(d.alertas, d.ahora);
+    const activos = d.monitores.filter(m => m.activo).length;
+    $("punto").className = "punto" + (activos ? " vivo" : "");
+    $("pulso").textContent = activos
+      ? `Vigilando · última revisión ${hace(d.ultimo_ciclo, d.ahora)}`
+      : "Todos los monitores están apagados";
+  } catch (e) {
+    $("punto").className = "punto mal";
+    $("pulso").textContent = "Se perdió la conexión con el programa. Si lo corres en tu PC, ¿sigue abierta la ventana negra? Si está en la nube, recarga la página.";
+  }
+}
+$("revisar").addEventListener("click", async () => {
+  const b = $("revisar"); b.disabled = true; b.textContent = "Revisando…";
+  try { const d = await (await fetch("/api/ciclo", {method: "POST"})).json();
+    b.textContent = d.error ? "No se pudo revisar" : (d.eventos ? plural(d.eventos, "novedad", "novedades") : "Sin cambios");
+  } catch (e) { b.textContent = "No se pudo revisar"; }
+  await cargar(); setTimeout(() => { b.disabled = false; b.textContent = "Revisar ahora"; }, 2200);
+});
+// autocompletado de nombres de carta contra Scryfall
+let tecleo;
+const busca = $("busca");
+if (busca) busca.addEventListener("input", () => {
+  clearTimeout(tecleo);
+  const q = busca.value.trim();
+  // Scryfall solo conoce cartas de Magic
+  if ($("tipo").value === "gamecenter95" && $("juego").value !== "mtg") { $("cartas").innerHTML = ""; return; }
+  if (q.length < 2) return;
+  tecleo = setTimeout(async () => {
+    try {
+      const d = await (await fetch("/api/cartas/sugerencias?q=" + encodeURIComponent(q))).json();
+      $("cartas").innerHTML = d.nombres.map(n => `<option value="${esc(n)}">`).join("");
+    } catch (e) {}
+  }, 250);
+});
+
+$("plegar-todo").addEventListener("click", () => {
+  const nombres = [...document.querySelectorAll(".plegar")].map(b => b.dataset.grupo);
+  const todosPlegados = nombres.length && nombres.every(n => PLEGADOS.has(n));
+  nombres.forEach(n => todosPlegados ? PLEGADOS.delete(n) : PLEGADOS.add(n));
+  guardarPlegados();
+  repintar();
+});
+
+// ---------- amigos y wishlists ----------
+// link corto con el nombre (/David); el largo solo si el nombre choca con otro
+const enlace = (p) => `${location.origin}/${p.corto ? encodeURIComponent(p.corto) : "a/" + p.token}`;
+async function amigosApi(ruta, datos) {
+  const r = await fetch("/api/amigos" + ruta, datos === undefined ? {} :
+    {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(datos)});
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || "No se pudo.");
+  return d;
+}
+function pintarAmigos(d) {
+  const amigos = d.personas.filter(p => !p.es_admin), yo = d.personas.find(p => p.es_admin);
+  const g = d.progreso;
+  $("am-resumen").textContent = `${plural(amigos.filter(p => p.activo).length, "amigo activo", "amigos activos")} · `
+    + `${plural(d.busquedas, "carta distinta", "cartas distintas")} · total del grupo $${d.total.toFixed(2)}`
+    + (d.conflictos ? ` · ${plural(d.conflictos, "conflicto", "conflictos")}` : "")
+    + (g.activo ? ` · revisando ${Math.min(g.hechas + 1, g.total)} de ${g.total}` : "")
+    + (() => { const n = d.personas.reduce((t, p) => t + (p.subastas || 0), 0);
+        // cada alerta de amigo se revisa cada 10 min: 144 llamadas al día (el plan gratis de eBay da 5,000)
+        return n ? ` · ${plural(n, "alerta de subasta", "alertas de subasta")} de amigos (~${(n * 144).toLocaleString("es-MX")} llamadas a eBay al día)` : ""; })();
+  if (yo) $("am-mia").href = enlace(yo);
+  if (!document.activeElement || !$("am-intervalo").contains(document.activeElement)) $("am-intervalo").minutos.value = d.intervalo_min;
+  const pendientes = d.personas.filter(p => p.pendiente);
+  $("am-lista").innerHTML = pendientes.map(p => `
+    <div class="amigo">
+      <b>${esc(p.usuario)}</b> quiere entrar
+      <div class="conteo">Cuenta nueva desde la página principal · pidió acceso ${hace(p.creado, Date.now() / 1000)}</div>
+      <div class="acciones">
+        <button type="button" class="suave" data-am="aprobar" data-id="${p.id}">Aprobar</button>
+        <button type="button" class="suave peligro" data-am="rechazar" data-id="${p.id}" data-nombre="${esc(p.usuario)}">Rechazar</button>
+      </div>
+    </div>`).join("") + d.personas.filter(p => !p.pendiente).map(p => `
+    <div class="amigo ${p.activo ? "" : "inactivo"}">
+      <b>${esc(p.nombre)}</b>${p.es_admin ? " (tú)" : ""}
+      <div class="conteo">${plural(p.subastas, "alerta de subasta", "alertas de subasta")} · ${plural(p.deseos, "carta", "cartas")} en Stock USA · ${p.usuario ? `usuario ${esc(p.usuario)}` : "sin cuenta todavía"} · ${p.activo ? `última visita ${hace(p.visita, Date.now() / 1000)}` : "desactivado"}</div>
+      <div class="acciones">
+        ${p.activo ? `<button type="button" class="suave" data-am="copiar" data-enlace="${esc(enlace(p))}">Copiar link</button>` : ""}
+        <button type="button" class="suave" data-am="renombrar" data-id="${p.id}" data-nombre="${esc(p.nombre)}">Renombrar</button>
+        ${p.es_admin ? "" : `<button type="button" class="suave" data-am="activo" data-id="${p.id}" data-activo="${p.activo}">${p.activo ? "Desactivar" : "Activar"}</button>`}
+        <button type="button" class="suave peligro" data-am="token" data-id="${p.id}" data-nombre="${esc(p.nombre)}">Nuevo link</button>
+      </div>
+    </div>`).join("");
+}
+async function cargarAmigos() {
+  try { pintarAmigos(await amigosApi("")); } catch (e) { $("am-resumen").textContent = e.message; }
+}
+$("amigos").addEventListener("toggle", () => { if ($("amigos").open) cargarAmigos(); });
+$("am-alta").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  try {
+    const d = await amigosApi("/crear", {nombre: ev.target.nombre.value});
+    const nuevo = d.personas.find(p => p.id === d.id);
+    ev.target.reset(); pintarAmigos({...(await amigosApi(""))});
+    $("am-msg").textContent = `Listo. Su link: ${enlace(nuevo)}`;
+    try { await navigator.clipboard.writeText(enlace(nuevo)); $("am-msg").textContent += " (copiado)"; } catch (e) {}
+  } catch (e) { $("am-msg").textContent = e.message; }
+});
+$("am-lista").addEventListener("click", async (ev) => {
+  const b = ev.target.closest("[data-am]"); if (!b) return;
+  const accion = b.dataset.am, id = Number(b.dataset.id);
+  try {
+    if (accion === "copiar") {
+      try { await navigator.clipboard.writeText(b.dataset.enlace); b.textContent = "¡Copiado!"; }
+      catch (e) { prompt("Copia este link:", b.dataset.enlace); }
+      return;
+    }
+    if (accion === "renombrar") {
+      const nombre = prompt("Nuevo nombre:", b.dataset.nombre); if (!nombre) return;
+      await amigosApi("/renombrar", {id, nombre});
+    }
+    if (accion === "activo") await amigosApi("/activo", {id, activo: b.dataset.activo !== "true"});
+    if (accion === "aprobar") await amigosApi("/aprobar", {id});
+    if (accion === "rechazar") {
+      if (!confirm(`¿Rechazar la cuenta de ${b.dataset.nombre}? Se borra.`)) return;
+      await amigosApi("/rechazar", {id});
+    }
+    if (accion === "token") {
+      if (!confirm(`¿Generar un link largo nuevo para ${b.dataset.nombre}? El largo actual deja de funcionar. El corto con su nombre sigue igual: para cortarle el acceso usa Desactivar o cámbiale el nombre.`)) return;
+      const d = await amigosApi("/token", {id});
+      const nuevo = d.personas.find(p => p.id === id), link = `${location.origin}/a/${nuevo.token}`;
+      try { await navigator.clipboard.writeText(link); } catch (e) {}
+      $("am-msg").textContent = `Link largo nuevo de ${b.dataset.nombre}: ${link}`;
+    }
+    cargarAmigos();
+  } catch (e) { $("am-msg").textContent = e.message; }
+});
+$("am-intervalo").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  try { await amigosApi("/intervalo", {minutos: ev.target.minutos.value}); $("am-msg").textContent = "Intervalo guardado."; cargarAmigos(); }
+  catch (e) { $("am-msg").textContent = e.message; }
+});
+$("am-revisar").onclick = async () => {
+  try { const d = await amigosApi("/revisar", {}); $("am-msg").textContent = d.encoladas ? `Revisando ${plural(d.encoladas, "carta", "cartas")}…` : "No hay cartas en las listas."; cargarAmigos(); }
+  catch (e) { $("am-msg").textContent = e.message; }
+};
+$("am-reiniciar").onclick = async () => {
+  const ok = prompt("Esto borra Mi lista y el pedido del grupo de TODOS los amigos, incluida la tuya. No se puede deshacer. "
+    + "Los amigos, sus links, sus subastas y el historial de compras se quedan.\n\nEscribe BORRAR para confirmar.");
+  if (ok === null) return;
+  try {
+    const d = await amigosApi("/reiniciar", {confirmar: ok});
+    $("am-msg").textContent = `Listo: se borraron ${plural(d.borradas.cartas, "carta", "cartas")} de las listas y ${plural(d.borradas.pedido, "copia", "copias")} del pedido.`;
+    cargarAmigos();
+  } catch (e) { $("am-msg").textContent = e.message; }
+};
+$("am-borrar-todos").onclick = async () => {
+  try {
+    const v = (await amigosApi("/borrar-todos", {})).vista;
+    if (!v.personas) { $("am-msg").textContent = "No hay más cuentas que la tuya."; return; }
+    const ok = prompt(`Esto borra ${plural(v.personas, "cuenta", "cuentas")}`
+      + (v.pendientes ? ` (${v.pendientes} pendientes)` : "")
+      + `: su usuario y contraseña, sus links, ${plural(v.cartas, "carta", "cartas")} de sus listas, `
+      + `${plural(v.pedido, "copia", "copias")} del pedido y ${plural(v.subastas, "alerta", "alertas")} de subastas. `
+      + "Tu cuenta, tu lista y el historial de compras se quedan. No se puede deshacer.\n\nEscribe BORRAR para confirmar.");
+    if (ok === null) return;
+    const d = (await amigosApi("/borrar-todos", {confirmar: ok})).borrados;
+    $("am-msg").textContent = `Listo: se borraron ${plural(d.personas, "cuenta", "cuentas")}. Las próximas cuentas nuevas entran sin aprobación.`;
+    cargarAmigos();
+  } catch (e) { $("am-msg").textContent = e.message; }
+};
+// lista para la tienda: junta lo de todos, sin nombres ni avisos, sin lo agotado
+let TIENDA_CSV = "";
+async function exportarTienda() {
+  const m = $("am-tienda-msg"); m.textContent = "";
+  try {
+    const d = await amigosApi("/pedido-tienda");
+    $("am-tienda-texto").value = d.texto; TIENDA_CSV = d.texto ? d.csv : "";
+    $("am-tienda-copiar").disabled = $("am-tienda-csv").disabled = !d.texto;
+    const fuera = [];
+    if (d.agotadas) fuera.push(plural(d.agotadas, "carta agotada", "cartas agotadas"));
+    if (d.recortadas) fuera.push(`${plural(d.recortadas, "copia", "copias")} que ya no hay`);
+    m.textContent = !d.texto ? "El pedido del grupo está vacío (o todo está agotado)."
+      : fuera.length ? `No incluí ${fuera.join(" ni ")}.` : "";
+  } catch (e) { m.textContent = e.message; }
+}
+$("am-tienda").onclick = () => {
+  const caja = $("am-tienda-caja"), abrir = caja.hidden;
+  caja.hidden = !abrir; $("am-tienda").setAttribute("aria-expanded", abrir);
+  if (abrir) exportarTienda();
+};
+$("am-tienda-copiar").onclick = async () => {
+  try { await navigator.clipboard.writeText($("am-tienda-texto").value); }
+  catch (e) { $("am-tienda-texto").select(); document.execCommand("copy"); }
+  $("am-tienda-msg").textContent = "Lista copiada.";
+};
+$("am-tienda-csv").onclick = () => {
+  if (!TIENDA_CSV) return;
+  // con BOM, para que Excel lea bien los acentos
+  const url = URL.createObjectURL(new Blob(["\ufeff" + TIENDA_CSV], {type: "text/csv;charset=utf-8"}));
+  const a = document.createElement("a");
+  a.href = url; a.download = `pedido-${new Date().toLocaleDateString("sv")}.csv`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+};
+setInterval(() => { if ($("amigos").open) cargarAmigos(); }, 5000);
+
+cargar(); setInterval(cargar, 15000);
+</script>
+</body>
+</html>

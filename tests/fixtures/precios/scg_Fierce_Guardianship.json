@@ -1,0 +1,2578 @@
+{
+ "capturado": "2026-09-25T20:14:55Z",
+ "consulta": "\"Fierce Guardianship\"",
+ "paginas": [
+  {
+   "data": {
+    "site": {
+     "search": {
+      "searchProducts": {
+       "products": {
+        "pageInfo": {
+         "hasNextPage": false,
+         "endCursor": "WzQ3LjEzMzI0NCw2MDgxMzhd"
+        },
+        "edges": [
+         {
+          "node": {
+           "entityId": 503885,
+           "sku": "SGL-MTG-C20-035-RUN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-RUN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-run/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Russian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-RUN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 49.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-RUN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 42.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-RUN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 33.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503886,
+           "sku": "SGL-MTG-C20-035-ESN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-ESN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-esn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Spanish"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ESN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 37.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ESN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 31.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ESN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 25.15
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503881,
+           "sku": "SGL-MTG-C20-035-DEN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-DEN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-den/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "German"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-DEN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 37.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-DEN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 31.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-DEN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 25.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503883,
+           "sku": "SGL-MTG-C20-035-JAN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-JAN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-jan/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Japanese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-JAN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 39.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-JAN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 33.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-JAN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 26.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503884,
+           "sku": "SGL-MTG-C20-035-PTN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-PTN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-ptn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Portuguese"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-PTN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 37.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-PTN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 31.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-PTN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 25.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 608117,
+           "sku": "SGL-MTG-CMM3-489-ENF",
+           "name": "Fierce Guardianship [SGL-MTG-CMM3-489-ENF]",
+           "path": "/fierce-guardianship-sgl-mtg-cmm3-489-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "489"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil Etched"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f8678852-7f4a-4b30-9f0b-0719489f442e"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander Masters"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM3-489-ENF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 129.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM3-489-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 103.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM3-489-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 77.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 607983,
+           "sku": "SGL-MTG-CMM-094-ENN",
+           "name": "Fierce Guardianship [SGL-MTG-CMM-094-ENN]",
+           "path": "/fierce-guardianship-sgl-mtg-cmm-094-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "094"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander Masters"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENN1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 2
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 74.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENN2",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 1
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 63.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 50.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 608097,
+           "sku": "SGL-MTG-CMM-094-ENF",
+           "name": "Fierce Guardianship [SGL-MTG-CMM-094-ENF]",
+           "path": "/fierce-guardianship-sgl-mtg-cmm-094-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "094"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander Masters"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 89.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 71.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM-094-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 53.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 638817,
+           "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENN",
+           "name": "Fierce Guardianship [SGL-MTG-PRM-SECRET_SLD_1823-ENN]",
+           "path": "/fierce-guardianship-sgl-mtg-prm-secret_sld_1823-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "1823"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "180679fa-b820-4793-8f2e-a2d8791192d5"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 74.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 63.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 50.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 638821,
+           "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENF",
+           "name": "Fierce Guardianship [SGL-MTG-PRM-SECRET_SLD_1823-ENF]",
+           "path": "/fierce-guardianship-sgl-mtg-prm-secret_sld_1823-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "1823"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Promo"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "180679fa-b820-4793-8f2e-a2d8791192d5"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 79.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 63.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-PRM-SECRET_SLD_1823-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 47.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 660838,
+           "sku": "SGL-MTG-TLE2-307-ENN",
+           "name": "Fierce Guardianship [SGL-MTG-TLE2-307-ENN]",
+           "path": "/fierce-guardianship-sgl-mtg-tle2-307-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "307"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Avatar: The Last Airbender Eternal"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-TLE2-307-ENN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 74.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-TLE2-307-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 63.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-TLE2-307-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 50.59
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 502419,
+           "sku": "SGL-MTG-C20-035-ENN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-ENN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ENN1",
+               "inventory": {
+                "isInStock": true,
+                "aggregated": {
+                 "availableToSell": 9
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 69.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 59.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 47.25
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503882,
+           "sku": "SGL-MTG-C20-035-ITN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-ITN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-itn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "Italian"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ITN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 37.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ITN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 31.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-ITN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 25.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 608008,
+           "sku": "SGL-MTG-CMM2-694-ENN",
+           "name": "Fierce Guardianship [SGL-MTG-CMM2-694-ENN]",
+           "path": "/fierce-guardianship-sgl-mtg-cmm2-694-enn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "694"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "c103c4d8-5a3c-443b-9caf-f41f8b61e73f"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander Masters"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 89.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 76.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 60.75
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 503880,
+           "sku": "SGL-MTG-C20-035-FRN",
+           "name": "Fierce Guardianship [SGL-MTG-C20-035-FRN]",
+           "path": "/fierce-guardianship-sgl-mtg-c20-035-frn/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander 2020"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "French"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "035"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Non-foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "4c5ffa83-c88d-4f5d-851e-a642b229d596"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-FRN1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 37.49
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-FRN2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 31.89
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-C20-035-FRN3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 25.29
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         },
+         {
+          "node": {
+           "entityId": 608138,
+           "sku": "SGL-MTG-CMM2-694-ENF",
+           "name": "Fierce Guardianship [SGL-MTG-CMM2-694-ENF]",
+           "path": "/fierce-guardianship-sgl-mtg-cmm2-694-enf/",
+           "customFields": {
+            "edges": [
+             {
+              "node": {
+               "name": "Card Name",
+               "value": "Fierce Guardianship"
+              }
+             },
+             {
+              "node": {
+               "name": "Language",
+               "value": "English"
+              }
+             },
+             {
+              "node": {
+               "name": "Collector Number",
+               "value": "694"
+              }
+             },
+             {
+              "node": {
+               "name": "Finish",
+               "value": "Foil"
+              }
+             },
+             {
+              "node": {
+               "name": "Game",
+               "value": "Magic: The Gathering"
+              }
+             },
+             {
+              "node": {
+               "name": "Scryfall ID",
+               "value": "c103c4d8-5a3c-443b-9caf-f41f8b61e73f"
+              }
+             },
+             {
+              "node": {
+               "name": "Set",
+               "value": "Commander Masters"
+              }
+             }
+            ]
+           },
+           "variants": {
+            "edges": [
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENF1",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 119.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Near Mint"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENF2",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 95.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             },
+             {
+              "node": {
+               "sku": "SGL-MTG-CMM2-694-ENF3",
+               "inventory": {
+                "isInStock": false,
+                "aggregated": {
+                 "availableToSell": 0
+                }
+               },
+               "prices": {
+                "price": {
+                 "value": 71.99
+                }
+               },
+               "productOptions": {
+                "edges": [
+                 {
+                  "node": {
+                   "displayName": "Condition",
+                   "values": {
+                    "edges": [
+                     {
+                      "node": {
+                       "label": "Heavily Played"
+                      }
+                     }
+                    ]
+                   }
+                  }
+                 }
+                ]
+               }
+              }
+             }
+            ]
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  }
+ ]
+}

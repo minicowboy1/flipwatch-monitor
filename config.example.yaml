@@ -1,0 +1,220 @@
+# KartonBarato — configuración de ejemplo (MX + US)
+# Las llaves se leen de variables de entorno con ${VAR}: nunca las pongas aquí.
+
+database: flipwatch.db
+
+http:
+  user_agent: "FlipWatchBot/0.1 (monitor de stock; contacto: tu-correo@ejemplo.com)"
+  min_host_interval: 2.0     # segundos mínimos entre peticiones al mismo host
+  respect_robots: true       # déjalo en true
+  timeout: 15
+  host_intervals:            # ritmo específico que pide cada API
+    api.scryfall.com: 0.15
+
+defaults:
+  interval: 60               # segundos entre ciclos de un target
+  jitter: 0.25               # ±25% para no ser predecible
+  cooldown: 900              # no repetir la misma alerta antes de 15 min
+  price_drop_pct: 10         # % mínimo de caída para avisar
+  best_price_days: 90        # ventana del historial para "mejor precio"
+  best_price_min_samples: 5  # no opinar sobre un precio sin datos suficientes
+  best_price_min_age_days: 3
+  alert_on_new: false        # avisar de listados nuevos (útil en RSS)
+  alert_on_sold_out: false
+
+notifiers:
+  - type: console
+
+  # Push directo al celular. Instala la app ntfy, suscríbete a un topic
+  # privado (invéntate algo largo e impredecible) y listo: sin servidores.
+  - type: ntfy
+    topic: "${NTFY_TOPIC}"
+    # server: https://ntfy.tu-dominio.com   # si lo auto-hospedas
+
+  - type: discord
+    webhook_url: "${DISCORD_WEBHOOK_MX}"
+    username: KartonBarato MX
+    markets: [MX]            # este canal solo recibe eventos de México
+    mention_role_id: "${DISCORD_ROLE_MX}"
+
+  - type: discord
+    webhook_url: "${DISCORD_WEBHOOK_US}"
+    username: KartonBarato US
+    markets: [US]
+
+  - type: telegram
+    bot_token: "${TELEGRAM_TOKEN}"
+    chat_id: "${TELEGRAM_CHAT_ID}"
+    kinds: [restock]         # a Telegram solo lo urgente
+
+  # Tu propio backend, para push móvil o para guardar histórico
+  # - type: webhook
+  #   url: "https://api.tu-dominio.com/internal/alerts"
+
+targets:
+  # ---------------- MÉXICO ----------------
+  # OJO: desde 2025 Mercado Libre cierra /sites/MLM/search con 403 incluso
+  # teniendo token válido, y no publicó reemplazo. Para MX conviene más una
+  # tienda Shopify (ver abajo). Estos dos quedan apagados como referencia.
+  - name: "ML · Pokémon sellado MX"
+    type: mercadolibre
+    site: MLM
+    query: "pokemon caja sellada español"
+    market: MX
+    interval: 90
+    max_price: 3500
+    keywords: [caja, booster, etb, elite trainer]
+    exclude: [proxy, custom, replica, impresa]
+    enabled: false
+
+  - name: "ML · Magic the Gathering MX"
+    type: mercadolibre
+    site: MLM
+    query: "magic the gathering caja coleccionista"
+    market: MX
+    interval: 120
+    exclude: [proxy, custom]
+    enabled: false
+
+  # Para saber si una tienda sirve, abre en el navegador su dirección +
+  # /products.json — si sale un muro de texto JSON, este adaptador la lee.
+  - name: "Tienda TCG local (Shopify MX)"
+    type: shopify
+    url: "https://ejemplo-cardshop.mx"     # cámbialo por una tienda real
+    retailer: "Card Shop MX"
+    market: MX
+    currency: MXN
+    interval: 60
+    keywords: [pokemon, magic, one piece]
+    enabled: false
+
+  # ---------------- MAGIC: mazos y cartas sueltas ----------------
+  - name: "Mazo EDH · tope 80 USD"
+    type: scryfall_deck
+    decklist_file: "mazos/ejemplo.txt"    # formato Moxfield/MTGO
+    budget: 80                            # avisa al cruzar el tope
+    ignore_basics: true                   # las tierras básicas no cuentan
+    price_field: usd                      # usd | usd_foil | eur
+    market: US
+    interval: 21600                       # cada 6 h; los precios no vuelan
+    card_targets:                         # avisa si una carta llega a tu precio
+      "Demonic Tutor": 18.00
+      "Cabal Coffers": 12.00
+    # este es el único target que funciona sin ninguna llave: úsalo de prueba
+
+  # ---------------- eBay: cartas sueltas ----------------
+  # Llaves gratuitas en developer.ebay.com (App ID = client_id, Cert ID = secret).
+  # 95 Game Center (shop.95gamecenter.com): inventario real por SKU. Avisa
+  # cuando una impresión entra en existencia o baja de precio. Sin llaves.
+  - name: "95 Game Center · Sol Ring"
+    type: gamecenter95
+    card_name: "Sol Ring"
+    game: mtg                             # mtg | pokemon | lorcana | star_wars | one_piece | riftbound
+    sets: ["Commander 2014", "C16"]       # opcional: nombre o código de la edición
+    conditions: [NM, SP]                  # opcional: como las muestra la tienda
+    # languages: [EN]                     # opcional
+    # foil: any                           # any | only | no
+    # partial: true                       # busca el texto dentro del nombre, como la tienda
+    max_price: 5
+    interval: 600
+
+  - name: "eBay · vendedor favorito, cartas bajo 15 USD"
+    type: ebay
+    client_id: "${EBAY_CLIENT_ID}"
+    client_secret: "${EBAY_CLIENT_SECRET}"
+    query: "mtg demonic tutor"
+    sellers: ["starcitygames"]      # verifica el usuario exacto en un listado suyo
+    max_price: 15
+    currency: USD
+    buying_options: [fixed_price]   # fuera las subastas
+    item_location_country: US       # cómodo si usas dirección de reenvío en Texas
+    include_shipping: true          # el precio que compara ya trae el envío
+    sort: price
+    market: US
+    interval: 300                   # 5 min ≈ 288 llamadas/día del tope de 5,000
+    alert_on_new: true              # aquí el evento es "apareció un listado"
+    # el grado de la carta no viaja en conditionIds, viene en el título:
+    exclude: [proxy, custom, altered, "lot of"]
+    enabled: false
+
+  - name: "eBay · cualquier condición, incluso dañadas"
+    type: ebay
+    client_id: "${EBAY_CLIENT_ID}"
+    client_secret: "${EBAY_CLIENT_SECRET}"
+    query: "mtg cabal coffers"
+    max_price: 10
+    buying_options: [fixed_price]
+    item_location_country: US
+    include_shipping: true
+    market: US
+    interval: 600
+    alert_on_new: true
+    keywords: [damaged, heavily played, hp, poor]   # justo lo que otros descartan
+    enabled: false
+
+  - name: "Subastas · Sword of Light and Shadow"
+    type: ebay
+    environment: sandbox             # cámbialo a production cuando tengas esas llaves
+    client_id: "${EBAY_CLIENT_ID}"
+    client_secret: "${EBAY_CLIENT_SECRET}"
+    card_name: "Sword of Light and Shadow"   # arma la búsqueda y exige MTG/Magic en el título
+    auctions: true                   # solo subastas, y compara contra la puja actual
+    max_price: 60                    # tope de puja actual + envío
+    include_shipping: true
+    exclude: [proxy, custom, altered, playtest, "lot of"]
+    min_seller_score: 100            # ignora vendedores con menos reseñas que esto
+    # delivery_postal_code: "78503"  # si no lo pones, se usa EBAY_ZIP de Ajustes
+    # require_shipping_known: true   # descarta los listados que no informan envío
+    market: US
+    interval: 180
+    alert_on_new: true               # avisa de cada subasta nueva que aparezca
+    ending_soon_minutes: 15          # y otra vez cuando le queden 15 min
+    enabled: false
+
+  # ---------------- ESTADOS UNIDOS ----------------
+  - name: "Best Buy · Pokémon TCG"
+    type: bestbuy
+    api_key: "${BESTBUY_API_KEY}"
+    search: "pokemon trading card"
+    market: US
+    interval: 45
+    enabled: false            # actívalo cuando tengas la llave
+
+  - name: "Shopify US · card shop"
+    type: shopify
+    url: "https://ejemplo-cardshop.com"
+    retailer: "Card Shop US"
+    market: US
+    currency: USD
+    interval: 45
+    keywords: [booster box, elite trainer box, collector booster]
+    enabled: false
+
+  - name: "Anuncios oficiales Pokémon (RSS)"
+    type: rss
+    url: "https://www.pokemon.com/us/pokemon-news/rss"
+    retailer: "Pokémon.com"
+    market: US
+    interval: 600
+    alert_on_new: true
+    enabled: false
+
+  # Endpoint JSON arbitrario (tu propia API, un feed de afiliados, etc.)
+  - name: "API genérica de ejemplo"
+    type: json_api
+    url: "https://api.tu-proveedor.com/v1/stock"
+    retailer: "Proveedor"
+    market: MX
+    currency: MXN
+    headers:
+      Authorization: "Bearer ${PROVEEDOR_TOKEN}"
+    map:
+      items: "data.products"
+      id: "id"
+      title: "name"
+      url: "permalink"
+      price: "price.amount"
+      in_stock: "availability"
+      image: "images.0.url"
+    in_stock_values: ["in_stock", "disponible"]
+    enabled: false

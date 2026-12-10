@@ -1,0 +1,813 @@
+{
+ "object": "list",
+ "total_cards": 6,
+ "has_more": false,
+ "data": [
+  {
+   "object": "card",
+   "id": "ac4fc06d-50b8-455f-8d14-85c0c791c422",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [],
+   "resource_id": "89C3ECD16E80D3031DBCE02B845DD561F80389A86A100D3974E73E0E6792F2A6",
+   "mtgo_id": 145808,
+   "arena_id": 98679,
+   "tcgplayer_id": 662465,
+   "cardmarket_id": 857974,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2025-11-21",
+   "uri": "https://api.scryfall.com/cards/ac4fc06d-50b8-455f-8d14-85c0c791c422",
+   "scryfall_uri": "https://scryfall.com/card/tle/307/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T01:05:52Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.jpg?1783904752",
+    "normal": "https://cards.scryfall.io/normal/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.jpg?1783904752",
+    "large": "https://cards.scryfall.io/large/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.jpg?1783904752",
+    "png": "https://cards.scryfall.io/png/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.png?1783904752",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.jpg?1783904752",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.jpg?1783904752",
+    "thumb": "https://cards.scryfall.io/thumb/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.webp?1783904752",
+    "grid": "https://cards.scryfall.io/grid/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.webp?1783904752",
+    "display": "https://cards.scryfall.io/display/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.webp?1783904752",
+    "art": "https://cards.scryfall.io/art/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.webp?1783904752",
+    "crop": "https://cards.scryfall.io/crop/front/a/c/ac4fc06d-50b8-455f-8d14-85c0c791c422.webp?1783904752"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper",
+    "arena",
+    "mtgo"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": false,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "a75e6ceb-d62c-4063-8e96-f269e3a0b025",
+   "set": "tle",
+   "set_name": "Avatar: The Last Airbender Eternal",
+   "set_type": "eternal",
+   "set_uri": "https://api.scryfall.com/sets/a75e6ceb-d62c-4063-8e96-f269e3a0b025",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Atle&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/tle?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/ac4fc06d-50b8-455f-8d14-85c0c791c422/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "307",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "\"Your technique is useless on me.\"",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Ina Wong",
+   "artist_ids": [
+    "66509051-6c00-40cf-a6a7-471b6db84fe0"
+   ],
+   "illustration_id": "8ae99949-207e-448f-ab4a-d8405dacee81",
+   "border_color": "borderless",
+   "frame": "2015",
+   "frame_effects": [
+    "showcase"
+   ],
+   "security_stamp": "oval",
+   "full_art": false,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "universesbeyond"
+   ],
+   "edhrec_rank": 82,
+   "prices": {
+    "usd": "71.09",
+    "usd_foil": null,
+    "usd_etched": null,
+    "eur": "66.99",
+    "eur_foil": null,
+    "tix": "5.00"
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F662465%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=857974&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/145808?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "180679fa-b820-4793-8f2e-a2d8791192d5",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [],
+   "tcgplayer_id": 587185,
+   "cardmarket_id": 793567,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2024-10-14",
+   "uri": "https://api.scryfall.com/cards/180679fa-b820-4793-8f2e-a2d8791192d5",
+   "scryfall_uri": "https://scryfall.com/card/sld/1823/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T02:19:58Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198",
+    "normal": "https://cards.scryfall.io/normal/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198",
+    "large": "https://cards.scryfall.io/large/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198",
+    "png": "https://cards.scryfall.io/png/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.png?1783909198",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.jpg?1783909198",
+    "thumb": "https://cards.scryfall.io/thumb/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.webp?1783909198",
+    "grid": "https://cards.scryfall.io/grid/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.webp?1783909198",
+    "display": "https://cards.scryfall.io/display/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.webp?1783909198",
+    "art": "https://cards.scryfall.io/art/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.webp?1783909198",
+    "crop": "https://cards.scryfall.io/crop/front/1/8/180679fa-b820-4793-8f2e-a2d8791192d5.webp?1783909198"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": true,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil",
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "4d92a8a7-ccb0-437d-abdc-9d70fc5ed672",
+   "set": "sld",
+   "set_name": "Secret Lair Drop",
+   "set_type": "box",
+   "set_uri": "https://api.scryfall.com/sets/4d92a8a7-ccb0-437d-abdc-9d70fc5ed672",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Asld&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/sld?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/180679fa-b820-4793-8f2e-a2d8791192d5/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "1823",
+   "digital": false,
+   "rarity": "rare",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Mike Burns",
+   "artist_ids": [
+    "184b88b1-b679-4907-91b0-b2f2a458ae20"
+   ],
+   "illustration_id": "aae4dcbf-8ad1-4360-a2b1-adb6640848bb",
+   "border_color": "borderless",
+   "frame": "2015",
+   "security_stamp": "oval",
+   "full_art": true,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "rainbowfoil",
+    "poster"
+   ],
+   "edhrec_rank": 82,
+   "prices": {
+    "usd": "68.30",
+    "usd_foil": null,
+    "usd_etched": null,
+    "eur": "54.28",
+    "eur_foil": "54.49",
+    "tix": null
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F587185%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=793567&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Fierce+Guardianship&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "c103c4d8-5a3c-443b-9caf-f41f8b61e73f",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [
+    624776
+   ],
+   "mtgo_id": 113641,
+   "tcgplayer_id": 505763,
+   "cardmarket_id": 723573,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2023-08-04",
+   "uri": "https://api.scryfall.com/cards/c103c4d8-5a3c-443b-9caf-f41f8b61e73f",
+   "scryfall_uri": "https://scryfall.com/card/cmm/694/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T04:04:54Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
+    "normal": "https://cards.scryfall.io/normal/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
+    "large": "https://cards.scryfall.io/large/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
+    "png": "https://cards.scryfall.io/png/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.png?1783915494",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.jpg?1783915494",
+    "thumb": "https://cards.scryfall.io/thumb/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.webp?1783915494",
+    "grid": "https://cards.scryfall.io/grid/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.webp?1783915494",
+    "display": "https://cards.scryfall.io/display/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.webp?1783915494",
+    "art": "https://cards.scryfall.io/art/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.webp?1783915494",
+    "crop": "https://cards.scryfall.io/crop/front/c/1/c103c4d8-5a3c-443b-9caf-f41f8b61e73f.webp?1783915494"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper",
+    "mtgo"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": true,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil",
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set": "cmm",
+   "set_name": "Commander Masters",
+   "set_type": "masters",
+   "set_uri": "https://api.scryfall.com/sets/cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Acmm&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/cmm?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/c103c4d8-5a3c-443b-9caf-f41f8b61e73f/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "694",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "\"Mindless violence withers in the face of a master's skill.\"",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Randy Gallegos",
+   "artist_ids": [
+    "a5048cc7-438a-4378-98e4-da99b78e1db0"
+   ],
+   "illustration_id": "4152aa0c-0f3f-4091-b3f3-a7b3a45aec29",
+   "border_color": "borderless",
+   "frame": "2015",
+   "frame_effects": [
+    "inverted"
+   ],
+   "security_stamp": "oval",
+   "full_art": true,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "boosterfun"
+   ],
+   "edhrec_rank": 82,
+   "prices": {
+    "usd": "73.50",
+    "usd_foil": "103.09",
+    "usd_etched": null,
+    "eur": "76.95",
+    "eur_foil": "125.83",
+    "tix": "13.69"
+   },
+   "related_uris": {
+    "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=624776&printed=false",
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F505763%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=723573&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/113641?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f8678852-7f4a-4b30-9f0b-0719489f442e",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [
+    626344
+   ],
+   "mtgo_id": 113323,
+   "tcgplayer_etched_id": 505865,
+   "cardmarket_id": 723194,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2023-08-04",
+   "uri": "https://api.scryfall.com/cards/f8678852-7f4a-4b30-9f0b-0719489f442e",
+   "scryfall_uri": "https://scryfall.com/card/cmm/489/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T04:06:03Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.jpg?1783915563",
+    "normal": "https://cards.scryfall.io/normal/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.jpg?1783915563",
+    "large": "https://cards.scryfall.io/large/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.jpg?1783915563",
+    "png": "https://cards.scryfall.io/png/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.png?1783915563",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.jpg?1783915563",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.jpg?1783915563",
+    "thumb": "https://cards.scryfall.io/thumb/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.webp?1783915563",
+    "grid": "https://cards.scryfall.io/grid/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.webp?1783915563",
+    "display": "https://cards.scryfall.io/display/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.webp?1783915563",
+    "art": "https://cards.scryfall.io/art/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.webp?1783915563",
+    "crop": "https://cards.scryfall.io/crop/front/f/8/f8678852-7f4a-4b30-9f0b-0719489f442e.webp?1783915563"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper",
+    "mtgo"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": false,
+   "nonfoil": false,
+   "finishes": [
+    "etched"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set": "cmm",
+   "set_name": "Commander Masters",
+   "set_type": "masters",
+   "set_uri": "https://api.scryfall.com/sets/cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Acmm&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/cmm?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/f8678852-7f4a-4b30-9f0b-0719489f442e/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "489",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "\"Hunt somewhere else. This is your only warning.\"\n—Gavi, nest warden",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Randy Vargas",
+   "artist_ids": [
+    "d20672ca-0555-4238-a984-fd171d36b247"
+   ],
+   "illustration_id": "442f8011-9c74-4a3d-a569-941e372f62eb",
+   "border_color": "black",
+   "frame": "2015",
+   "frame_effects": [
+    "inverted",
+    "etched"
+   ],
+   "security_stamp": "oval",
+   "full_art": false,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "boosterfun"
+   ],
+   "edhrec_rank": 82,
+   "prices": {
+    "usd": null,
+    "usd_foil": null,
+    "usd_etched": "119.72",
+    "eur": null,
+    "eur_foil": null,
+    "tix": "15.44"
+   },
+   "related_uris": {
+    "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=626344&printed=false",
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fmagic%2Fproduct%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship%26view%3Dgrid",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=723194&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/113323?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [
+    622702
+   ],
+   "mtgo_id": 115287,
+   "tcgplayer_id": 504561,
+   "cardmarket_id": 722524,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2023-08-04",
+   "uri": "https://api.scryfall.com/cards/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc",
+   "scryfall_uri": "https://scryfall.com/card/cmm/94/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T04:08:18Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "normal": "https://cards.scryfall.io/normal/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "large": "https://cards.scryfall.io/large/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "png": "https://cards.scryfall.io/png/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.png?1783915698",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.jpg?1783915698",
+    "thumb": "https://cards.scryfall.io/thumb/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.webp?1783915698",
+    "grid": "https://cards.scryfall.io/grid/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.webp?1783915698",
+    "display": "https://cards.scryfall.io/display/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.webp?1783915698",
+    "art": "https://cards.scryfall.io/art/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.webp?1783915698",
+    "crop": "https://cards.scryfall.io/crop/front/f/7/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc.webp?1783915698"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper",
+    "mtgo",
+    "arena"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": true,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil",
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set": "cmm",
+   "set_name": "Commander Masters",
+   "set_type": "masters",
+   "set_uri": "https://api.scryfall.com/sets/cd05036f-2698-43e6-a48e-5c8d82f0a551",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Acmm&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/cmm?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/f7f3dd95-bd14-4e0f-a388-444f9cf1b0dc/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "94",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "\"Hunt somewhere else. This is your only warning.\"\n—Gavi, nest warden",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Randy Vargas",
+   "artist_ids": [
+    "d20672ca-0555-4238-a984-fd171d36b247"
+   ],
+   "illustration_id": "442f8011-9c74-4a3d-a569-941e372f62eb",
+   "border_color": "black",
+   "frame": "2015",
+   "security_stamp": "oval",
+   "full_art": false,
+   "textless": false,
+   "booster": true,
+   "story_spotlight": false,
+   "edhrec_rank": 82,
+   "prices": {
+    "usd": "64.85",
+    "usd_foil": "76.65",
+    "usd_etched": null,
+    "eur": "48.80",
+    "eur_foil": "64.59",
+    "tix": "4.44"
+   },
+   "related_uris": {
+    "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=622702&printed=false",
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F504561%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=722524&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/115287?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "4c5ffa83-c88d-4f5d-851e-a642b229d596",
+   "oracle_id": "d09c9cba-fdd2-479b-ad5d-d05181c3e3f9",
+   "multiverse_ids": [
+    484882
+   ],
+   "mtgo_id": 80651,
+   "tcgplayer_id": 212218,
+   "cardmarket_id": 453113,
+   "name": "Fierce Guardianship",
+   "lang": "en",
+   "released_at": "2020-04-17",
+   "uri": "https://api.scryfall.com/cards/4c5ffa83-c88d-4f5d-851e-a642b229d596",
+   "scryfall_uri": "https://scryfall.com/card/c20/35/fierce-guardianship?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-07-13T08:27:00Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.jpg?1783931220",
+    "normal": "https://cards.scryfall.io/normal/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.jpg?1783931220",
+    "large": "https://cards.scryfall.io/large/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.jpg?1783931220",
+    "png": "https://cards.scryfall.io/png/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.png?1783931220",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.jpg?1783931220",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.jpg?1783931220",
+    "thumb": "https://cards.scryfall.io/thumb/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.webp?1783931220",
+    "grid": "https://cards.scryfall.io/grid/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.webp?1783931220",
+    "display": "https://cards.scryfall.io/display/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.webp?1783931220",
+    "art": "https://cards.scryfall.io/art/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.webp?1783931220",
+    "crop": "https://cards.scryfall.io/crop/front/4/c/4c5ffa83-c88d-4f5d-851e-a642b229d596.webp?1783931220"
+   },
+   "mana_cost": "{2}{U}",
+   "cmc": 3.0,
+   "type_line": "Instant",
+   "oracle_text": "If you control a commander, you may cast this spell without paying its mana cost.\nCounter target noncreature spell.",
+   "colors": [
+    "U"
+   ],
+   "color_identity": [
+    "U"
+   ],
+   "keywords": [],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "legal",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "not_legal",
+    "legacy": "legal",
+    "pauper": "not_legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "banned",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "not_legal",
+    "duel": "banned",
+    "oldschool": "not_legal",
+    "premodern": "not_legal",
+    "predh": "not_legal",
+    "tlr": "banned"
+   },
+   "games": [
+    "paper",
+    "mtgo"
+   ],
+   "reserved": false,
+   "game_changer": true,
+   "foil": false,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": false,
+   "variation": false,
+   "set_id": "f60ec786-1f8d-42f7-9abc-0d880fe243f6",
+   "set": "c20",
+   "set_name": "Commander 2020",
+   "set_type": "commander",
+   "set_uri": "https://api.scryfall.com/sets/f60ec786-1f8d-42f7-9abc-0d880fe243f6",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Ac20&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/c20?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/4c5ffa83-c88d-4f5d-851e-a642b229d596/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3Ad09c9cba-fdd2-479b-ad5d-d05181c3e3f9&unique=prints",
+   "collector_number": "35",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "\"Hunt somewhere else. This is your only warning.\"\n—Gavi, nest warden",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Randy Vargas",
+   "artist_ids": [
+    "d20672ca-0555-4238-a984-fd171d36b247"
+   ],
+   "illustration_id": "442f8011-9c74-4a3d-a569-941e372f62eb",
+   "border_color": "black",
+   "frame": "2015",
+   "security_stamp": "oval",
+   "full_art": false,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "edhrec_rank": 82,
+   "preview": {
+    "source": "Wizards of the Coast",
+    "source_uri": "",
+    "previewed_at": "2020-04-06"
+   },
+   "prices": {
+    "usd": "61.87",
+    "usd_foil": null,
+    "usd_etched": null,
+    "eur": "47.92",
+    "eur_foil": null,
+    "tix": "4.15"
+   },
+   "related_uris": {
+    "gatherer": "https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=484882&printed=false",
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DFierce%2BGuardianship",
+    "edhrec": "https://edhrec.com/route/?cc=Fierce+Guardianship"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F212218%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=453113&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards/80651?affiliate_id=scryfall&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  }
+ ]
+}

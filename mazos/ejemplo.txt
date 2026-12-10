@@ -1,0 +1,6 @@
+// Decklist de ejemplo (formato Moxfield/MTGO)
+1 Sol Ring
+1 Demonic Tutor
+1 Cabal Coffers
+2 Sign in Blood
+35 Swamp

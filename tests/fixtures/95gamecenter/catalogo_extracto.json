@@ -1,0 +1,113 @@
+{
+ "cartas": [
+  [
+   "C20_101",
+   "Fierce Guardianship",
+   "Commander 2020",
+   "35"
+  ],
+  [
+   "CMM_490",
+   "Fierce Guardianship",
+   "Commander Masters",
+   "489"
+  ],
+  [
+   "CMM_695",
+   "Fierce Guardianship",
+   "Commander Masters",
+   "694"
+  ],
+  [
+   "CMM_94",
+   "Fierce Guardianship",
+   "Commander Masters",
+   "94"
+  ],
+  [
+   "IKO_133",
+   "Ketria Triome",
+   "Ikoria Lair of Behemoths",
+   "250"
+  ],
+  [
+   "IKO_310",
+   "Ketria Triome",
+   "Ikoria Lair of Behemoths",
+   "310"
+  ],
+  [
+   "pLIST_1114",
+   "Ketria Triome",
+   "The List",
+   "IKO-250"
+  ],
+  [
+   "psIKO_111",
+   "Ketria Triome",
+   "Ikoria Lair of Behemoths Promos",
+   "250"
+  ],
+  [
+   "psIKO_112",
+   "Ketria Triome",
+   "Ikoria Lair of Behemoths Promos",
+   "250"
+  ],
+  [
+   "SLD_5598",
+   "Fierce Guardianship",
+   "Secret Lair Drop Series",
+   "1823"
+  ],
+  [
+   "SLD_5663",
+   "Fierce Guardianship",
+   "Secret Lair Drop Series",
+   "1823"
+  ],
+  [
+   "TLE_307",
+   "Fierce Guardianship",
+   "Avatar The Last Airbender Eternal",
+   "307"
+  ]
+ ],
+ "ediciones": {
+  "TLE": [
+   "Avatar: The Last Airbender Eternal",
+   "MTG",
+   "TLE"
+  ],
+  "C20": [
+   "Commander 2020",
+   "MTG",
+   "C20"
+  ],
+  "CMM": [
+   "Commander Masters",
+   "MTG",
+   "CMM"
+  ],
+  "IKO": [
+   "Ikoria: Lair of Behemoths",
+   "MTG",
+   "IKO"
+  ],
+  "psIKO": [
+   "Ikoria: Lair of Behemoths Promos",
+   "MTG",
+   "psIKO"
+  ],
+  "SLD": [
+   "Secret Lair Drop Series",
+   "MTG",
+   "SLD"
+  ],
+  "pLIST": [
+   "The List",
+   "MTG",
+   "pLIST"
+  ]
+ }
+}
